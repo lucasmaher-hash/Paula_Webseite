@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#744334">
 <meta name="robots" content="noindex">
+<script>document.documentElement.classList.add('js');</script>
 <title>PM Beauty Styleguide</title>
 <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -12,7 +13,7 @@
 <meta name="description" content="Styleguide der Marke PM Beauty: Gestaltungsprinzip, Moodboard, Logo, Farben mit Bedeutung, Schrift, Komponenten, Bewegung, Bildsprache und Anwendungen.">
 <link rel="stylesheet" href="fonts/fonts.css?v=3">
 <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f%5B%5D=gambarino%40400&amp;display=swap">
-<link rel="stylesheet" href="css/style.css?v=82">
+<link rel="stylesheet" href="css/style.css?v=83">
 <link rel="stylesheet" href="css/service-panels.css?v=83">
 <style>
 /* Nur für den Styleguide. Alle Marken-Werte kommen aus css/style.css (gleiche Datei wie die Website). */
@@ -144,13 +145,12 @@
 .sg-stage .grow-line{position:absolute;left:0;right:0;bottom:-.2em;height:1px;background:var(--color-primary);transform-origin:50% 50%}
 .sg-stage .grow-word{position:relative;font-family:var(--font-display);font-size:1.15rem;white-space:nowrap}
 @media(min-width:900px){.sg-stage .grow-word{font-size:1.5rem}}
-.sg-stage .grow-wreath{width:120px;height:120px;color:var(--color-accent);fill:currentColor;opacity:.85;transform-origin:50% 50%}
+.sg-stage .grow-wreath{width:120px;height:120px;color:var(--color-accent);fill:currentColor}
 .sg-stage .screen{position:relative;width:86px;height:130px;border:1px solid var(--color-border);border-radius:14px;overflow:hidden;background:var(--color-surface-raised)}
 .sg-stage .screen span{position:absolute;left:10px;right:10px;height:26px;top:8px;border-radius:7px;background:var(--color-accent-pink-soft);border:1px solid var(--color-border)}
 .sg-principle h3{font-size:1rem}
 @media(prefers-reduced-motion:no-preference){
   .sg-stage .grow-line{animation:sg-line 3.2s cubic-bezier(.4,0,.2,1) infinite}
-  .sg-stage .grow-wreath{animation:sg-wreath 3.2s cubic-bezier(.2,.8,.2,1) infinite}
   .sg-stage .screen span{animation:sg-glide 3.2s cubic-bezier(.4,0,.2,1) infinite}
 }
 @keyframes sg-line{0%,12%{transform:scaleX(0)}45%,80%{transform:scaleX(1)}100%{transform:scaleX(0)}}
@@ -426,7 +426,7 @@ body.sg{background:#744334;--hvc:color-mix(in srgb,var(--color-surface) var(--hv
       <div class="sg-principle">
         <div class="sg-solid sg-panel"><div class="sg-stage"><svg class="e" viewBox="30 -20 1590 950" fill="currentColor" aria-hidden="true"><use href="#pm10"/></svg></div><div><h3>Im Logo</h3><p class="sg-note">Ein durchgehender Zug, der P-Stamm abgesetzt. Linie und Spitzen liegen auf einem gemeinsamen Rahmen.</p></div></div>
         <div class="sg-solid sg-panel"><div class="sg-stage"><span class="grow-word">Termin buchen<span class="grow-line"></span></span></div><div><h3>Linien</h3><p class="sg-note">Jede Hover-Linie wächst aus der Mitte des Wortes nach außen, nie von links.</p></div></div>
-        <div class="sg-solid sg-panel"><div class="sg-stage"><svg class="grow-wreath" aria-hidden="true"><use href="#laurel"/></svg></div><div><h3>Formen</h3><p class="sg-note">Lorbeerkränze und aufklappende Inhalte öffnen sich aus ihrem Zentrum.</p></div></div>
+        <div class="sg-solid sg-panel"><div class="sg-stage laurel-grow"><svg class="laurel grow-wreath" aria-hidden="true"><use href="#laurel"/></svg></div><div><h3>Formen</h3><p class="sg-note">Lorbeerkränze wachsen von unten aus der Mitte: erst die Stiele, dann jedes Blatt aus seinem Ansatz.</p></div></div>
         <div class="sg-solid sg-panel"><div class="sg-stage"><div class="screen"><span></span></div></div><div><h3>Bewegung</h3><p class="sg-note">In Ruhe steht nur der Titel in der Mitte des Panels. Beim Berühren wandert er an seinen Platz.</p></div></div>
       </div>
       <h3 class="sg-h">So wird es angewendet</h3>
@@ -745,7 +745,7 @@ body.sg{background:#744334;--hvc:color-mix(in srgb,var(--color-surface) var(--hv
             <tr><td>Header</td><td>450 ms</td><td>fährt beim Runterscrollen weg, beim Hochscrollen zurück</td></tr>
             <tr><td>Hover-Linie</td><td>450 / 350 ms</td><td>wächst aus der Mitte</td></tr>
             <tr><td>Monogramm schreibt sich</td><td>2,6 s + 0,5 s Pause</td><td>großer Zug ohne Zwischenbremsen, längerer Auslauf am Ende (cubic-bezier(.53, 0, .45, 1))</td></tr>
-            <tr><td>Lorbeerkränze</td><td>1 s, versetzt</td><td>wachsen aus der Mitte</td></tr>
+            <tr><td>Lorbeerkränze</td><td>1 s</td><td>Stiele zeichnen sich von unten (0,82 s), jedes Blatt wächst knapp dahinter aus seinem Ansatz, zuletzt der Stern; bei Hover erneut</td></tr>
             <tr><td>Einblenden beim Scrollen</td><td>600 ms</td><td>14 px nach oben, Deckkraft 0 → 1</td></tr>
           </table>
         </div>
@@ -1103,6 +1103,13 @@ body.sg{background:#744334;--hvc:color-mix(in srgb,var(--color-surface) var(--hv
 })();
 </script>
 <script>
+// Lorbeerkränze wie auf der Website (window.pmLaurel): Prinzip-Panel und Auszeichnungen; erneut bei Hover
+addEventListener('DOMContentLoaded', function () {
+  if (!window.pmLaurel) return;
+  document.querySelectorAll('.sg .laurel').forEach(window.pmLaurel.build);
+  document.querySelectorAll('.sg .laurel-grow').forEach(function (b) { window.pmLaurel.grow(b, [b]); });
+  var a = document.querySelector('.sg .awards-grid'); if (a) window.pmLaurel.grow(a, a.querySelectorAll('.award'));
+});
 // Komponenten · Ovale: gleiche Logik wie die Behandlungen auf der Website (window.pmFlip aus js/service-variant.js)
 (function () {
   var ovals = [].slice.call(document.querySelectorAll('.sg-ovals .service-oval'));
@@ -1128,6 +1135,6 @@ body.sg{background:#744334;--hvc:color-mix(in srgb,var(--color-surface) var(--hv
 })();
 </script>
 <script src="js/logo-write.js?v=5"></script>
-<script src="js/service-variant.js?v=63"></script>
+<script src="js/service-variant.js?v=64"></script>
 </body>
 </html>

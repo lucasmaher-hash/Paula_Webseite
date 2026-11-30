@@ -764,3 +764,55 @@ window.pmFlip = function (list) {
   var cg = document.querySelector('.contact-grid'); if (cg) ro.observe(cg);
   mq.addEventListener('change', later); addEventListener('load', later); draw();
 })();
+
+// Laurel wreaths (moved from js/main.js so the styleguide can use them too): both stems draw from the bottom centre,
+// every leaf outline grows from its own base just behind the stem, the star last; all in exactly 1 s.
+// build(svg) turns an empty <svg class="laurel"> into the animated wreath; grow(box, hoverEls) adds .grown once the box is
+// fully in view (css/style.css) and replays the animation when the pointer enters one of hoverEls.
+window.pmLaurel = (function () {
+  var ns = 'http://www.w3.org/2000/svg', reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function build(svg) {
+    var laurel = document.getElementById('laurel'); if (!laurel) return;
+    svg.setAttribute('viewBox',laurel.getAttribute('viewBox'));
+    svg.replaceChildren();
+    Array.from(laurel.children).forEach(function (node) { svg.append(node.cloneNode(true)); });
+    svg.querySelectorAll('g').forEach(function (branch) {
+      var foliage = branch.querySelector('path'), stem = branch.querySelector('path[stroke]');
+      // Beide Stiele beginnen unten mittig; die ursprüngliche Kontur bleibt erhalten.
+      stem.setAttribute('d',stem.getAttribute('d').replace('M92.1 171.6','M100 173Q96 172 92.1 171.6'));
+      stem.setAttribute('pathLength','1'); stem.classList.add('laurel-stem');
+      var length = stem.getTotalLength(), points = [];
+      for (var j = 0; j <= 200; j++) points.push(stem.getPointAtLength(length*j/200));
+      var leaves = document.createDocumentFragment();
+      (foliage.getAttribute('d').match(/M[^Z]+Z/gi) || []).forEach(function (d) {
+        var root = d.match(/^M([\d.]+)\s+([\d.]+)/), x = Number(root[1]), y = Number(root[2]), nearest = 0, distance = Infinity;
+        points.forEach(function (point,i) { var dist = (point.x-x)*(point.x-x)+(point.y-y)*(point.y-y); if (dist < distance) { distance = dist; nearest = i; } });
+        var leaf = document.createElementNS(ns,'path'); leaf.setAttribute('d',d); leaf.classList.add('laurel-leaf');
+        leaf.style.transformOrigin = x+'px '+y+'px';
+        // 820 ms Stiel + 25 ms Vorsprung + 155 ms Blatt = insgesamt 1 Sekunde.
+        leaf.style.setProperty('--leaf-delay',(nearest/200*.82+.025).toFixed(4)+'s');
+        leaves.append(leaf);
+      });
+      foliage.replaceWith(leaves);
+    });
+    svg.lastElementChild.classList.add('laurel-star');
+  }
+  function grow(box, hoverEls) {
+    if (reduced || !('IntersectionObserver' in window)) box.classList.add('grown');
+    else {
+      var io = new IntersectionObserver(function (entries) {
+        if (entries[0].intersectionRatio < 1) return;
+        box.classList.add('grown');
+        io.disconnect();
+      }, { threshold: 1 });
+      io.observe(box);
+    }
+    Array.from(hoverEls || []).forEach(function (el) {
+      el.addEventListener('pointerenter', function (event) {
+        if (event.pointerType === 'touch' || reduced || !box.classList.contains('grown')) return;
+        el.querySelector('.laurel').getAnimations({subtree:true}).forEach(function (animation) { animation.currentTime = 0; animation.play(); });
+      });
+    });
+  }
+  return {build: build, grow: grow};
+})();

@@ -250,11 +250,11 @@ body.menu-open{overflow:hidden}
 @media(min-width:900px){.awards{padding-top:var(--space-8)}.awards-grid{gap:var(--space-6)}.award-text span{font-size:.66rem;letter-spacing:.12em;text-transform:uppercase}}
 /* Alle drei Kränze wachsen in genau 1 s: Stiele von unten nach oben, Blätter knapp dahinter aus ihrem Ansatz. */
 @media(prefers-reduced-motion:no-preference){
-  .js .awards-grid:not(.grown) .laurel-stem{stroke-dasharray:1;stroke-dashoffset:1}
-  .js .awards-grid:not(.grown) :is(.laurel-leaf,.laurel-star){transform:scale(0)}
-  .js .awards-grid.grown .laurel-stem{stroke-dasharray:1;animation:laurel-stem-grow .82s linear both}
-  .js .awards-grid.grown .laurel-leaf{animation:laurel-leaf-grow .155s cubic-bezier(.2,.65,.3,1) var(--leaf-delay) both}
-  .js .awards-grid.grown .laurel-star{transform-origin:100px 171px;animation:laurel-leaf-grow .12s ease-out both}
+  .js :is(.awards-grid,.laurel-grow):not(.grown) .laurel-stem{stroke-dasharray:1;stroke-dashoffset:1}
+  .js :is(.awards-grid,.laurel-grow):not(.grown) :is(.laurel-leaf,.laurel-star){transform:scale(0)}
+  .js :is(.awards-grid,.laurel-grow).grown .laurel-stem{stroke-dasharray:1;animation:laurel-stem-grow .82s linear both}
+  .js :is(.awards-grid,.laurel-grow).grown .laurel-leaf{animation:laurel-leaf-grow .155s cubic-bezier(.2,.65,.3,1) var(--leaf-delay) both}
+  .js :is(.awards-grid,.laurel-grow).grown .laurel-star{transform-origin:100px 171px;animation:laurel-leaf-grow .12s ease-out both}
 }
 @keyframes laurel-stem-grow{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
 @keyframes laurel-leaf-grow{from{transform:scale(0)}to{transform:scale(1)}}
