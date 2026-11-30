@@ -1226,3 +1226,8 @@ Der nachträglich formulierte Logo-Prompt mit Bewertungskriterien steht in `bran
 - Versucht: Lucas will unter Bewegung alle Rahmen-Konstruktionen der Startseite klein nebeneinander sehen, ohne Inhalt, mit ihrer Scroll-Bewegung. Außerdem soll der dunkle Scrollbalken neben der Seitenleiste weg.
 - Funktioniert: Formen und Lage aller sieben Gruppen (Galerie, Über mich, Behandlungen, Schulungen, Gutscheine, Bewertungen, Kontakt) per Chrome (CDP) aus der Startseite bei 1440 px gemessen: Clip-Pfade, SVG-Rahmen, schräge Schulungs-Fotos, Radien sowie Reihen und Spalten nach derselben Logik wie „Assemble and drift“. Als Daten (`window.PM_FRAMES`) im Styleguide, gezeichnet als kleine SVGs (Fotos leicht gefüllt, Textpanels nur Rahmen), die beim Scrollen mit denselben Werten wie die Website zusammenrücken und driften. Die alte Drei-Rahmen-Demo entfällt. Seitenleiste ohne sichtbaren Scrollbalken. Bei 1440 und 390 px geprüft: Bewegung beim Hereinscrollen sichtbar, keine Konsolenfehler, kein seitliches Scrollen.
 - Nicht funktioniert / offen: Die Formen sind ein Stand vom 30.11.; ändert sich die Startseite, muss die Messung neu laufen. Echtes Handy nicht geprüft.
+
+### Claude (Opus 5.5), 30.11.2026: Rahmen-Konstruktionen mit doppelten Fugen, ohne Galerie
+- Versucht: Lucas findet die Fugen zwischen den Rahmen einer Gruppe zu klein und will die Galerie (viele Fotos) nicht in der Übersicht.
+- Funktioniert: Jede Form wird rundum um 6 px kleiner gezeichnet, die Fugen sind damit 24 statt 12 px (auch an schrägen Kanten); Galerie aus den Daten entfernt, sechs Gruppen in drei Spalten. Bei 1440 px per Screenshot geprüft, keine Konsolenfehler.
+- Nicht funktioniert / offen: Die Verkleinerung skaliert jede Form leicht, Eckradien verändern sich dabei minimal.
