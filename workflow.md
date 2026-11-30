@@ -1196,3 +1196,8 @@ Der nachträglich formulierte Logo-Prompt mit Bewertungskriterien steht in `bran
 - Versucht: Vault, Logbuch, Projektordner und Apps (Stichprobe) nach wiederkehrender Arbeit durchsucht, daraus 20 Tool-Vorschläge abgeleitet (siehe `kurs/KURS.md`, Kurzprojekt 3).
 - Funktioniert: klare Muster (Prüfen bei 375/1440 px, Freigaben als Engpass, doppelte Regeln, handgepflegtes Logbuch).
 - Nicht funktioniert / offen: nicht der ganze Mac gelesen, nur Stichprobe. Auswahl der Idee steht aus.
+
+### Claude (Opus 5.5), 30.11.2026: v2 Maus-Verwischung zurück auf die lange Tux-Spur
+- Versucht: Lucas meldet, die Verwischung des Hintergrunds mit dem Cursor sei kaputt und habe früher perfekt funktioniert. Git-Verlauf von `service-variant.js` geprüft: Die Spur-Logik ist seit dem 10.11. unverändert, aber mit `1b65b89` (Braun-Standardwerte aus dem Regler) wurden auch die Spurwerte geändert: Verzerrung .12 → .08, Spurgröße 450 → 345, Nachleuchten .98 → .935, Wachstum 1.67 → 2.38. Mit .935 ist die Spur nach rund 0,2 s weg, die lange gekräuselte Spur nach tuxkarma.co fehlt.
+- Funktioniert: Spurwerte für Braun und Pink auf die ursprünglichen Werte (.12 / 450 / .98 / 1.67) zurückgesetzt; Farben, Glanz und Fluss bleiben. Cache `service-variant.js?v=62`. In Chrome bei 1440 px mit gleicher Mausbewegung vorher/nachher per Screenshot verglichen: vorher nur ein kurzer Rest am Cursor, jetzt die ganze Bahn sichtbar. Keine Konsolenfehler.
+- Nicht funktioniert / offen: Handy (375 px, keine Maus) nicht geprüft, dort betrifft es nur das Antippen. Ob genau diese Fassung die gemeinte ist, bestätigt Lucas.

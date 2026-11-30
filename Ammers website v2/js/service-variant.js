@@ -200,10 +200,10 @@ window.pmFlip = function (list) {
   var MOTIONS = {
     // Lucas' dial values, 10.11.2026 (evening).
     brown:{intensity:.33,accentAmount:.18,softness:.6,sheen:.08,sheenHover:.6,speed:.3,scale:3.55,warp:1.02,parallax:1,
-      displace:.08,trailSize:345,trailStrength:.45,trailDecay:.935,trailGrowth:2.38,scrollWaves:1.67,grain:.08,resolution:.99,
+      displace:.12,trailSize:450,trailStrength:.45,trailDecay:.98,trailGrowth:1.67,scrollWaves:1.67,grain:.08,resolution:.99,
       sideGutter:13.25,pDuration:367,pSize:1,pScatter:.12,pSpread:.6},
     pink:{intensity:2.4,accentAmount:.18,softness:.585,sheen:.08,sheenHover:.75,speed:.3,scale:3.6,warp:.76,parallax:1,
-      displace:.08,trailSize:345,trailStrength:.45,trailDecay:.935,trailGrowth:2.38,scrollWaves:1.67,grain:.08,resolution:.99,
+      displace:.12,trailSize:450,trailStrength:.45,trailDecay:.98,trailGrowth:1.67,scrollWaves:1.67,grain:.08,resolution:.99,
       sideGutter:13.25,pDuration:367,pSize:1,pScatter:.12,pSpread:.6}
   };
   var MOTION = MOTIONS.brown;
