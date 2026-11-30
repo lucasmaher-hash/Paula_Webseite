@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#F6EDEA">
+<meta name="theme-color" content="#744334">
 <meta name="robots" content="noindex">
 <title>PM Beauty Styleguide</title>
 <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
@@ -12,8 +12,8 @@
 <meta name="description" content="Styleguide der Marke PM Beauty: Gestaltungsprinzip, Moodboard, Logo, Farben mit Bedeutung, Schrift, Komponenten, Bewegung, Bildsprache und Anwendungen.">
 <link rel="stylesheet" href="fonts/fonts.css?v=3">
 <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f%5B%5D=gambarino%40400&amp;display=swap">
-<link rel="stylesheet" href="css/style.css?v=71">
-<link rel="stylesheet" href="css/service-panels.css?v=8">
+<link rel="stylesheet" href="css/style.css?v=82">
+<link rel="stylesheet" href="css/service-panels.css?v=83">
 <style>
 /* Nur für den Styleguide. Alle Marken-Werte kommen aus css/style.css (gleiche Datei wie die Website). */
 .sg-top{padding:var(--space-7) var(--gutter) var(--space-5);position:relative}
@@ -305,6 +305,67 @@
 .sg-write.is-on .sg-write-logo .e{animation:sgw-grow .45s cubic-bezier(.4,0,.2,1) var(--d) forwards}
 @keyframes sgw-grow{to{transform:none}}
 @media(prefers-reduced-motion:reduce){.sg-write-fill .mk{stroke-dasharray:none;fill:#fff}.sg-write-logo .e{transform:none}.sg-write.is-on .sg-write-logo path{animation:none}}
+/* ===== v2-Look (Claude, 30.11.2026): Farben, Flächen und Bewegung wie auf der Startseite von Ammers website v2.
+   Fließender Hintergrund, Rahmen-Panels (data-hv) und Ovale kommen aus js/service-variant.js und css/service-panels.css. ===== */
+body.sg{background:#744334;--hvc:color-mix(in srgb,var(--color-surface) var(--hv-mix,35%),#fff)}
+.sg .container{max-width:1240px!important;padding-left:var(--gutter)!important;padding-right:var(--gutter)!important}
+.sg main>section:not(.hero):not(.awards){padding:var(--space-9) 0 0}
+.sg main>section:not(.hero):not(.awards):last-of-type{padding-bottom:var(--space-9)}
+/* Kopf, Seitenleiste, Fuß: fast Weiß auf dem Hintergrund */
+.sg-top h1,.sg-top .lead,.sg-footer,.sg-footer a{color:var(--hvc)}
+.sg-top .lead{opacity:.9}
+.sg .sg-code{background:color-mix(in srgb,currentColor 12%,transparent)}
+.sg .badge{background:transparent;color:var(--hvc);border:1px solid color-mix(in srgb,var(--hvc) 45%,transparent);-webkit-backdrop-filter:none;backdrop-filter:none}
+.sg-profile-btn{background:var(--hvc);color:var(--color-on-surface)}
+.sg-profile-btn:hover{background:#fff}
+.sg-toc{background:color-mix(in srgb,#543327 60%,transparent);border-bottom:1px solid color-mix(in srgb,var(--hvc) 30%,transparent)}
+.sg-toc a{color:var(--hvc)}
+@media(min-width:1100px){
+  .sg-toc{background:transparent;border-right:1px solid color-mix(in srgb,var(--hvc) 35%,transparent)}
+  .sg-toc-title{color:var(--hvc)}
+  .sg-toc a{color:var(--hvc);opacity:.72}
+  .sg-toc a.is-active{color:var(--hvc);opacity:1}
+}
+.sg-footer{border-top-color:color-mix(in srgb,var(--hvc) 40%,transparent)}
+/* Linien auf dem Hintergrund: fast Weiß, leise */
+.sg main .sg-list li,.sg-type>div{border-color:color-mix(in srgb,var(--hvc) 30%,transparent)}
+.sg .sg-solid .sg-list li,.sg .sg-solid .sg-motion td{border-color:var(--color-border)}
+/* Zwei Zustände wie auf der Website:
+   .sg-solid = feste, fast weiße Fläche mit dunkler Schrift (wie die einzelnen Bewertungen),
+   .sg-panel.dark = nur der 3-px-Rahmen in fast Weiß, der Hintergrund fließt durch,
+   [data-hv] = Rahmen und Titel in Ruhe, beim Berühren füllt es sich (wie Adresse, Öffnungszeiten, Gutscheine). */
+.sg-panels,.sg-principle,.sg-meaning,.sg-do,.sg-apps,.sg-moves,.sg-swatches,.sg-photos,.sg-mood,.sg-demo-panels{gap:var(--frame-space,12px)!important}
+.sg .sg-solid{background:var(--hvc);color:var(--color-on-surface);outline:var(--frame-w,3px) solid var(--hvc);outline-offset:-1px;border:0}
+.sg .sg-solid .sg-note{color:var(--color-on-surface-muted)}
+.sg .sg-panel.dark{background:transparent;outline:var(--frame-w,3px) solid var(--hvc);outline-offset:-1px;border:0}
+.sg .hv{outline:var(--frame-w,3px) solid var(--ring);outline-offset:-1px;min-height:200px;padding:var(--space-6) var(--space-5)}
+.sg .hv .hv-det{color:var(--color-on-surface)}
+.sg .hv .sg-note{color:var(--color-on-surface-muted)}
+.sg .sg-swatch figcaption{gap:0;line-height:1.45}
+.sg .sg-app .cap{background:transparent}
+.sg .sg-meaning .bar{border:0}
+.sg .sg-radii span{background:transparent;border:var(--frame-w,3px) solid var(--color-button)}
+.sg .sg-space span{background:var(--color-button)}
+.sg .sg-hue .mark::before{border-color:var(--hvc);box-shadow:none}
+/* Bewegung */
+@media(max-width:899px){.sg-moves{grid-template-columns:1fr}.sg-move.wide{grid-column:auto}}
+.sg .sg-move.bare{background:transparent;border:0;outline:0;padding:0}
+.sg-flow-demo{display:grid;place-items:center;border-radius:var(--rounded-lg);border:1px dashed color-mix(in srgb,var(--hvc) 55%,transparent)}
+.sg-flow-demo span{font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;opacity:.85}
+.sg-drift{display:flex;align-items:center;justify-content:center;gap:12px;cursor:default}
+.sg-drift span{display:block;width:24%;border:var(--frame-w,3px) solid var(--hvc);border-radius:var(--rounded-lg)}
+.sg-drift span:nth-child(1){height:70%}.sg-drift span:nth-child(2){height:92%}.sg-drift span:nth-child(3){height:58%}
+.sg-type-demo .contact-panel.hv{max-width:420px}
+.sg-fab-demo{display:grid;place-items:center;cursor:default}
+.sg-fab{display:grid;place-items:center;width:96px;height:96px;border-radius:50%;background:var(--hvc);color:var(--color-on-surface)!important;font-size:.8rem;line-height:1.2;text-align:center}
+.sg .sg-ovals{margin-top:var(--space-3)}
+.sg .service-oval .service-oval-title{color:inherit!important}
+@media(max-width:899px){.sg-stage .e{height:auto;width:100%;max-height:120px}}
+@media(min-width:900px){.sg-move.span2{grid-column:span 2}}
+.sg-principle>*,.sg-moves>*{min-width:0}
+@media(max-width:899px){.sg-stage .grow-word{font-size:.95rem}.sg-pmctl{grid-template-columns:minmax(0,1fr)}.sg-pmctl label.wide{grid-column:auto}}
+.sg main output,.sg .sg-logo-sizes figcaption,.sg main label{color:var(--hvc)}
+.sg .sg-solid output,.sg .sg-solid label>span:first-child{color:var(--color-on-surface-muted)}
 .sg-glow-panel.is-lit{background-image:radial-gradient(circle 240px at var(--gx) var(--gy),hsl(var(--tone-h) calc(var(--tone-s) * 1%) 42% / .24) 0%,hsl(var(--tone-h) calc(var(--tone-s) * 1%) 42% / .096) 45%,transparent 100%);background-origin:border-box}
 </style>
 </head>
@@ -313,9 +374,9 @@
 <header class="container sg-top">
   <a class="btn btn-sm sg-profile-btn" href="markenprofil.html">Markenprofil <span class="btn-ic" aria-hidden="true"><svg viewBox="0 0 12 12"><path d="M3.5 8.5l5-5M4.5 3.5h4v4" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
   <h1>Styleguide</h1>
-  <p class="lead">Wie PM Beauty aussieht, klingt und sich bewegt. Alle Farben, Schriften und Bausteine auf dieser Seite kommen aus derselben CSS-Datei wie die Website (<span class="sg-code">css/style.css</span>). Aktuelle Bausteine und ein gekennzeichneter früherer Logo-Versuch sind hier dokumentiert.</p>
+  <p class="lead">Wie PM Beauty aussieht, klingt und sich bewegt, im Look der Website v2: ein fließender Hintergrund in Braun und Pink, fast weiße Rahmen und Panels, die sich beim Berühren öffnen. Alle Werte kommen aus denselben Dateien wie die Website (<span class="sg-code">css/style.css</span>, <span class="sg-code">css/service-panels.css</span>, <span class="sg-code">js/service-variant.js</span>).</p>
   <div class="badges" style="margin-top:var(--space-5)">
-    <span class="badge">Stand 21.10.2026</span>
+    <span class="badge">Stand 30.11.2026</span>
     <span class="badge">Beauty &amp; PMU Studio · München</span>
     <a class="badge ul" href="index.html" style="text-decoration:none">Zur Website ↗</a>
   </div>
@@ -346,11 +407,11 @@
     <div class="container">
       <span class="eyebrow">01 · Marke</span>
       <h2 id="marke-h">Präzision. Eleganz. Qualität.</h2>
-      <p class="intro">Studio von Paula Maher in München. Präzision, gepflegte Eleganz und Qualität sind die Werte der Marke, sichtbar gemacht durch ein Prinzip: die Mitte. Ausführlich im <a class="ul" href="markenprofil.html">Markenprofil</a>.</p>
+      <p class="intro">Studio von Paula Maher in München. Präzision, gepflegte Eleganz und Qualität sind die Werte der Marke, sichtbar gemacht durch ein Prinzip: die Mitte. Ausführlich im <a class="ul" href="markenprofil.html">Markenprofil</a>. Die drei Panels verhalten sich wie auf der Website: Maus darüber oder antippen.</p>
       <div class="sg-panels three">
-        <div class="sg-panel"><h3>Präzision</h3><p class="sg-note" style="margin-top:8px">Saubere Konturen im Monogramm und ein Raster aus festen Abständen. Nichts sitzt „ungefähr“.</p></div>
-        <div class="sg-panel"><h3>Gepflegte Eleganz</h3><p class="sg-note" style="margin-top:8px">Klare Formen, glänzende Oberflächen und sanftes Pink. Feminin, aufgeräumt und bis ins Detail gepflegt.</p></div>
-        <div class="sg-panel dark theme-pink"><h3>Qualität</h3><p class="sg-note" style="margin-top:8px">Echte Fotos aus dem Studio, echte Bewertungen, klare Standards. Keine erfundenen Versprechen.</p></div>
+        <div class="sg-panel" data-hv="Präzision"><h3>Präzision</h3><p class="sg-note" style="margin-top:8px">Saubere Konturen im Monogramm und ein Raster aus festen Abständen. Nichts sitzt „ungefähr“.</p></div>
+        <div class="sg-panel" data-hv="Gepflegte Eleganz"><h3>Gepflegte Eleganz</h3><p class="sg-note" style="margin-top:8px">Klare Formen, glänzende Oberflächen und sanftes Pink. Feminin, aufgeräumt und bis ins Detail gepflegt.</p></div>
+        <div class="sg-panel" data-hv="Qualität"><h3>Qualität</h3><p class="sg-note" style="margin-top:8px">Echte Fotos aus dem Studio, echte Bewertungen, klare Standards. Keine erfundenen Versprechen.</p></div>
       </div>
     </div>
   </section>
@@ -363,15 +424,16 @@
       <h2 id="prinzip-h">Alles beginnt in der Mitte.</h2>
       <p class="intro">Die Mitte bleibt das Ordnungsprinzip für Linien, Formen und Bewegung. Das neue Monogramm bringt ihre Handschrift dazu. Vorbild ist Paulas Handwerk: Brauen und Lippen werden von der Mittelachse des Gesichts aus gezeichnet.</p>
       <div class="sg-principle">
-        <div class="sg-panel"><div class="sg-stage"><svg class="e" viewBox="30 -20 1590 950" fill="currentColor" aria-hidden="true"><use href="#pm10"/></svg></div><div><h3>Im Logo</h3><p class="sg-note">Ein durchgehender Zug, der P-Stamm abgesetzt. Linie und Spitzen liegen auf einem gemeinsamen Rahmen.</p></div></div>
-        <div class="sg-panel"><div class="sg-stage"><span class="grow-word">Termin buchen<span class="grow-line"></span></span></div><div><h3>Linien</h3><p class="sg-note">Jede Hover-Linie wächst aus der Mitte des Wortes nach außen, nie von links.</p></div></div>
-        <div class="sg-panel"><div class="sg-stage"><svg class="grow-wreath" aria-hidden="true"><use href="#laurel"/></svg></div><div><h3>Formen</h3><p class="sg-note">Lorbeerkränze und aufklappende Inhalte öffnen sich aus ihrem Zentrum.</p></div></div>
-        <div class="sg-panel"><div class="sg-stage"><div class="screen"><span></span></div></div><div><h3>Bewegung</h3><p class="sg-note">Eine geöffnete Behandlungs-Kategorie gleitet in die Mitte des Bildschirms.</p></div></div>
+        <div class="sg-solid sg-panel"><div class="sg-stage"><svg class="e" viewBox="30 -20 1590 950" fill="currentColor" aria-hidden="true"><use href="#pm10"/></svg></div><div><h3>Im Logo</h3><p class="sg-note">Ein durchgehender Zug, der P-Stamm abgesetzt. Linie und Spitzen liegen auf einem gemeinsamen Rahmen.</p></div></div>
+        <div class="sg-solid sg-panel"><div class="sg-stage"><span class="grow-word">Termin buchen<span class="grow-line"></span></span></div><div><h3>Linien</h3><p class="sg-note">Jede Hover-Linie wächst aus der Mitte des Wortes nach außen, nie von links.</p></div></div>
+        <div class="sg-solid sg-panel"><div class="sg-stage"><svg class="grow-wreath" aria-hidden="true"><use href="#laurel"/></svg></div><div><h3>Formen</h3><p class="sg-note">Lorbeerkränze und aufklappende Inhalte öffnen sich aus ihrem Zentrum.</p></div></div>
+        <div class="sg-solid sg-panel"><div class="sg-stage"><div class="screen"><span></span></div></div><div><h3>Bewegung</h3><p class="sg-note">In Ruhe steht nur der Titel in der Mitte des Panels. Beim Berühren wandert er an seinen Platz.</p></div></div>
       </div>
       <h3 class="sg-h">So wird es angewendet</h3>
       <ul class="sg-list">
         <li><strong>Erscheinen:</strong> Elemente wachsen aus ihrer Mitte, nichts fliegt seitlich herein.</li>
         <li><strong>Achse:</strong> Was mittig steht, steht exakt mittig, sonst bewusst bündig.</li>
+        <li><strong>Rahmen:</strong> Panels zeigen in Ruhe nur ihren Rahmen und den Titel in der Mitte. Erst beim Berühren füllen sie sich.</li>
         <li><strong>Test ohne Logo:</strong> Ohne Logo bleibt die Marke an mittig wachsenden Linien und Formen erkennbar.</li>
       </ul>
     </div>
@@ -405,21 +467,21 @@
   </section>
 
   <!-- Logo -->
-  <section id="logo" aria-labelledby="logo-h">
+  <section id="logo" class="theme-pink" aria-labelledby="logo-h">
     <div class="container">
       <span class="eyebrow">04 · Logo</span>
       <h2 id="logo-h">Das gezeichnete PM-Monogramm.</h2>
       <p class="intro">Ein durchgehender Zug verbindet P und M, der P-Stamm steht abgesetzt davor. Gezeichnet nach Lucas’ Handskizze: gerade Linien, runde Ecken, die obere Linie und beide M-Spitzen auf einer Höhe, oben links ein Schnörkel, unten rechts ein Schwung mit Tropfen-Ende. Die Strichbreite wechselt nur in den Kurven, wie bei einem Stift.</p>
       <div class="sg-panels">
-        <div class="sg-panel raised sg-logo sg-pm10" style="color:var(--color-primary)"><svg viewBox="30 -20 1590 950" fill="currentColor" role="img" aria-label="PM-Monogramm"><use href="#pm10"/></svg></div>
-        <div class="sg-panel dark sg-logo sg-pm10" style="color:var(--color-on-primary)"><svg viewBox="30 -20 1590 950" fill="currentColor" aria-hidden="true" focusable="false"><use href="#pm10"/></svg></div>
+        <div class="sg-solid sg-panel raised sg-logo sg-pm10" style="color:var(--color-primary)"><svg viewBox="30 -20 1590 950" fill="currentColor" role="img" aria-label="PM-Monogramm"><use href="#pm10"/></svg></div>
+        <div class="sg-panel dark sg-logo sg-pm10" style="color:var(--hvc)"><svg viewBox="30 -20 1590 950" fill="currentColor" aria-hidden="true" focusable="false"><use href="#pm10"/></svg></div>
       </div>
       <div class="sg-pmctl">
         <label><span>Strichstärke</span><input type="range" class="pm10-width" min="0" max="20" step="1" value="12" aria-label="Strichstärke"><output class="pm10-width-out">120 %</output></label>
         <div class="sg-pmbtns"><button type="button" class="sg-pmbtn" id="pm10Svg">SVG dieser Stärke laden</button></div>
       </div>
       <h3 class="sg-h">Größen</h3>
-      <div class="sg-logo-sizes" style="color:var(--color-primary)">
+      <div class="sg-logo-sizes" style="color:var(--hvc)">
         <figure><div style="width:64px"><svg viewBox="30 -20 1590 950" fill="currentColor" aria-hidden="true" focusable="false"><use href="#pm10s"/></svg></div><figcaption>64 px · Header Handy</figcaption></figure>
         <figure><div style="width:72px"><svg viewBox="30 -20 1590 950" fill="currentColor" aria-hidden="true" focusable="false"><use href="#pm10s"/></svg></div><figcaption>72 px · Header Desktop</figcaption></figure>
         <figure><div style="width:220px"><svg viewBox="30 -20 1590 950" fill="currentColor" aria-hidden="true" focusable="false"><use href="#pm10"/></svg></div><figcaption>220 px · Print, Social</figcaption></figure>
@@ -432,53 +494,60 @@
   <section id="farben" aria-labelledby="farben-h">
     <div class="container">
       <span class="eyebrow">05 · Farben</span>
-      <h2 id="farben-h">Zwei Farbwelten. Eine ruhige Sprache.</h2>
-      <p class="intro">Braun ist der Grundton, gedämpftes Pink steht nur für Behandlungen und Bewertungen. Kein reines Schwarz oder Weiß.</p>
-      <div class="theme-brown"><h3 class="sg-h">Braun</h3><div class="sg-swatches">
-        <figure class="sg-swatch"><div class="chip" style="background:var(--color-background)"></div><figcaption><b>Background</b><span class="sg-code">--color-background</span>Seitenhintergrund</figcaption></figure>
-        <figure class="sg-swatch"><div class="chip" style="background:var(--color-surface)"></div><figcaption><b>Surface</b><span class="sg-code">--color-surface</span>Panels und Karten</figcaption></figure>
-        <figure class="sg-swatch"><div class="chip" style="background:var(--color-button)"></div><figcaption><b>Button</b><span class="sg-code">--color-button</span>Hauptaktionen</figcaption></figure>
-        <figure class="sg-swatch"><div class="chip" style="background:var(--color-accent)"></div><figcaption><b>Accent</b><span class="sg-code">--color-accent</span>Icons und Akzente</figcaption></figure>
-        <figure class="sg-swatch"><div class="chip" style="background:var(--color-on-surface)"></div><figcaption><b>Text</b><span class="sg-code">--color-on-surface</span>Überschriften und Fließtext</figcaption></figure>
-      </div></div>
-      <div class="theme-pink"><h3 class="sg-h">Pink</h3><div class="sg-swatches">
-        <figure class="sg-swatch"><div class="chip" style="background:var(--color-background)"></div><figcaption><b>Background</b><span class="sg-code">--color-background</span>Seitenhintergrund</figcaption></figure>
-        <figure class="sg-swatch"><div class="chip" style="background:var(--color-surface)"></div><figcaption><b>Surface</b><span class="sg-code">--color-surface</span>Panels und Karten</figcaption></figure>
-        <figure class="sg-swatch"><div class="chip" style="background:var(--color-button)"></div><figcaption><b>Button</b><span class="sg-code">--color-button</span>Hauptaktionen</figcaption></figure>
-        <figure class="sg-swatch"><div class="chip" style="background:var(--color-accent)"></div><figcaption><b>Accent</b><span class="sg-code">--color-accent</span>Icons und Akzente</figcaption></figure>
-        <figure class="sg-swatch"><div class="chip" style="background:var(--color-on-surface)"></div><figcaption><b>Text</b><span class="sg-code">--color-on-surface</span>Überschriften und Fließtext</figcaption></figure>
-      </div></div>
+      <h2 id="farben-h">Zwei Farbwelten, die ineinander fließen.</h2>
+      <p class="intro">Braun ist der Grundton, Pink der zweite Ton. Beide fließen als dunkle, weiche Flächen hinter der Seite und wechseln von Abschnitt zu Abschnitt. Darauf stehen Schrift und Rahmen in einem fast weißen Ton der jeweiligen Palette. Kein reines Schwarz, kein reines Weiß.</p>
+      <h3 class="sg-h">Braun · Hintergrund</h3><div class="sg-swatches">
+        <figure class="sg-swatch sg-solid"><div class="chip" style="background:#744334"></div><figcaption><b>Basis</b>#744334 · Grundfläche</figcaption></figure>
+        <figure class="sg-swatch sg-solid"><div class="chip" style="background:#896b5d"></div><figcaption><b>Ton 1</b>#896B5D · hell</figcaption></figure>
+        <figure class="sg-swatch sg-solid"><div class="chip" style="background:#6f594d"></div><figcaption><b>Ton 2</b>#6F594D · mittel</figcaption></figure>
+        <figure class="sg-swatch sg-solid"><div class="chip" style="background:#543327"></div><figcaption><b>Ton 3</b>#543327 · tief</figcaption></figure>
+        <figure class="sg-swatch sg-solid"><div class="chip" style="background:#d4a8af"></div><figcaption><b>Akzent</b>#D4A8AF · Lichtkante, aus dem Pink</figcaption></figure>
+      </div>
+      <h3 class="sg-h">Pink · Hintergrund</h3><div class="sg-swatches">
+        <figure class="sg-swatch sg-solid"><div class="chip" style="background:#825558"></div><figcaption><b>Basis</b>#825558 · Grundfläche</figcaption></figure>
+        <figure class="sg-swatch sg-solid"><div class="chip" style="background:#915f69"></div><figcaption><b>Ton 1</b>#915F69 · hell</figcaption></figure>
+        <figure class="sg-swatch sg-solid"><div class="chip" style="background:#8b656e"></div><figcaption><b>Ton 2</b>#8B656E · mittel</figcaption></figure>
+        <figure class="sg-swatch sg-solid"><div class="chip" style="background:#754851"></div><figcaption><b>Ton 3</b>#754851 · tief</figcaption></figure>
+        <figure class="sg-swatch sg-solid"><div class="chip" style="background:#d8c4ba"></div><figcaption><b>Akzent</b>#D8C4BA · Lichtkante, aus dem Braun</figcaption></figure>
+      </div>
+      <h3 class="sg-h">Davor</h3><div class="sg-swatches">
+        <figure class="sg-swatch sg-solid"><div class="chip" style="background:#f9f3f1"></div><figcaption><b>Rahmen Braun</b>#F9F3F1 · Fläche 35 % + Weiß</figcaption></figure>
+        <figure class="sg-swatch sg-solid"><div class="chip" style="background:#f7eef0"></div><figcaption><b>Rahmen Pink</b>#F7EEF0 · Fläche 35 % + Weiß</figcaption></figure>
+        <figure class="sg-swatch sg-solid"><div class="chip" style="background:#745449"></div><figcaption><b>Text Braun</b>#745449 · im offenen Panel</figcaption></figure>
+        <figure class="sg-swatch sg-solid"><div class="chip" style="background:#634046"></div><figcaption><b>Text Pink</b>#634046 · im offenen Panel</figcaption></figure>
+        <figure class="sg-swatch sg-solid"><div class="chip" style="background:#a17463"></div><figcaption><b>Button</b>#A17463 · Hauptaktion</figcaption></figure>
+      </div>
       <h3 class="sg-h">Bedeutung</h3>
       <div class="sg-meaning">
-        <div class="sg-panel raised theme-brown">
-          <div class="bar"><span style="background:var(--color-background)"></span><span style="background:var(--color-surface)"></span><span style="background:var(--color-button)"></span><span style="background:var(--color-accent)"></span><span style="background:var(--color-primary)"></span></div>
+        <div class="sg-solid sg-panel raised theme-brown">
+          <div class="bar"><span style="background:#543327"></span><span style="background:#6f594d"></span><span style="background:#744334"></span><span style="background:#896b5d"></span><span style="background:#d4a8af"></span></div>
           <h3>Braun: das Studio und Paula</h3>
           <dl>
-            <dt>Was es meint</dt><dd>Haut, Kaffee, helles Holz, Leder. Warm, geerdet, verlässlich. Braun ist der Grundton für alles, was Paula über sich und ihr Studio sagt: Über mich, Schulungen, Gutscheine, Kontakt.</dd>
-            <dt>Dunkles Braun als Kontur</dt><dd>Text und Logo stehen in einem tiefen Braun statt in Schwarz. Es zieht Kanten wie ein Brauenstift: deutlich, aber nie hart.</dd>
+            <dt>Was es meint</dt><dd>Haut, Kaffee, helles Holz, Leder. Warm, geerdet, verlässlich. Braun ist der Grundton: Die Seite beginnt braun, und jeder zweite Abschnitt fließt in Braun.</dd>
+            <dt>Dunkles Braun als Fläche</dt><dd>Im offenen Panel steht Text in tiefem Braun statt Schwarz. Auf dem Hintergrund kehrt es sich um: Das Braun wird zur Fläche, Schrift und Rahmen werden fast weiß. Deutlich, aber nie hart, wie ein Brauenstift.</dd>
             <dt>Taupe <span class="sg-code">#A39588</span></dt><dd>Der Wandton aus Paulas Porträt im Hero. Er verbindet Foto und Fläche, sodass das Bild in die Seite übergeht.</dd>
           </dl>
         </div>
-        <div class="sg-panel raised theme-pink">
-          <div class="bar"><span style="background:var(--color-background)"></span><span style="background:var(--color-surface)"></span><span style="background:var(--color-button)"></span><span style="background:var(--color-accent)"></span><span style="background:var(--color-primary)"></span></div>
+        <div class="sg-solid sg-panel raised theme-pink">
+          <div class="bar"><span style="background:#754851"></span><span style="background:#8b656e"></span><span style="background:#825558"></span><span style="background:#915f69"></span><span style="background:#d8c4ba"></span></div>
           <h3>Pink: die Behandlung und das Ergebnis</h3>
           <dl>
             <dt>Was es meint</dt><dd>Lippen, Rouge, frisch durchblutete Haut nach einer Behandlung. Pink steht für das, was am Körper passiert.</dd>
-            <dt>Wo es erscheint</dt><dd>Nur in zwei Abschnitten: bei den Behandlungen (was Paula macht) und bei den Bewertungen (was Kundinnen danach sagen). Dazwischen bleibt die Seite braun. So bleibt Pink ein Akzent und wird nie zur Dekoration.</dd>
-            <dt>Gedämpft, nicht grell</dt><dd>Sättigung 35 statt Bonbon-Pink. Das hält Abstand zur lauten „Glitzer“-Ästhetik, die die Marke nicht sein will.</dd>
+            <dt>Wo es erscheint</dt><dd>Im Wechsel mit Braun: Jeder zweite Abschnitt fließt in Pink, beim Scrollen blendet die Farbe in 0,9 s über. So wird Pink zum Rhythmus der Seite statt zur Dekoration.</dd>
+            <dt>Gedämpft, nicht grell</dt><dd>Sättigung 21 statt Bonbon-Pink. Das hält Abstand zur lauten „Glitzer“-Ästhetik, die die Marke nicht sein will.</dd>
           </dl>
         </div>
       </div>
       <h3 class="sg-h">Harmonie</h3>
-      <div class="sg-panel raised sg-wheel">
-        <div class="sg-hue" role="img" aria-label="Farbkreis: Braun bei 16 Grad und Pink bei 351 Grad liegen 25 Grad auseinander"><span class="ring"></span><span class="mark theme-brown" style="--a:16deg;--c:var(--color-button)"></span><span class="mark theme-pink" style="--a:351deg;--c:var(--color-button)"></span><span class="mid">25°<br>Abstand</span></div>
-        <p>Braun (Farbton 16°) und Pink (351°) liegen auf dem Farbkreis nur 25° auseinander: eine <strong>analoge Harmonie</strong> im warmen Rotbereich. Beide haben fast dieselbe Sättigung (38 und 35) und werden mit denselben Formeln in Helligkeitsstufen zerlegt. Deshalb wirken sie wie eine Familie: Der Wechsel zwischen Braun und Pink ist ein Temperaturwechsel, kein Bruch. Kontraste entstehen über Helligkeit, nicht über bunte Gegenfarben.</p>
+      <div class="sg-solid sg-panel raised sg-wheel">
+        <div class="sg-hue" role="img" aria-label="Farbkreis: Braun bei 14 Grad und Pink bei 356 Grad liegen 18 Grad auseinander"><span class="ring"></span><span class="mark" style="--a:14deg;--c:#744334"></span><span class="mark" style="--a:356deg;--c:#825558"></span><span class="mid">18°<br>Abstand</span></div>
+        <p>Die Basis Braun (Farbton 14°) und die Basis Pink (356°) liegen auf dem Farbkreis nur 18° auseinander: eine <strong>analoge Harmonie</strong> im warmen Rotbereich. Pink ist ruhiger gesättigt (21 statt 38) und etwas heller (42 statt 33 % Helligkeit). Deshalb wirkt der Wechsel beim Scrollen wie ein Temperaturwechsel, kein Bruch. Kontraste entstehen über Helligkeit: dunkle Flächen, fast weiße Schrift und Rahmen.</p>
       </div>
     </div>
   </section>
 
   <!-- Schrift -->
-  <section id="schrift" aria-labelledby="schrift-h">
+  <section id="schrift" class="theme-pink" aria-labelledby="schrift-h">
     <div class="container">
       <span class="eyebrow">06 · Schrift</span>
       <h2 id="schrift-h">Gambarino &amp; Instrument Sans.</h2>
@@ -494,13 +563,13 @@
   </section>
 
   <!-- Raster -->
-  <section id="raster" class="theme-pink" aria-labelledby="raster-h">
+  <section id="raster" aria-labelledby="raster-h">
     <div class="container">
       <span class="eyebrow">07 · Abstände &amp; Radien</span>
       <h2 id="raster-h">Ein Raster, große Radien.</h2>
-      <p class="intro">Abstände aus einer Skala von 4 bis 112 px, Inhalt höchstens 1240 px breit, Panels dicht nebeneinander (8 px Handy, 10 px Desktop).</p>
+      <p class="intro">Abstände aus einer Skala von 4 bis 112 px. Jeder Rahmen ist 3 px stark, zwischen zwei Rahmen liegen 12 px (3 px Rahmen, 6 px frei, 3 px Rahmen). Am Desktop 13,25 vw Seitenrand, Abschnitte 25 % luftiger als die erste Fassung.</p>
       <div class="sg-panels">
-        <div class="sg-panel raised">
+        <div class="sg-solid sg-panel raised">
           <div class="sg-space">
             <div><b>4 px</b><span style="width:4px"></span></div>
             <div><b>8 px</b><span style="width:8px"></span></div>
@@ -513,7 +582,7 @@
             <div><b>112 px</b><span style="width:112px"></span></div>
           </div>
         </div>
-        <div class="sg-panel raised">
+        <div class="sg-solid sg-panel raised">
           <div class="sg-radii">
             <figure><span style="border-radius:8px"></span>8 px · klein</figure>
             <figure><span style="border-radius:16px"></span>16 px · Kacheln</figure>
@@ -521,14 +590,14 @@
             <figure><span style="border-radius:32px"></span>32 px · Panels (Handy 22)</figure>
             <figure><span style="border-radius:999px"></span>Pille · Buttons</figure>
           </div>
-          <p class="sg-note" style="margin-top:var(--space-5)">Nichts ist scharfkantig. Am Handy sind Panels und Fotos etwa 30 % weniger rund. Breakpoints: 560, 900 und 1024 px (Navigation).</p>
+          <p class="sg-note" style="margin-top:var(--space-5)">Nichts ist scharfkantig. Rahmen und Flächen teilen sich einen Radius, auch an abgeschnittenen Ecken (Über mich, Bewertungen). Am Handy sind Panels und Fotos etwa 30 % weniger rund. Breakpoints: 560, 900 und 1024 px (Navigation).</p>
         </div>
       </div>
     </div>
   </section>
 
   <!-- Komponenten -->
-  <section id="komponenten" aria-labelledby="komp-h">
+  <section id="komponenten" class="theme-pink" aria-labelledby="komp-h">
     <div class="container">
       <span class="eyebrow">08 · Komponenten</span>
       <h2 id="komp-h">Bausteine der Website.</h2>
@@ -572,19 +641,13 @@
       </ul>
       <p class="sg-note" style="margin-top:var(--space-3)">Lorbeerkranz als selbst erzeugtes SVG-Symbol in Accent. Nur belegte Zahlen.</p>
 
-      <h3 class="sg-h">Akkordeon</h3>
-      <div class="accordion theme-pink">
-        <details>
-          <summary><h3>Wimpernbehandlungen</h3><span class="summary-meta"><span class="count">7 Leistungen</span><span class="indicator" aria-hidden="true"></span></span></summary>
-          <div class="service-panel">
-            <ul class="service-list">
-              <li><span class="name">Name der Leistung</span><span class="desc">Ein Satz Beschreibung, ohne Preis. Preise stehen nur bei der Buchung.</span></li>
-              <li><span class="name">Zweite Leistung</span><span class="desc">18 px Luft oben und unten pro Eintrag.</span></li>
-            </ul>
-          </div>
-        </details>
+      <h3 class="sg-h">Ovale</h3>
+      <div class="service-ovals sg-ovals">
+        <div class="service-oval" tabindex="0" role="group" aria-label="Maniküre"><h3 class="service-oval-title">Maniküre</h3><ul class="service-oval-list"><li><a href="https://beautinda.de/book/hebb68m5vleBjoPRrOEG3Bi5mP43/orders" target="_blank" rel="noopener">Russische Maniküre inkl. Klarlack<span class="arr" aria-hidden="true">↗</span></a></li><li><a href="https://beautinda.de/book/hebb68m5vleBjoPRrOEG3Bi5mP43/orders" target="_blank" rel="noopener">Shellack<span class="arr" aria-hidden="true">↗</span></a></li><li><a href="https://beautinda.de/book/hebb68m5vleBjoPRrOEG3Bi5mP43/orders" target="_blank" rel="noopener">Neumodellage Gel<span class="arr" aria-hidden="true">↗</span></a></li><li><a href="https://beautinda.de/book/hebb68m5vleBjoPRrOEG3Bi5mP43/orders" target="_blank" rel="noopener">Auffüllen Gel<span class="arr" aria-hidden="true">↗</span></a></li><li><a href="https://beautinda.de/book/hebb68m5vleBjoPRrOEG3Bi5mP43/orders" target="_blank" rel="noopener">French / Babyboomer<span class="arr" aria-hidden="true">↗</span></a></li><li><a href="https://beautinda.de/book/hebb68m5vleBjoPRrOEG3Bi5mP43/orders" target="_blank" rel="noopener">Aufwendiges Design<span class="arr" aria-hidden="true">↗</span></a></li></ul></div>
+        <div class="service-oval" tabindex="0" role="group" aria-label="Wimpern &amp; Brauen"><h3 class="service-oval-title">Wimpern &amp; Brauen</h3><ul class="service-oval-list"><li><a href="https://beautinda.de/book/hebb68m5vleBjoPRrOEG3Bi5mP43/orders" target="_blank" rel="noopener">Korean Lashlift<span class="arr" aria-hidden="true">↗</span></a></li><li><a href="https://beautinda.de/book/hebb68m5vleBjoPRrOEG3Bi5mP43/orders" target="_blank" rel="noopener">Korean Lashlift &amp; Browlift<span class="arr" aria-hidden="true">↗</span></a></li><li><a href="https://beautinda.de/book/hebb68m5vleBjoPRrOEG3Bi5mP43/orders" target="_blank" rel="noopener">Wimpernverlängerung 1:1 Technik<span class="arr" aria-hidden="true">↗</span></a></li><li><a href="https://beautinda.de/book/hebb68m5vleBjoPRrOEG3Bi5mP43/orders" target="_blank" rel="noopener">Wimpernverlängerung 2–5D Volumen<span class="arr" aria-hidden="true">↗</span></a></li><li><a href="https://beautinda.de/book/hebb68m5vleBjoPRrOEG3Bi5mP43/orders" target="_blank" rel="noopener">Korean Browlift<span class="arr" aria-hidden="true">↗</span></a></li><li><a href="https://beautinda.de/book/hebb68m5vleBjoPRrOEG3Bi5mP43/orders" target="_blank" rel="noopener">Brow Shape &amp; Tint<span class="arr" aria-hidden="true">↗</span></a></li></ul></div>
+        <div class="service-oval" tabindex="0" role="group" aria-label="Haut &amp; Permanent Make-up"><h3 class="service-oval-title">Haut &amp; Permanent Make-up</h3><ul class="service-oval-list"><li><a href="https://beautinda.de/book/hebb68m5vleBjoPRrOEG3Bi5mP43/orders" target="_blank" rel="noopener">Microblading<span class="arr" aria-hidden="true">↗</span></a></li><li><a href="https://beautinda.de/book/hebb68m5vleBjoPRrOEG3Bi5mP43/orders" target="_blank" rel="noopener">Powderbrows<span class="arr" aria-hidden="true">↗</span></a></li><li><a href="https://beautinda.de/book/hebb68m5vleBjoPRrOEG3Bi5mP43/orders" target="_blank" rel="noopener">Lippenpigmentierung<span class="arr" aria-hidden="true">↗</span></a></li><li><a href="https://beautinda.de/book/hebb68m5vleBjoPRrOEG3Bi5mP43/orders" target="_blank" rel="noopener">Aquafacial &amp; Microneedling<span class="arr" aria-hidden="true">↗</span></a></li><li><a href="https://beautinda.de/book/hebb68m5vleBjoPRrOEG3Bi5mP43/orders" target="_blank" rel="noopener">Classic Glow Facial<span class="arr" aria-hidden="true">↗</span></a></li><li><a href="https://beautinda.de/book/hebb68m5vleBjoPRrOEG3Bi5mP43/orders" target="_blank" rel="noopener">Dermaplaning<span class="arr" aria-hidden="true">↗</span></a></li></ul></div>
       </div>
-      <p class="sg-note" style="margin-top:var(--space-3)">Rundes Plus wird zum Minus. Auf der Website ist immer nur eine Kategorie offen, und die Seite gleitet zur geöffneten Kategorie.</p>
+      <p class="sg-note" style="margin-top:var(--space-4)">Die Behandlungen als drei Ovale: in Ruhe nur Rahmen und Titel in der Mitte, beim Berühren füllt sich das Oval und zeigt sechs echte Leistungen seiner Gruppe, jede führt zur Buchung. Auf der Startseite stehen die drei am Desktop als Rahmenformen mit schrägen Kanten dicht nebeneinander (12 px Fugen), am Handy als Ovale untereinander wie hier.</p>
     </div>
   </section>
 
@@ -593,33 +656,19 @@
     <div class="container">
       <span class="eyebrow">09 · Bewegung</span>
       <h2 id="bewegung-h">Ruhig, nie verspielt.</h2>
-      <p class="intro">Eine Kurve für fast alles: <span class="sg-code">cubic-bezier(.4, 0, .2, 1)</span>, schnell los und weich aus. Bei „Bewegung reduzieren“ keine Animation.</p>
+      <p class="intro">Der Hintergrund fließt ständig, alles davor bleibt ruhig und bewegt sich nur, wenn man es berührt. Eine Kurve für fast alles: <span class="sg-code">cubic-bezier(.4, 0, .2, 1)</span>, schnell los und weich aus. Bei „Bewegung reduzieren“ fallen die Übergänge weg.</p>
       <div class="sg-moves">
-        <article class="sg-move sg-nail-demo" id="nagelpanels">
-          <div class="service-sections" id="sgNails"></div>
-          <h3>Eine Oberfläche, fünf Looks.</h3>
-          <p class="sg-note">Links mit Maus, Fingertipp oder Pfeiltasten eine Behandlung auswählen, rechts reagiert der Nagel: Basic wächst, French blendet die Spitze ein, Color wechselt die Farbe, Ornament setzt Steine und Glow bewegt den Schimmer. Dieselbe Komponente wie im Behandlungsbereich der Vorschau. Abstrakte Gestaltungsstudien.</p>
+        <article class="sg-move bare wide">
+          <div class="sg-move-stage sg-flow-demo"><span>Hier die Maus bewegen</span></div>
+          <h3>Fließender Hintergrund</h3>
+          <p class="sg-note">Hinter allen Rahmen falten sich große, weiche Farbflächen in einer 14,6-s-Schleife. Der Zeiger hinterlässt eine Spur, die die Flächen verwirbelt und langsam ausläuft. Beim Scrollen wechselt die Farbe mit jedem Abschnitt zwischen Braun und Pink. Der Hintergrund dieser Seite ist derselbe wie auf der Website.</p>
         </article>
-        <article class="sg-move wide">
-          <div class="sg-move-stage sg-glow-demo" id="glowDemo">
-            <div class="sg-glow-panel theme-pink">Pink</div>
-            <div class="sg-glow-panel theme-brown">Braun</div>
-          </div>
-          <h3>Panel-Glow</h3>
-          <p class="sg-note">Ein weicher, dunklerer Schein folgt dem Cursor mit leichter Verzögerung und liegt unter Text und Bildern. Hier mit doppeltem Kontrast, auf der Website halb so stark.</p>
+        <article class="sg-move bare">
+          <div class="sg-move-stage sg-drift" id="driftDemo"><span></span><span></span><span></span></div>
+          <h3>Zusammensetzen und Driften</h3>
+          <p class="sg-note">Kommt eine Gruppe ins Bild, beginnen die Fugen beim Fünffachen und schließen sich, während sie an ihren Platz scrollt. Danach driften die Spalten leicht gegeneinander, nur senkrecht.</p>
         </article>
-        <article class="sg-move wide">
-          <div class="sg-move-stage sg-draw-demo">
-            <div class="sg-draw-frame" id="drawDemo">
-              <svg aria-hidden="true"><rect pathLength="100"/></svg>
-              <span class="eyebrow">Öffnungszeiten</span>
-              <span class="ln"></span>
-            </div>
-          </div>
-          <h3>Linie fährt aus</h3>
-          <p class="sg-note">Rahmen und Linien sind nicht einfach da, sie zeichnen sich: die Kontur läuft in 2 s im Uhrzeigersinn um das Panel. Mit der Maus darüber läuft sie erneut.</p>
-        </article>
-        <article class="sg-move wide">
+        <article class="sg-move bare">
           <div class="sg-move-stage sg-type-demo">
             <div class="contact-panel contact-facts">
               <ul class="facts contact-list">
@@ -629,10 +678,15 @@
               </ul>
             </div>
           </div>
-          <h3>Hover-Linie</h3>
-          <p class="sg-note">Links unter Text fahren beim Hover eine Linie aus der Mitte aus, genau wie auf der Website.</p>
+          <h3>Panel öffnet sich</h3>
+          <p class="sg-note">In Ruhe nur Rahmen und Titel. Maus darüber, Tab oder ein Fingertipp: die Fläche füllt sich, der Titel wandert an seinen Platz, der Inhalt blendet ein. Die Links darin fahren beim Hover eine Linie aus der Mitte aus.</p>
         </article>
-        <article class="sg-move sg-pmw" id="pmWrite">
+        <article class="sg-move bare span2">
+          <div class="sg-move-stage sg-fab-demo"><span class="sg-fab">Termin<br>buchen</span></div>
+          <h3>Header und Buchungsknopf</h3>
+          <p class="sg-note">Der Header fährt beim Runterscrollen nach oben weg und kommt beim Hochscrollen zurück. Der runde Knopf „Termin buchen“ bleibt unten rechts immer erreichbar und nimmt wie der Header die Farbe des Abschnitts an.</p>
+        </article>
+        <article class="sg-move sg-solid sg-pmw" id="pmWrite">
           <div class="sg-pmw-stage" id="pmwStage" title="Klicken: neu schreiben">
             <svg viewBox="30 -20 1590 950" fill="currentColor" role="img" aria-label="PM-Monogramm schreibt sich"><defs><mask id="pmwMask" maskUnits="userSpaceOnUse" x="-200" y="-300" width="2100" height="1600"><g id="pmwPieces" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round"></g></mask><mask id="pmwStemMask" maskUnits="userSpaceOnUse" x="-200" y="-300" width="2100" height="1600"><g id="pmwStemPieces" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round"></g></mask></defs><path id="pmwFill" mask="url(#pmwMask)"/><g mask="url(#pmwStemMask)"><path id="pmwFillStem" transform="translate(0 70)"/></g></svg>
           </div>
@@ -677,24 +731,21 @@
           <div class="sg-pmbtns"><button type="button" class="sg-pmbtn primary" id="pmwPlay">Abspielen</button><button type="button" class="sg-pmbtn" id="pmwCopy">Werte kopieren</button></div>
           <span class="sg-code sg-pmw-out" id="pmwOut"></span>
         </article>
-        <article class="sg-move wide">
-          <div class="sg-move-stage sg-type-demo">
-            <div class="sg-write" id="writeDemo"><figure><svg class="sg-write-logo sg-write-fill" viewBox="0 20.512 273.331 77.488" aria-label="PM Beauty" role="img"><defs><mask id="sgwm0" maskUnits="userSpaceOnUse" x="0" y="0" width="300" height="120"><path class="mk" pathLength="1" style="--d:2.39s;--t:0.4s" d="M25.8912 59.96C25.8912 62.6384 25.1968 64.9861 23.808 67.0032C23.0805 68.0944 21.9563 68.9707 20.4352 69.632C18.9141 70.2603 17.0789 70.5744 14.9296 70.5744L7.5888 70.5744L7.5888 86L3.472 86L3.472 51.6768C7.3077 51.4123 10.6805 51.28 13.5904 51.28C21.7909 51.28 25.8912 54.1733 25.8912 59.96Z"/><path class="mk" pathLength="1" style="--d:2.39s;--t:0.4s" d="M21.9232 60.0592C21.9232 57.4139 21.2288 55.3803 19.84 53.9584C18.4512 52.5035 16.3845 51.776 13.64 51.776C11.7221 51.776 9.7051 51.8917 7.5888 52.1232L7.5888 70.0784L14.9296 70.0784C19.592 69.88 21.9232 66.5403 21.9232 60.0592Z"/></mask><mask id="sgwm1" maskUnits="userSpaceOnUse" x="0" y="0" width="300" height="120"><path class="mk" pathLength="1" style="--d:1.67s;--t:0.4s" d="M64.2948 86L60.178 86L56.7556 58.224L47.778 86L44.6532 86L35.5764 58.5712L32.2532 86L31.6084 86L35.9236 51.28L37.5604 51.28L47.9764 83.3712L58.3428 51.28L59.9796 51.28L64.2948 86Z"/></mask><mask id="sgwm2" maskUnits="userSpaceOnUse" x="0" y="0" width="300" height="120"><path class="mk" pathLength="1" style="--d:0.95s;--t:0.4s" d="M112.813 76.4272C112.813 82.8091 108.729 86 100.5617 86L89.7489 86L89.7489 51.6768C93.5847 51.4123 96.974 51.28 99.9169 51.28C108.084 51.28 112.168 54.008 112.168 59.464C112.168 61.5141 111.573 63.2832 110.383 64.7712C109.192 66.2261 107.291 67.2181 104.679 67.7472C107.192 68.0448 109.176 68.8053 110.631 70.0288C112.085 71.2523 112.813 73.3851 112.813 76.4272Z"/><path class="mk" pathLength="1" style="--d:0.95s;--t:0.4s" d="M108.696 76.1296C108.696 72.9552 108.068 70.8389 106.811 69.7808C105.555 68.7227 103.6865 68.1605 101.2065 68.0944L93.8657 68.0944L93.8657 85.504L100.5617 85.504C103.5047 85.504 105.588 84.7435 106.811 83.2224C108.068 81.6683 108.696 79.304 108.696 76.1296Z"/><path class="mk" pathLength="1" style="--d:0.95s;--t:0.4s" d="M108.2 59.5632C108.2 57.0501 107.506 55.1323 106.117 53.8096C104.728 52.4539 102.6615 51.776 99.9169 51.776C97.9991 51.776 95.982 51.8917 93.8657 52.1232L93.8657 67.5984L101.2065 67.5984C105.869 67.4 108.2 64.7216 108.2 59.5632Z"/></mask><mask id="sgwm3" maskUnits="userSpaceOnUse" x="0" y="0" width="300" height="120"><path class="mk" pathLength="1" style="--d:1.19s;--t:0.4s" d="M160.518 86L175.348 51.28L175.894 51.032L188.393 86L184.177 86L180.308 75.088L165.825 75.088L161.113 86L160.518 86Z"/><path class="mk" pathLength="1" style="--d:1.19s;--t:0.4s" d="M166.024 74.592L180.16 74.592L173.811 56.6368L166.024 74.592Z"/></mask><mask id="sgwm4" maskUnits="userSpaceOnUse" x="0" y="0" width="300" height="120"><path class="mk" pathLength="1" style="--d:1.43s;--t:0.4s" d="M193.357 71.12L193.357 51.28L197.474 51.28L197.474 71.0704C197.474 77.0885 198.383 81.1061 200.202 83.1232C201.127 84.1152 202.086 84.7931 203.078 85.1568C204.103 85.5205 205.327 85.7024 206.749 85.7024C209.923 85.7024 212.453 84.5451 214.338 82.2304C216.255 79.8827 217.214 76.1627 217.214 71.0704L217.214 51.28L217.859 51.28L217.859 71.12C217.859 76.3115 216.834 80.1307 214.784 82.5776C212.734 84.9915 210.055 86.1984 206.749 86.1984C204.666 86.1984 202.896 86.0165 201.442 85.6528C199.987 85.256 198.614 84.5451 197.325 83.52C194.679 81.4699 193.357 77.3365 193.357 71.12Z"/></mask><mask id="sgwm5" maskUnits="userSpaceOnUse" x="0" y="0" width="300" height="120"><path class="mk" pathLength="1" style="--d:1.91s;--t:0.4s" d="M222.082 51.776L222.082 51.28L243.41 51.28L243.41 51.776L234.78 51.776L234.78 86L230.663 86L230.663 51.776L222.082 51.776Z"/></mask><mask id="sgwm6" maskUnits="userSpaceOnUse" x="0" y="0" width="300" height="120"><path class="mk" pathLength="1" style="--d:2.15s;--t:0.4s" d="M246.398 51.28L250.614 51.28L260.087 73.6496L268.718 56.24C269.081 55.4133 269.263 54.5536 269.263 53.6608C269.263 52.768 269.015 52.0736 268.519 51.5776L268.916 51.28C269.544 51.9083 269.859 52.7184 269.859 53.7104C269.859 54.5371 269.677 55.3803 269.313 56.24L260.435 74.2448L260.435 86L256.318 86L256.318 75.336L246.398 51.28Z"/></mask></defs><path class="e e-c" style="--d:0s" d="M135.865 22.12H137.465V81H135.865Z"/><path class="e e-f" style="--d:.3s" d="M155.415 81V86C154.311 80.8465 119.019 80.8465 117.915 86V81H155.415Z"/><path class="e e-s" style="--d:.6s" d="M117.915 32.88H121.415V82.5H117.915Z"/><path class="e e-s" style="--d:.6s" d="M151.915 32.88H155.415V82.5H151.915Z"/><path mask="url(#sgwm0)" d="M3.472 51.6768C7.3077 51.4123 10.6805 51.28 13.5904 51.28C21.7909 51.28 25.8912 54.1733 25.8912 59.96C25.8912 62.6384 25.1968 64.9861 23.808 67.0032C23.0805 68.0944 21.9563 68.9707 20.4352 69.632C18.9141 70.2603 17.0789 70.5744 14.9296 70.5744H7.5888V86H3.472V51.6768ZM13.64 51.776C11.7221 51.776 9.7051 51.8917 7.5888 52.1232V70.0784H14.9296C19.592 69.88 21.9232 66.5403 21.9232 60.0592C21.9232 57.4139 21.2288 55.3803 19.84 53.9584C18.4512 52.5035 16.3845 51.776 13.64 51.776Z"/><path mask="url(#sgwm1)" d="M32.2532 86H31.6084L35.9236 51.28H37.5604L47.9764 83.3712L58.3428 51.28H59.9796L64.2948 86H60.178L56.7556 58.224L47.778 86H44.6532L35.5764 58.5712L32.2532 86Z"/><path mask="url(#sgwm2)" d="M89.7489 51.6768C93.5847 51.4123 96.974 51.28 99.9169 51.28C108.084 51.28 112.168 54.008 112.168 59.464C112.168 61.5141 111.573 63.2832 110.383 64.7712C109.192 66.2261 107.291 67.2181 104.679 67.7472C107.192 68.0448 109.176 68.8053 110.631 70.0288C112.085 71.2523 112.813 73.3851 112.813 76.4272C112.813 82.8091 108.729 86 100.5617 86H89.7489V51.6768ZM93.8657 85.504H100.5617C103.5047 85.504 105.588 84.7435 106.811 83.2224C108.068 81.6683 108.696 79.304 108.696 76.1296C108.696 72.9552 108.068 70.8389 106.811 69.7808C105.555 68.7227 103.6865 68.1605 101.2065 68.0944H93.8657V85.504ZM99.9169 51.776C97.9991 51.776 95.982 51.8917 93.8657 52.1232V67.5984H101.2065C105.869 67.4 108.2 64.7216 108.2 59.5632C108.2 57.0501 107.506 55.1323 106.117 53.8096C104.728 52.4539 102.6615 51.776 99.9169 51.776Z"/><path mask="url(#sgwm3)" d="M161.113 86H160.518L175.348 51.28L175.894 51.032L188.393 86H184.177L180.308 75.088H165.825L161.113 86ZM173.811 56.6368L166.024 74.592H180.16L173.811 56.6368Z"/><path mask="url(#sgwm4)" d="M217.214 51.28H217.859V71.12C217.859 76.3115 216.834 80.1307 214.784 82.5776C212.734 84.9915 210.055 86.1984 206.749 86.1984C204.666 86.1984 202.896 86.0165 201.442 85.6528C199.987 85.256 198.614 84.5451 197.325 83.52C194.679 81.4699 193.357 77.3365 193.357 71.12V51.28H197.474V71.0704C197.474 77.0885 198.383 81.1061 200.202 83.1232C201.127 84.1152 202.086 84.7931 203.078 85.1568C204.103 85.5205 205.327 85.7024 206.749 85.7024C209.923 85.7024 212.453 84.5451 214.338 82.2304C216.255 79.8827 217.214 76.1627 217.214 71.0704V51.28Z"/><path mask="url(#sgwm5)" d="M234.78 86H230.663V51.776H222.082V51.28H243.41V51.776H234.78V86Z"/><path mask="url(#sgwm6)" d="M268.916 51.28C269.544 51.9083 269.859 52.7184 269.859 53.7104C269.859 54.5371 269.677 55.3803 269.313 56.24L260.435 74.2448V86H256.318V75.336L246.398 51.28H250.614L260.087 73.6496L268.718 56.24C269.081 55.4133 269.263 54.5536 269.263 53.6608C269.263 52.768 269.015 52.0736 268.519 51.5776L268.916 51.28Z"/></svg></figure></div>
-          </div>
-          <h3>ALT: frühere Wortmarke schreibt sich (nicht mehr in Gebrauch)</h3>
-          <p class="sg-note">Alt, bewusst aufbewahrt und nicht mehr das Logo der Marke. Aktuell gilt das gezeichnete PM-Monogramm oben. Bewegungsversuch mit der vorherigen Wortmarke: Erst fährt das E aus (Mittelstrich, Fuß, Außenstriche), dann schreiben sich die Buchstaben nacheinander und leicht überlappend von der Mitte aus als Fläche, jeder von innen nach außen, gesamt etwa 3 s.</p>
-        </article>
       </div>
-      <div class="sg-panel raised">
+      <div class="sg-solid sg-panel raised">
         <div class="sg-motion-wrap">
           <table class="sg-motion">
             <tr><th>Element</th><th>Dauer</th><th>Was passiert</th></tr>
-            <tr><td>Kategorie öffnen / schließen</td><td>500 / 400 ms</td><td>Höhe und Deckkraft, danach gleitet sie in die Bildschirmmitte (900 ms)</td></tr>
+            <tr><td>Hintergrund fließt</td><td>14,6-s-Schleife</td><td>große, weiche Farbflächen falten sich ineinander, in Braun oder Pink</td></tr>
+            <tr><td>Farbwechsel beim Scrollen</td><td>0,9 s</td><td>der Abschnitt in der Bildschirmmitte bestimmt Braun oder Pink</td></tr>
+            <tr><td>Zeiger-Spur</td><td>× 0,98 pro Frame</td><td>verwirbelt die Flächen hinter dem Cursor und läuft langsam aus</td></tr>
+            <tr><td>Panel öffnen</td><td>0,34 s + 0,32 s</td><td>Fläche füllt sich, der Titel wandert aus der Mitte an seinen Platz, danach blendet der Inhalt ein</td></tr>
+            <tr><td>Panel schließen</td><td>0,16 s + 0,42 s</td><td>erst geht der Inhalt, dann wandert der Titel zurück in die Mitte</td></tr>
+            <tr><td>Oval öffnen</td><td>0,14 s + 0,3 s</td><td>Titel aus, Liste ein, nie beides gleichzeitig</td></tr>
+            <tr><td>Header</td><td>450 ms</td><td>fährt beim Runterscrollen weg, beim Hochscrollen zurück</td></tr>
             <tr><td>Hover-Linie</td><td>450 / 350 ms</td><td>wächst aus der Mitte</td></tr>
-            <tr><td>ALT: frühere Wortmarke (nicht mehr in Gebrauch)</td><td>450 / 350 ms</td><td>Der Mittelstrich des E wuchs beim Hover</td></tr>
-            <tr><td>Monogramm schreibt sich</td><td>2,6 s + 0,5 s Pause</td><td>großer Zug ohne Zwischenbremsen, längerer Auslauf am Ende (cubic-bezier(.53, 0, .45, 1)), Pause, zuletzt der P-Stamm mit unverändertem Tempo</td></tr>
+            <tr><td>Monogramm schreibt sich</td><td>2,6 s + 0,5 s Pause</td><td>großer Zug ohne Zwischenbremsen, längerer Auslauf am Ende (cubic-bezier(.53, 0, .45, 1))</td></tr>
             <tr><td>Lorbeerkränze</td><td>1 s, versetzt</td><td>wachsen aus der Mitte</td></tr>
-            <tr><td>Header über Pink</td><td>1 s</td><td>Schrift, Logo und Buttons wechseln zu Pink</td></tr>
             <tr><td>Einblenden beim Scrollen</td><td>600 ms</td><td>14 px nach oben, Deckkraft 0 → 1</td></tr>
           </table>
         </div>
@@ -734,35 +785,35 @@
       <h2 id="anwendung-h">Die Marke im Alltag.</h2>
       <p class="intro">Das PM-Monogramm auf Papier, im Raum und als Teil des Materials. Braun, Beige und Pink halten die Anwendungen zusammen. Die Fotos sind KI-generierte Anwendungskonzepte; die Handyvorschau zeigt die aktuelle Website.</p>
       <div class="sg-apps">
-        <figure class="sg-app">
+        <figure class="sg-app sg-solid">
           <div class="sg-app-media"><img src="images/mockups/visitenkarten-direktblitz-logo-v2.webp" alt="KI-generiertes Mockup: Braune und pinke Visitenkarten mit PM-Monogramm auf Leinen" loading="lazy" decoding="async" width="1536" height="1024"></div>
           <figcaption class="cap"><h3>Visitenkarten</h3><p>Braun und Pink, das Monogramm mittig. Zwei Karten als zusammengehörige Anwendung.</p><p class="sg-note">KI-generiertes Mockup</p></figcaption>
         </figure>
-        <figure class="sg-app">
+        <figure class="sg-app sg-solid">
           <div class="sg-app-media"><img src="images/mockups/terminkarte-direktblitz-logo-v2.webp" alt="KI-generiertes Mockup: Zartrosa Terminkarte mit braunem PM-Monogramm neben einem Stift" loading="lazy" decoding="async" width="1536" height="1024"></div>
           <figcaption class="cap"><h3>Terminkarte</h3><p>Das Monogramm steht oben auf der Mittelachse. Darunter bleibt Platz zum Eintragen des Termins.</p><p class="sg-note">KI-generiertes Mockup</p></figcaption>
         </figure>
-        <figure class="sg-app">
+        <figure class="sg-app sg-solid">
           <div class="sg-app-media portrait"><img src="images/mockups/rezeption-thekenlogo-direktblitz-v1.webp" alt="KI-generiertes Mockup: Beauty-Salon-Empfang mit PM-Monogramm auf der linken Thekenfront" loading="lazy" decoding="async" width="1024" height="1536"></div>
           <figcaption class="cap"><h3>Logo auf der Theke</h3><p>Kleine, ruhige Markenpräsenz auf einer abgerundeten Empfangstheke. Frei entworfener Raum.</p><p class="sg-note">KI-generiertes Mockup</p></figcaption>
         </figure>
-        <figure class="sg-app">
+        <figure class="sg-app sg-solid">
           <div class="sg-app-media portrait"><img src="images/mockups/rezeption-wandlogo-direktblitz-v1.webp" alt="KI-generiertes Mockup: Beauty-Salon-Empfang mit PM-Monogramm an der Rückwand" loading="lazy" decoding="async" width="1024" height="1536"></div>
           <figcaption class="cap"><h3>Logo im Raum</h3><p>Das Monogramm als Wandzeichen, eingerahmt von einer abgerundeten Nische. Frei entworfener Raum.</p><p class="sg-note">KI-generiertes Mockup</p></figcaption>
         </figure>
-        <figure class="sg-app">
+        <figure class="sg-app sg-solid">
           <div class="sg-app-media portrait"><img src="images/mockups/glasbehaelter-logo-vertieft-direktblitz-v1.webp" alt="KI-generiertes Mockup: Klarer Glasbehälter mit transparent eingearbeitetem PM-Monogramm" loading="lazy" decoding="async" width="1024" height="1536"></div>
           <figcaption class="cap"><h3>Logo im Glas</h3><p>Das Zeichen wird über Licht, Kanten und die vertiefte Glasstruktur sichtbar. Anwendungskonzept.</p><p class="sg-note">KI-generiertes Mockup</p></figcaption>
         </figure>
-        <figure class="sg-app">
+        <figure class="sg-app sg-solid">
           <div class="sg-app-media portrait"><img src="images/mockups/wattestaebchen-pink-logo-direktblitz-v1.webp" alt="KI-generiertes Mockup: Offener pinker Wattestäbchen-Behälter mit weißem Deckel und Etikett mit pinkem PM-Monogramm" loading="lazy" decoding="async" width="1024" height="1536"></div>
           <figcaption class="cap"><h3>Verpackung für kleine Details</h3><p>Pinker Behälter, weißes Etikett, weißer Deckel. Freies Verpackungskonzept, kein reales Verkaufsprodukt.</p><p class="sg-note">KI-generiertes Mockup</p></figcaption>
         </figure>
-        <figure class="sg-app">
+        <figure class="sg-app sg-solid">
           <div class="sg-app-media"><img src="images/mockups/papierverpackung-direktblitz-logo-v3.webp" alt="KI-generiertes Mockup: Beige Papiertasche mit braunem PM-Monogramm und pinkem Anhänger mit weiterem Monogramm" loading="lazy" decoding="async" width="1536" height="1024"></div>
           <figcaption class="cap"><h3>Tasche und Anhänger</h3><p>Das Logo auf der Tasche und auf dem pinken Anhänger verbindet die beiden Flächen.</p><p class="sg-note">KI-generiertes Mockup</p></figcaption>
         </figure>
-        <figure class="sg-app">
+        <figure class="sg-app sg-solid">
           <div class="scene linen"><div class="sg-phone"><div class="screen"><iframe src="index.html" title="PM Beauty Website auf dem Handy" loading="lazy" tabindex="-1"></iframe></div></div></div>
           <figcaption class="cap"><h3>Website auf dem Handy</h3><p>Die aktuelle Website als interaktive Vorschau im Handyrahmen.</p></figcaption>
         </figure>
@@ -772,17 +823,17 @@
   </section>
 
   <!-- Sprache -->
-  <section id="sprache" aria-labelledby="sprache-h">
+  <section id="sprache" class="theme-pink" aria-labelledby="sprache-h">
     <div class="container">
       <span class="eyebrow">12 · Sprache</span>
       <h2 id="sprache-h">Persönlich, klar, auf Deutsch.</h2>
       <div class="sg-do">
-        <div class="sg-panel"><span class="eyebrow">So klingt PM Beauty</span><ul class="sg-list" style="margin-top:var(--space-4)">
+        <div class="sg-solid sg-panel"><span class="eyebrow">So klingt PM Beauty</span><ul class="sg-list" style="margin-top:var(--space-4)">
           <li>Du-Ansprache, Paula spricht in der Ich-Form („Hey, ich bin Paula.“)</li>
           <li>Kurze Sätze, Überschriften mit Punkt am Ende („Alles auf einen Blick.“)</li>
           <li>Fachbegriffe wie im Studio: Korean Lashlift, Russische Maniküre</li>
         </ul></div>
-        <div class="sg-panel"><span class="eyebrow">Nicht</span><ul class="sg-list" style="margin-top:var(--space-4)">
+        <div class="sg-solid sg-panel"><span class="eyebrow">Nicht</span><ul class="sg-list" style="margin-top:var(--space-4)">
           <li>Keine Behandlungspreise auf der Website (Paulas Wunsch). Gutscheinbeträge sind erlaubt.</li>
           <li>Keine erfundenen Bewertungen, Zitate, Zahlen oder Leistungen</li>
           <li>Keine Werbefloskeln und keine Anglizismen-Flut</li>
@@ -811,75 +862,6 @@
     });
   }, { rootMargin: '-35% 0px -60% 0px' });
   Object.keys(byId).forEach(function (id) { var el = document.getElementById(id); if (el) io.observe(el); });
-})();
-</script>
-<script>
-// Bewegung · Panel-Glow: gleiche Logik wie js/main.js (Radius 240 px, 14 % Nachführung pro Frame,
-// jede Fläche im Umkreis wird an dieser Stelle getönt), nur mit doppelter Deckkraft im CSS.
-(function () {
-  var stage = document.getElementById('glowDemo'); if (!stage) return;
-  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-  var panels = [].slice.call(stage.querySelectorAll('.sg-glow-panel'));
-  var R = 240, EASE = 0.14, tx = 0, ty = 0, cx = 0, cy = 0, on = false, raf = 0;
-  function paint() {
-    raf = 0;
-    cx += (tx - cx) * EASE; cy += (ty - cy) * EASE;
-    panels.forEach(function (p) {
-      var r = p.getBoundingClientRect();
-      var dx = Math.max(r.left - cx, 0, cx - r.right), dy = Math.max(r.top - cy, 0, cy - r.bottom);
-      if (dx * dx + dy * dy >= R * R) { p.classList.remove('is-lit'); return; }
-      p.style.setProperty('--gx', (cx - r.left) + 'px');
-      p.style.setProperty('--gy', (cy - r.top) + 'px');
-      p.classList.add('is-lit');
-    });
-    if (on && Math.abs(tx - cx) + Math.abs(ty - cy) > 0.5) raf = requestAnimationFrame(paint);
-  }
-  stage.addEventListener('pointermove', function (e) {
-    tx = e.clientX; ty = e.clientY;
-    if (!on) { on = true; cx = tx; cy = ty; }
-    if (!raf) raf = requestAnimationFrame(paint);
-  });
-  stage.addEventListener('pointerleave', function () {
-    on = false; if (raf) { cancelAnimationFrame(raf); raf = 0; }
-    panels.forEach(function (p) { p.classList.remove('is-lit'); });
-  });
-  window.addEventListener('scroll', function () { if (on && !raf) raf = requestAnimationFrame(paint); }, { passive: true });
-})();
-</script>
-<script>
-// Bewegung · Linie fährt aus: Rechteck an die Panelgröße anpassen, beim Sichtbarwerden und bei Hover neu zeichnen
-(function () {
-  var f = document.getElementById('drawDemo'); if (!f) return;
-  var rect = f.querySelector('rect');
-  function size() {
-    var b = f.getBoundingClientRect(), r = parseFloat(getComputedStyle(f).borderTopLeftRadius) || 0;
-    rect.setAttribute('x', 0.5); rect.setAttribute('y', 0.5);
-    rect.setAttribute('width', Math.max(0, b.width - 1)); rect.setAttribute('height', Math.max(0, b.height - 1));
-    rect.setAttribute('rx', r); rect.setAttribute('ry', r);
-  }
-  function draw() {
-    f.classList.remove('is-drawn');
-    void rect.getBoundingClientRect();          // Neustart erzwingen
-    requestAnimationFrame(function () { f.classList.add('is-drawn'); });
-  }
-  size(); window.addEventListener('resize', size);
-  if ('IntersectionObserver' in window) {
-    var io = new IntersectionObserver(function (es) { if (es[0].isIntersecting) { draw(); io.disconnect(); } }, { threshold: 0.6 });
-    io.observe(f);
-  } else draw();
-  f.parentElement.addEventListener('pointerenter', draw);
-})();
-</script>
-<script>
-// Bewegung · Schrift: Logo schreibt sich von der Mitte aus (beim Sichtbarwerden und bei Hover neu)
-(function () {
-  var w = document.getElementById('writeDemo'); if (!w) return;
-  function run() { w.classList.remove('is-on'); void w.offsetWidth; w.classList.add('is-on'); }
-  if ('IntersectionObserver' in window) {
-    var io = new IntersectionObserver(function (es) { if (es[0].isIntersecting) { run(); io.disconnect(); } }, { threshold: 0.6 });
-    io.observe(w);
-  } else run();
-  w.addEventListener('pointerenter', run);
 })();
 </script>
 <script>
@@ -1120,8 +1102,32 @@
   });
 })();
 </script>
+<script>
+// Komponenten · Ovale: gleiche Logik wie die Behandlungen auf der Website (window.pmFlip aus js/service-variant.js)
+(function () {
+  var ovals = [].slice.call(document.querySelectorAll('.sg-ovals .service-oval'));
+  function go() { if (window.pmFlip && ovals.length) window.pmFlip(ovals); }
+  if (window.pmFlip) go(); else addEventListener('DOMContentLoaded', go);
+})();
+// Bewegung · Zusammensetzen und Driften: Fugen starten beim Fünffachen und schließen sich beim Hereinscrollen,
+// danach driften die Rahmen senkrecht gegeneinander (vereinfachte Fassung der Startseite)
+(function () {
+  var d = document.getElementById('driftDemo'); if (!d) return;
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var kids = [].slice.call(d.children), raf = 0;
+  function upd() {
+    raf = 0;
+    var r = d.getBoundingClientRect(), h = innerHeight;
+    var p = Math.min(1, Math.max(0, (h - r.top) / (h * .6)));
+    d.style.gap = (12 * (1 + 4 * (1 - p))) + 'px';
+    var c = (r.top + r.height / 2 - h / 2) / h;
+    kids.forEach(function (k, i) { k.style.translate = '0 ' + ((i % 2 ? -1 : 1) * c * 22).toFixed(1) + 'px'; });
+  }
+  function later() { if (!raf) raf = requestAnimationFrame(upd); }
+  addEventListener('scroll', later, {passive: true}); addEventListener('resize', later); upd();
+})();
+</script>
 <script src="js/logo-write.js?v=5"></script>
-<script src="js/styleguide-nails.js?v=6"></script>
-<script src="js/service-tuner.js?v=3"></script>
+<script src="js/service-variant.js?v=63"></script>
 </body>
 </html>

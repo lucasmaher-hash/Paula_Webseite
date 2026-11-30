@@ -467,6 +467,8 @@ window.pmFlip = function (list) {
   var c = document.querySelector('.contact-facts'); if (c) make(c, t('Adresse'));
   c = document.querySelector('.hours'); if (c) make(c, t('Öffnungszeiten'), '.eyebrow');
   c = document.querySelector('.about-panel'); if (c && desktop) make(c, t('Über mich'), '.eyebrow');
+  // Styleguide and other pages: any element with data-hv="Title" becomes a reveal panel; its own h3 is hidden as duplicate.
+  document.querySelectorAll('[data-hv]').forEach(function (p) { make(p, t(p.dataset.hv), 'h3'); });
   window.pmFlip(all);
 })();
 
@@ -742,7 +744,7 @@ window.pmFlip = function (list) {
     var path = document.createElementNS(NS, 'path'); svg.append(path); return {svg: svg, path: path};
   });
   function draw() {
-    if (!mq.matches) {
+    if (!mq.matches || !window.pmShape) {   // without the reviews' shape helpers (e.g. styleguide) keep three separate ovals
       wrap.classList.remove('is-sliced');
       slices.forEach(function (el, i) { el.style.clipPath = ''; shapes[i].svg.remove(); });
       return;
