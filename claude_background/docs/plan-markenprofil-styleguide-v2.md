@@ -1,6 +1,6 @@
 ---
 erstellt: 2026-11-30
-stand: Entwurf, wartet auf Lucas' Freigabe
+stand: umgesetzt 30.11.2026 (Styleguide, Markenprofil, design.md); danach auf Lucas’ Wunsch entrümpelt, Abschnitte Raster und Bildsprache gestrichen
 ---
 
 # Plan: Markenprofil und Styleguide im Look von Ammers website v2
