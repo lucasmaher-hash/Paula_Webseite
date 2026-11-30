@@ -1206,3 +1206,8 @@ Der nachträglich formulierte Logo-Prompt mit Bewertungskriterien steht in `bran
 - Versucht: Lucas will `markenprofil.html` und `styleguide.html` von v2 im Layout behalten, aber an Farben und Bewegung der v2-Startseite angleichen (Fassung für Ammer). v2 analysiert: `service-variant.js` (Fließhintergrund, Paletten, Partikel-Füllung, Ovale, Assemble & Drift), `service-panels.css` (Fast-Weiß-Rahmen 3 px, Abstand 12 px, helle Schrift), Screenshots bei 1440/390 px.
 - Funktioniert: Plan mit Abgleich alt/neu, zehn Schritten und Risiken in `claude_background/docs/plan-markenprofil-styleguide-v2.md`. Gefunden: Styleguide lädt fehlendes `js/service-tuner.js` (404) und veraltete CSS-Versionen (`?v=71`/`?v=8` statt `?v=82`).
 - Nicht funktioniert / offen: Noch keine Seite geändert, Freigabe des Plans durch Lucas steht aus. Headless-Screenshots zeigen Reveal-Elemente und WebGL nur teilweise.
+
+### Claude (Opus 5.5), 30.11.2026: v2 Maus-Spur ohne helle Scheiben
+- Versucht: Lucas: Beim Verwischen entstehen überall kleine runde Scheiben statt eines fließenden Übergangs; die längere Spur allein hat das nicht behoben.
+- Funktioniert: Ursache war `74d7c84` (10.11.): Der Faltenglanz wurde lokal überall dort hochgesetzt, wo die Maus-Spur liegt. Dadurch wurden die runden Pinselabdrücke der Spur selbst als helle Scheiben sichtbar. Zurück auf den Stand davor: Glanz überall gleich, er gleitet nur auf den Hover-Wert, solange ein Panel offen ist; die Spur verschiebt das Bild nur noch, sie hellt es nicht auf. Lange Spur aus dem vorigen Eintrag bleibt. Cache `service-variant.js?v=63`. Chrome 1440 px, gleiche Mausbewegung: keine hellen Scheiben mehr, nur weiche Verwirbelung; keine Konsolenfehler.
+- Nicht funktioniert / offen: Handy nicht geprüft. Lucas' Abnahme steht aus.
