@@ -1231,3 +1231,8 @@ Der nachträglich formulierte Logo-Prompt mit Bewertungskriterien steht in `bran
 - Versucht: Lucas findet die Fugen zwischen den Rahmen einer Gruppe zu klein und will die Galerie (viele Fotos) nicht in der Übersicht.
 - Funktioniert: Jede Form wird rundum um 6 px kleiner gezeichnet, die Fugen sind damit 24 statt 12 px (auch an schrägen Kanten); Galerie aus den Daten entfernt, sechs Gruppen in drei Spalten. Bei 1440 px per Screenshot geprüft, keine Konsolenfehler.
 - Nicht funktioniert / offen: Die Verkleinerung skaliert jede Form leicht, Eckradien verändern sich dabei minimal.
+
+### Claude (Opus 5.5), 30.11.2026: Styleguide entrümpelt, Markenprofil im v2-Look
+- Versucht: Lucas findet den Styleguide zu voll („no clutter“) und will das Markenprofil im gleichen Look.
+- Funktioniert: Styleguide auf das Nötige gekürzt (Ammers Pflichtteile bleiben: Marke, Prinzip, Moodboard, Logo, Farben mit Bedeutung und Harmonie, Schrift, Bewegung, Anwendung, dazu Komponenten und Sprache). Entfernt: Abschnitte „Abstände & Radien“ und „Bildsprache“ (doppelte Fotos), Badges, Prinzip-Liste, Moodboard-Beschriftungen, Logo-Größen und Erklärtext, Schrift-Zeilen H2/H3, Labels/Badges und Hover-Linie bei den Komponenten, Header-Karte und Zeitentabelle bei Bewegung, Handy-Vorschau und Beschreibungen bei Anwendung; alle Intros auf einen Satz. Regler für Logo-Stärke und Schreibanimation verborgen (Skript braucht sie). Markenprofil neu im v2-Look: Fließhintergrund, fast weiße Flächen, die drei Werte als Reveal-Panels, Texte gekürzt, Fakten unverändert. Beide Seiten bei 1440 und 390 px geprüft: keine Konsolenfehler, kein seitliches Scrollen, Hover funktioniert.
+- Nicht funktioniert / offen: Echtes Handy nicht geprüft. Gestalterische Freigabe durch Lucas offen.

@@ -363,8 +363,10 @@ body.sg{background:#744334;--hvc:color-mix(in srgb,var(--color-surface) var(--hv
 .sg-type-demo .contact-panel.hv{max-width:420px}
 .sg-fab-demo{display:grid;place-items:center;cursor:default}
 .sg-fab{display:grid;place-items:center;width:96px;height:96px;border-radius:50%;background:var(--hvc);color:var(--color-on-surface)!important;font-size:.8rem;line-height:1.2;text-align:center}
-.sg .sg-ovals{margin-top:var(--space-3)}
+.sg .sg-ovals{margin-top:var(--space-3);max-width:680px}
 .sg .service-oval .service-oval-title{color:inherit!important}
+/* Weniger ist mehr (Lucas, 30.11.2026): Regler der Logo-Stärke und der Schreibanimation bleiben für das Skript im DOM, sind aber verborgen */
+#logo .sg-pmctl,.sg-pmw-row,.sg-pmbtns,.sg-pmw-out{display:none!important}
 @media(max-width:899px){.sg-stage .e{height:auto;width:100%;max-height:120px}}
 .sg-principle>*,.sg-moves>*{min-width:0}
 @media(max-width:899px){.sg-stage .grow-word{font-size:.95rem}.sg-pmctl{grid-template-columns:minmax(0,1fr)}.sg-pmctl label.wide{grid-column:auto}}
@@ -378,12 +380,7 @@ body.sg{background:#744334;--hvc:color-mix(in srgb,var(--color-surface) var(--hv
 <header class="container sg-top">
   <a class="btn btn-sm sg-profile-btn" href="markenprofil.html">Markenprofil <span class="btn-ic" aria-hidden="true"><svg viewBox="0 0 12 12"><path d="M3.5 8.5l5-5M4.5 3.5h4v4" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
   <h1>Styleguide</h1>
-  <p class="lead">Wie PM Beauty aussieht, klingt und sich bewegt, im Look der Website v2: ein fließender Hintergrund in Braun und Pink, fast weiße Rahmen und Panels, die sich beim Berühren öffnen. Alle Werte kommen aus denselben Dateien wie die Website (<span class="sg-code">css/style.css</span>, <span class="sg-code">css/service-panels.css</span>, <span class="sg-code">js/service-variant.js</span>).</p>
-  <div class="badges" style="margin-top:var(--space-5)">
-    <span class="badge">Stand 30.11.2026</span>
-    <span class="badge">Beauty &amp; PMU Studio · München</span>
-    <a class="badge ul" href="index.html" style="text-decoration:none">Zur Website ↗</a>
-  </div>
+  <p class="lead">Wie PM Beauty aussieht und sich bewegt. Alle Werte stammen aus denselben Dateien wie die Website.</p>
 </header>
 
 <nav class="sg-toc" aria-label="Inhalt">
@@ -395,10 +392,8 @@ body.sg{background:#744334;--hvc:color-mix(in srgb,var(--color-surface) var(--hv
     <li><a class="ul" href="#logo">Logo</a></li>
     <li><a class="ul" href="#farben">Farben</a></li>
     <li><a class="ul" href="#schrift">Schrift</a></li>
-    <li><a class="ul" href="#raster">Abstände &amp; Radien</a></li>
     <li><a class="ul" href="#komponenten">Komponenten</a></li>
     <li><a class="ul" href="#bewegung">Bewegung</a></li>
-    <li><a class="ul" href="#bilder">Bildsprache</a></li>
     <li><a class="ul" href="#anwendung">Anwendung</a></li>
     <li><a class="ul" href="#sprache">Sprache</a></li>
   </ul>
@@ -411,7 +406,7 @@ body.sg{background:#744334;--hvc:color-mix(in srgb,var(--color-surface) var(--hv
     <div class="container">
       <span class="eyebrow">01 · Marke</span>
       <h2 id="marke-h">Präzision. Eleganz. Qualität.</h2>
-      <p class="intro">Studio von Paula Maher in München. Präzision, gepflegte Eleganz und Qualität sind die Werte der Marke, sichtbar gemacht durch ein Prinzip: die Mitte. Ausführlich im <a class="ul" href="markenprofil.html">Markenprofil</a>. Die drei Panels verhalten sich wie auf der Website: Maus darüber oder antippen.</p>
+      <p class="intro">Drei Werte, ein Prinzip: die Mitte. Mit der Maus über die Panels.</p>
       <div class="sg-panels three">
         <div class="sg-panel" data-hv="Präzision"><h3>Präzision</h3><p class="sg-note" style="margin-top:8px">Saubere Konturen im Monogramm und ein Raster aus festen Abständen. Nichts sitzt „ungefähr“.</p></div>
         <div class="sg-panel" data-hv="Gepflegte Eleganz"><h3>Gepflegte Eleganz</h3><p class="sg-note" style="margin-top:8px">Klare Formen, glänzende Oberflächen und sanftes Pink. Feminin, aufgeräumt und bis ins Detail gepflegt.</p></div>
@@ -426,20 +421,13 @@ body.sg{background:#744334;--hvc:color-mix(in srgb,var(--color-surface) var(--hv
     <div class="container">
       <span class="eyebrow">02 · Gestaltungsprinzip</span>
       <h2 id="prinzip-h">Alles beginnt in der Mitte.</h2>
-      <p class="intro">Die Mitte bleibt das Ordnungsprinzip für Linien, Formen und Bewegung. Das neue Monogramm bringt ihre Handschrift dazu. Vorbild ist Paulas Handwerk: Brauen und Lippen werden von der Mittelachse des Gesichts aus gezeichnet.</p>
+      <p class="intro">Linien, Formen und Bewegung entstehen aus der Mittelachse, wie Brauen und Lippen in Paulas Handwerk.</p>
       <div class="sg-principle">
         <div class="sg-solid sg-panel"><div class="sg-stage"><svg class="e" viewBox="30 -20 1590 950" fill="currentColor" aria-hidden="true"><use href="#pm10"/></svg></div><div><h3>Im Logo</h3><p class="sg-note">Ein durchgehender Zug, der P-Stamm abgesetzt. Linie und Spitzen liegen auf einem gemeinsamen Rahmen.</p></div></div>
         <div class="sg-solid sg-panel"><div class="sg-stage"><span class="grow-word">Termin buchen<span class="grow-line"></span></span></div><div><h3>Linien</h3><p class="sg-note">Jede Hover-Linie wächst aus der Mitte des Wortes nach außen, nie von links.</p></div></div>
         <div class="sg-solid sg-panel"><div class="sg-stage laurel-grow"><svg class="laurel grow-wreath" aria-hidden="true"><use href="#laurel"/></svg></div><div><h3>Formen</h3><p class="sg-note">Lorbeerkränze wachsen von unten aus der Mitte: erst die Stiele, dann jedes Blatt aus seinem Ansatz.</p></div></div>
         <div class="sg-solid sg-panel"><div class="sg-stage"><div class="screen"><span></span></div></div><div><h3>Bewegung</h3><p class="sg-note">In Ruhe steht nur der Titel in der Mitte des Panels. Beim Berühren wandert er an seinen Platz.</p></div></div>
       </div>
-      <h3 class="sg-h">So wird es angewendet</h3>
-      <ul class="sg-list">
-        <li><strong>Erscheinen:</strong> Elemente wachsen aus ihrer Mitte, nichts fliegt seitlich herein.</li>
-        <li><strong>Achse:</strong> Was mittig steht, steht exakt mittig, sonst bewusst bündig.</li>
-        <li><strong>Rahmen:</strong> Panels zeigen in Ruhe nur ihren Rahmen und den Titel in der Mitte. Erst beim Berühren füllen sie sich.</li>
-        <li><strong>Test ohne Logo:</strong> Ohne Logo bleibt die Marke an mittig wachsenden Linien und Formen erkennbar.</li>
-      </ul>
     </div>
   </section>
 
@@ -448,23 +436,22 @@ body.sg{background:#744334;--hvc:color-mix(in srgb,var(--color-surface) var(--hv
     <div class="container">
       <span class="eyebrow">03 · Moodboard</span>
       <h2 id="mood-h">Warm, präzise, im Blitzlicht.</h2>
-      <p class="intro">Braun und Beige bilden die Basis, Pink setzt Akzente. Leinen, Keramik und Glas verbinden die Motive. Direkter Kamerablitz, kurze harte Schatten und glänzende Highlights geben den Nahaufnahmen eine gemeinsame Bildsprache.</p>
-      <p class="sg-note" style="margin-bottom:var(--space-4)">Alle Fotos auf diesem Moodboard sind KI-generierte Stimmungsbilder und Mockups. Sie zeigen weder Paulas tatsächliches Studio noch ihre Behandlungsergebnisse.</p>
+      <p class="intro">Braun und Beige als Basis, Pink als Akzent, Direktblitz und Nahaufnahme. KI-generierte Stimmungsbilder.</p>
       <div class="sg-mood" style="grid-auto-flow:dense">
-        <figure class="big"><img src="images/mockups/rezeption-wandlogo-direktblitz-v1.webp" alt="KI-Mockup eines warmen Empfangs mit PM-Monogramm an der Rückwand" loading="lazy" decoding="async" width="1024" height="1536" style="object-position:50% 30%"><figcaption>Empfang · Braun und Beige</figcaption></figure>
-        <figure class="tall"><img src="images/mockups/serie-naegel-schoko-schildpatt-v1.webp" alt="KI-Stimmungsbild: Schokobraune Nägel mit Schildpatt-Akzenten auf Leinen" loading="lazy" decoding="async" width="1024" height="1536"><figcaption>Schokobraun · Schildpatt</figcaption></figure>
-        <figure class="plain glyph" style="background:var(--color-surface-raised)"><span aria-hidden="true">Aa</span><figcaption>Gambarino</figcaption></figure>
-        <figure class="chips plain"><span style="background:hsl(var(--brown-hue) 38% 90%)"></span><span style="background:rgb(110,80,60)"></span><span style="background:hsl(var(--pink-hue) 35% 86%)"></span><figcaption>Creme · Braun · Pink</figcaption></figure>
-        <figure class="tall"><img src="images/mockups/serie-naegel-nude-blueten-v1.webp" alt="KI-Stimmungsbild: Nude-Nägel mit kleinen weißen und pinken Blüten" loading="lazy" decoding="async" width="1024" height="1536"><figcaption>Nude · feine Blüten</figcaption></figure>
-        <figure class="tall"><img src="images/mockups/serie-pflanze-keramik-v1.webp" alt="KI-Stimmungsbild: Grünpflanze in einem pinken Keramiktopf" loading="lazy" decoding="async" width="1024" height="1536"><figcaption>Pink · Keramik</figcaption></figure>
-        <figure class="wide"><img src="images/mockups/serie-leinen-pink-v1.webp" alt="KI-Stimmungsbild: Cremefarbenes Leinen auf einem pinken Tuch" loading="lazy" decoding="async" width="1024" height="1536"><figcaption>Leinen · taktile Flächen</figcaption></figure>
-        <figure class="wide"><img src="images/mockups/hand-naegel-leinen-direktblitz-v1.webp" alt="KI-Stimmungsbild: Manikürte Hand auf Leinen neben einer Keramikschale ohne Logo" loading="lazy" decoding="async" width="1536" height="1024"><figcaption>Hand · Leinen · Keramik</figcaption></figure>
-        <figure class="tall"><img src="images/mockups/serie-lippen-rose-v1.webp" alt="KI-Stimmungsbild: Nahaufnahme natürlich roséfarbener Lippen" loading="lazy" decoding="async" width="1024" height="1536"><figcaption>Rosé · glänzende Details</figcaption></figure>
+        <figure class="big"><img src="images/mockups/rezeption-wandlogo-direktblitz-v1.webp" alt="KI-Mockup eines warmen Empfangs mit PM-Monogramm an der Rückwand" loading="lazy" decoding="async" width="1024" height="1536" style="object-position:50% 30%"></figure>
+        <figure class="tall"><img src="images/mockups/serie-naegel-schoko-schildpatt-v1.webp" alt="KI-Stimmungsbild: Schokobraune Nägel mit Schildpatt-Akzenten auf Leinen" loading="lazy" decoding="async" width="1024" height="1536"></figure>
+        <figure class="plain glyph" style="background:var(--color-surface-raised)"><span aria-hidden="true">Aa</span></figure>
+        <figure class="chips plain"><span style="background:hsl(var(--brown-hue) 38% 90%)"></span><span style="background:rgb(110,80,60)"></span><span style="background:hsl(var(--pink-hue) 35% 86%)"></span></figure>
+        <figure class="tall"><img src="images/mockups/serie-naegel-nude-blueten-v1.webp" alt="KI-Stimmungsbild: Nude-Nägel mit kleinen weißen und pinken Blüten" loading="lazy" decoding="async" width="1024" height="1536"></figure>
+        <figure class="tall"><img src="images/mockups/serie-pflanze-keramik-v1.webp" alt="KI-Stimmungsbild: Grünpflanze in einem pinken Keramiktopf" loading="lazy" decoding="async" width="1024" height="1536"></figure>
+        <figure class="wide"><img src="images/mockups/serie-leinen-pink-v1.webp" alt="KI-Stimmungsbild: Cremefarbenes Leinen auf einem pinken Tuch" loading="lazy" decoding="async" width="1024" height="1536"></figure>
+        <figure class="wide"><img src="images/mockups/hand-naegel-leinen-direktblitz-v1.webp" alt="KI-Stimmungsbild: Manikürte Hand auf Leinen neben einer Keramikschale ohne Logo" loading="lazy" decoding="async" width="1536" height="1024"></figure>
+        <figure class="tall"><img src="images/mockups/serie-lippen-rose-v1.webp" alt="KI-Stimmungsbild: Nahaufnahme natürlich roséfarbener Lippen" loading="lazy" decoding="async" width="1024" height="1536"></figure>
         <figure class="plain word wide" style="background:var(--color-surface)"><span>nah dran.</span></figure>
-        <figure class=""><img src="images/mockups/serie-brauen-wimpern-v1.webp" alt="KI-Stimmungsbild: Einzelne Brauenhaare und Wimpern am geschlossenen Auge" loading="lazy" decoding="async" width="1024" height="1536"><figcaption>Brauen · feine Linie</figcaption></figure>
-        <figure class="wide"><img src="images/mockups/serie-behandlung-hautdetail-v1.webp" alt="KI-Stimmungsbild: Kosmetischer Behandlungskopf an einer Wange" loading="lazy" decoding="async" width="1024" height="1536"><figcaption>Behandlung · nah dran</figcaption></figure>
-        <figure class="tall"><img src="images/mockups/serie-facial-tuchmaske-v1.webp" alt="KI-Stimmungsbild: Tuchmasken-Detail mit behandschuhten Fingern" loading="lazy" decoding="async" width="1024" height="1536"><figcaption>Facial · Textur und Glanz</figcaption></figure>
-        <figure class=""><img src="images/mockups/serie-nagellack-stillleben-v1.webp" alt="KI-Stimmungsbild: Roséfarbener Nagellack in einer unbeschrifteten Glasflasche" loading="lazy" decoding="async" width="1024" height="1536"><figcaption>Lack · Glas · Braun</figcaption></figure>
+        <figure class=""><img src="images/mockups/serie-brauen-wimpern-v1.webp" alt="KI-Stimmungsbild: Einzelne Brauenhaare und Wimpern am geschlossenen Auge" loading="lazy" decoding="async" width="1024" height="1536"></figure>
+        <figure class="wide"><img src="images/mockups/serie-behandlung-hautdetail-v1.webp" alt="KI-Stimmungsbild: Kosmetischer Behandlungskopf an einer Wange" loading="lazy" decoding="async" width="1024" height="1536"></figure>
+        <figure class="tall"><img src="images/mockups/serie-facial-tuchmaske-v1.webp" alt="KI-Stimmungsbild: Tuchmasken-Detail mit behandschuhten Fingern" loading="lazy" decoding="async" width="1024" height="1536"></figure>
+        <figure class=""><img src="images/mockups/serie-nagellack-stillleben-v1.webp" alt="KI-Stimmungsbild: Roséfarbener Nagellack in einer unbeschrifteten Glasflasche" loading="lazy" decoding="async" width="1024" height="1536"></figure>
         <figure class="plain word wide" style="background:var(--color-surface-deep)"><span>die Mitte.</span></figure>
       </div>
     </div>
@@ -475,7 +462,7 @@ body.sg{background:#744334;--hvc:color-mix(in srgb,var(--color-surface) var(--hv
     <div class="container">
       <span class="eyebrow">04 · Logo</span>
       <h2 id="logo-h">Das gezeichnete PM-Monogramm.</h2>
-      <p class="intro">Ein durchgehender Zug verbindet P und M, der P-Stamm steht abgesetzt davor. Gezeichnet nach Lucas’ Handskizze: gerade Linien, runde Ecken, die obere Linie und beide M-Spitzen auf einer Höhe, oben links ein Schnörkel, unten rechts ein Schwung mit Tropfen-Ende. Die Strichbreite wechselt nur in den Kurven, wie bei einem Stift.</p>
+      <p class="intro">Ein durchgehender Zug verbindet P und M, gezeichnet nach Lucas’ Handskizze.</p>
       <div class="sg-panels">
         <div class="sg-solid sg-panel raised sg-logo sg-pm10" style="color:var(--color-primary)"><svg viewBox="30 -20 1590 950" fill="currentColor" role="img" aria-label="PM-Monogramm"><use href="#pm10"/></svg></div>
         <div class="sg-panel dark sg-logo sg-pm10" style="color:var(--hvc)"><svg viewBox="30 -20 1590 950" fill="currentColor" aria-hidden="true" focusable="false"><use href="#pm10"/></svg></div>
@@ -484,13 +471,6 @@ body.sg{background:#744334;--hvc:color-mix(in srgb,var(--color-surface) var(--hv
         <label><span>Strichstärke</span><input type="range" class="pm10-width" min="0" max="20" step="1" value="12" aria-label="Strichstärke"><output class="pm10-width-out">120 %</output></label>
         <div class="sg-pmbtns"><button type="button" class="sg-pmbtn" id="pm10Svg">SVG dieser Stärke laden</button></div>
       </div>
-      <h3 class="sg-h">Größen</h3>
-      <div class="sg-logo-sizes" style="color:var(--hvc)">
-        <figure><div style="width:64px"><svg viewBox="30 -20 1590 950" fill="currentColor" aria-hidden="true" focusable="false"><use href="#pm10s"/></svg></div><figcaption>64 px · Header Handy</figcaption></figure>
-        <figure><div style="width:72px"><svg viewBox="30 -20 1590 950" fill="currentColor" aria-hidden="true" focusable="false"><use href="#pm10s"/></svg></div><figcaption>72 px · Header Desktop</figcaption></figure>
-        <figure><div style="width:220px"><svg viewBox="30 -20 1590 950" fill="currentColor" aria-hidden="true" focusable="false"><use href="#pm10"/></svg></div><figcaption>220 px · Print, Social</figcaption></figure>
-      </div>
-      <p class="sg-note" style="margin-top:var(--space-4)">Zwei Strichstärken: <b>120 %</b> als Standard, <b>130 %</b> für die kleine Fassung in der Ecke (Header und mobiles Menü, hier die 64- und 72-px-Größe), weil dünne Linien klein sonst zerfallen. Der Regler zeigt die großen Logos auf dieser Seite in anderen Stärken; die kleinen bleiben bei 130 %. Website-Dateien: <span class="sg-code">branding/assets/pm-beauty-logo/versions/v12/</span> (v10-Hauptkontur, linker P-Stamm 70 SVG-Einheiten tiefer). Regler-Daten: <span class="sg-code">branding/assets/pm-beauty-logo/versions/v10/</span> (SVG, alle Stärken und die Mittellinie in <span class="sg-code">pm-monogram-v10.json</span>, Bauskripte in <span class="sg-code">source/</span>). Auf der Website übernimmt <span class="sg-code">currentColor</span> die jeweilige Farbwelt.</p>
     </div>
   </section>
 
@@ -499,7 +479,7 @@ body.sg{background:#744334;--hvc:color-mix(in srgb,var(--color-surface) var(--hv
     <div class="container">
       <span class="eyebrow">05 · Farben</span>
       <h2 id="farben-h">Zwei Farbwelten, die ineinander fließen.</h2>
-      <p class="intro">Braun ist der Grundton, Pink der zweite Ton. Beide fließen als dunkle, weiche Flächen hinter der Seite und wechseln von Abschnitt zu Abschnitt. Darauf stehen Schrift und Rahmen in einem fast weißen Ton der jeweiligen Palette. Kein reines Schwarz, kein reines Weiß.</p>
+      <p class="intro">Braun und Pink fließen als dunkle Flächen hinter der Seite. Schrift und Rahmen sind fast weiß.</p>
       <h3 class="sg-h">Braun · Hintergrund</h3><div class="sg-swatches">
         <figure class="sg-swatch sg-solid"><div class="chip" style="background:#744334"></div><figcaption><b>Basis</b>#744334 · Grundfläche</figcaption></figure>
         <figure class="sg-swatch sg-solid"><div class="chip" style="background:#896b5d"></div><figcaption><b>Ton 1</b>#896B5D · hell</figcaption></figure>
@@ -528,8 +508,6 @@ body.sg{background:#744334;--hvc:color-mix(in srgb,var(--color-surface) var(--hv
           <h3>Braun: das Studio und Paula</h3>
           <dl>
             <dt>Was es meint</dt><dd>Haut, Kaffee, helles Holz, Leder. Warm, geerdet, verlässlich. Braun ist der Grundton: Die Seite beginnt braun, und jeder zweite Abschnitt fließt in Braun.</dd>
-            <dt>Dunkles Braun als Fläche</dt><dd>Im offenen Panel steht Text in tiefem Braun statt Schwarz. Auf dem Hintergrund kehrt es sich um: Das Braun wird zur Fläche, Schrift und Rahmen werden fast weiß. Deutlich, aber nie hart, wie ein Brauenstift.</dd>
-            <dt>Taupe <span class="sg-code">#A39588</span></dt><dd>Der Wandton aus Paulas Porträt im Hero. Er verbindet Foto und Fläche, sodass das Bild in die Seite übergeht.</dd>
           </dl>
         </div>
         <div class="sg-solid sg-panel raised theme-pink">
@@ -537,15 +515,13 @@ body.sg{background:#744334;--hvc:color-mix(in srgb,var(--color-surface) var(--hv
           <h3>Pink: die Behandlung und das Ergebnis</h3>
           <dl>
             <dt>Was es meint</dt><dd>Lippen, Rouge, frisch durchblutete Haut nach einer Behandlung. Pink steht für das, was am Körper passiert.</dd>
-            <dt>Wo es erscheint</dt><dd>Im Wechsel mit Braun: Jeder zweite Abschnitt fließt in Pink, beim Scrollen blendet die Farbe in 0,9 s über. So wird Pink zum Rhythmus der Seite statt zur Dekoration.</dd>
-            <dt>Gedämpft, nicht grell</dt><dd>Sättigung 21 statt Bonbon-Pink. Das hält Abstand zur lauten „Glitzer“-Ästhetik, die die Marke nicht sein will.</dd>
           </dl>
         </div>
       </div>
       <h3 class="sg-h">Harmonie</h3>
       <div class="sg-solid sg-panel raised sg-wheel">
         <div class="sg-hue" role="img" aria-label="Farbkreis: Braun bei 14 Grad und Pink bei 356 Grad liegen 18 Grad auseinander"><span class="ring"></span><span class="mark" style="--a:14deg;--c:#744334"></span><span class="mark" style="--a:356deg;--c:#825558"></span><span class="mid">18°<br>Abstand</span></div>
-        <p>Die Basis Braun (Farbton 14°) und die Basis Pink (356°) liegen auf dem Farbkreis nur 18° auseinander: eine <strong>analoge Harmonie</strong> im warmen Rotbereich. Pink ist ruhiger gesättigt (21 statt 38) und etwas heller (42 statt 33 % Helligkeit). Deshalb wirkt der Wechsel beim Scrollen wie ein Temperaturwechsel, kein Bruch. Kontraste entstehen über Helligkeit: dunkle Flächen, fast weiße Schrift und Rahmen.</p>
+        <p>Braun (14°) und Pink (356°) liegen nur 18° auseinander: eine <strong>analoge Harmonie</strong>. Kontrast entsteht über Helligkeit, nicht über Gegenfarben.</p>
       </div>
     </div>
   </section>
@@ -555,57 +531,21 @@ body.sg{background:#744334;--hvc:color-mix(in srgb,var(--color-surface) var(--hv
     <div class="container">
       <span class="eyebrow">06 · Schrift</span>
       <h2 id="schrift-h">Gambarino &amp; Instrument Sans.</h2>
-      <p class="intro">Gambarino 400 für Überschriften und große Zahlen, Instrument Sans für Text und Bedienung, Space Mono für technische Angaben. Das neue PM-Monogramm ist als eigene Vektorzeichnung eingebunden. Gambarino wird über Fontshare geladen, die übrigen Schriften liegen lokal in <span class="sg-code">fonts/</span>.</p>
+      <p class="intro">Gambarino für Überschriften, Instrument Sans für Text.</p>
       <div class="sg-type">
         <div><span class="meta">Display · Gambarino 400<br>clamp(2.4 – 4.4 rem) · −0,02 em · Zeile 1,14</span><span style="font-family:var(--font-display);font-size:var(--type-display);font-weight:400;letter-spacing:-.02em;line-height:1.14">Präzision. Ästhetik.</span></div>
-        <div><span class="meta">H2 · Gambarino 400<br>clamp(1.7 – 2.6 rem) · −0,02 em · Zeile 1,1</span><span style="font-family:var(--font-display);font-size:var(--type-h2);font-weight:400;letter-spacing:-.02em;line-height:1.1">Alles auf einen Blick.</span></div>
-        <div class="theme-pink"><span class="meta">H3 · Gambarino 400<br>1,15 – 1,7 rem · −0,02 em</span><span style="font-family:var(--font-display);font-size:1.45rem;font-weight:400;letter-spacing:-.02em;line-height:1.3">Korean Lash &amp; Browlifting</span></div>
         <div><span class="meta">Fließtext · 400<br>1 rem · Zeile 1,6</span><span>Preise und freie Termine siehst du direkt bei der Buchung.</span></div>
         <div class="theme-pink"><span class="meta">Label (Eyebrow) · 500<br>0,74 rem · Versalien · +0,14 em · Punkt davor</span><span><span class="eyebrow">Behandlungen · Mo–Fr 10–20 Uhr</span></span></div>
       </div>
     </div>
   </section>
 
-  <!-- Raster -->
-  <section id="raster" aria-labelledby="raster-h">
-    <div class="container">
-      <span class="eyebrow">07 · Abstände &amp; Radien</span>
-      <h2 id="raster-h">Ein Raster, große Radien.</h2>
-      <p class="intro">Abstände aus einer Skala von 4 bis 112 px. Jeder Rahmen ist 3 px stark, zwischen zwei Rahmen liegen 12 px (3 px Rahmen, 6 px frei, 3 px Rahmen). Am Desktop 13,25 vw Seitenrand, Abschnitte 25 % luftiger als die erste Fassung.</p>
-      <div class="sg-panels">
-        <div class="sg-solid sg-panel raised">
-          <div class="sg-space">
-            <div><b>4 px</b><span style="width:4px"></span></div>
-            <div><b>8 px</b><span style="width:8px"></span></div>
-            <div><b>12 px</b><span style="width:12px"></span></div>
-            <div><b>16 px</b><span style="width:16px"></span></div>
-            <div><b>24 px</b><span style="width:24px"></span></div>
-            <div><b>32 px</b><span style="width:32px"></span></div>
-            <div><b>48 px</b><span style="width:48px"></span></div>
-            <div><b>72 px</b><span style="width:72px"></span></div>
-            <div><b>112 px</b><span style="width:112px"></span></div>
-          </div>
-        </div>
-        <div class="sg-solid sg-panel raised">
-          <div class="sg-radii">
-            <figure><span style="border-radius:8px"></span>8 px · klein</figure>
-            <figure><span style="border-radius:16px"></span>16 px · Kacheln</figure>
-            <figure><span style="border-radius:24px"></span>24 px · Fotos (Handy 17)</figure>
-            <figure><span style="border-radius:32px"></span>32 px · Panels (Handy 22)</figure>
-            <figure><span style="border-radius:999px"></span>Pille · Buttons</figure>
-          </div>
-          <p class="sg-note" style="margin-top:var(--space-5)">Nichts ist scharfkantig. Rahmen und Flächen teilen sich einen Radius, auch an abgeschnittenen Ecken (Über mich, Bewertungen). Am Handy sind Panels und Fotos etwa 30 % weniger rund. Breakpoints: 560, 900 und 1024 px (Navigation).</p>
-        </div>
-      </div>
-    </div>
-  </section>
 
   <!-- Komponenten -->
   <section id="komponenten" class="theme-pink" aria-labelledby="komp-h">
     <div class="container">
-      <span class="eyebrow">08 · Komponenten</span>
+      <span class="eyebrow">07 · Komponenten</span>
       <h2 id="komp-h">Bausteine der Website.</h2>
-      <p class="intro">Echte Bausteine aus <span class="sg-code">css/style.css</span>.</p>
 
       <h3 class="sg-h">Buttons</h3>
       <div class="sg-row">
@@ -616,26 +556,6 @@ body.sg{background:#744334;--hvc:color-mix(in srgb,var(--color-surface) var(--hv
         <a class="icon-btn icon-btn-primary" href="#komponenten" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5" fill="none" stroke="currentColor" stroke-width="1.4"/><circle cx="12" cy="12" r="3.9" fill="none" stroke="currentColor" stroke-width="1.4"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor"/></svg></a>
         <span class="icon-btn" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m7 10 5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
       </div>
-      <ul class="sg-list" style="margin-top:var(--space-5)">
-        <li><strong>Primary</strong> (Fast-Schwarz): die Hauptaktion, vor allem „Termin buchen“. Hover <span class="sg-code">#3a3027</span>.</li>
-        <li><strong>Brown</strong> (Accent): Anfragen bei den Schulungen. Pfeil ohne Kreis, Hover <span class="sg-code">#74594a</span>.</li>
-        <li><strong>Soft</strong>: halbtransparent mit Rand, für Zweitaktionen.</li>
-        <li>Alle Buttons sind Pillen, mindestens 44 px hoch (Touch-Ziel). Der Pfeil ↗ führt nach außen, ↓ springt auf der Seite nach unten. Beim Hover rückt er 2 px in seine Richtung.</li>
-      </ul>
-
-      <h3 class="sg-h">Labels &amp; Badges</h3>
-      <div class="sg-row">
-        <span class="eyebrow">Schulungen · PM Beauty Academy</span>
-      </div>
-      <div class="badges" style="margin-top:var(--space-4)">
-        <span class="badge">1 Schulungstag</span><span class="badge">Theorie &amp; Praxis</span><span class="badge">München</span>
-      </div>
-
-      <h3 class="sg-h">Hover-Linie</h3>
-      <div class="sg-row" style="gap:var(--space-6)">
-        <a class="ul" href="#komponenten">Studio</a><a class="ul" href="#komponenten">Schulungen</a><a class="ul" href="#komponenten">Kontakt</a>
-      </div>
-      <p class="sg-note" style="margin-top:var(--space-3)">1 px, wächst von der Mitte nach außen, genau so breit wie der Text. Als Hover nur auf Geräten mit Maus. Bei einer geöffneten Behandlungs-Kategorie bleibt sie stehen, am Handy und am Desktop.</p>
       <h3 class="sg-h">Auszeichnungen</h3>
       <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="laurel" viewBox="0 0 200 200"><g><path d="M73.3 167.1Q62.5 164.5 55.1 172.8Q65.9 175.4 73.3 167.1ZM73.3 167.1Q73.2 156.1 63.4 150.9Q63.4 162 73.3 167.1ZM57.7 159.2Q48.2 154.4 39.5 160.5Q49 165.3 57.7 159.2ZM57.7 159.2Q60.1 148.8 52 141.8Q49.7 152.2 57.7 159.2ZM44.4 147.8Q36.6 141.3 27.2 145.1Q35 151.6 44.4 147.8ZM44.4 147.8Q48.9 138.7 42.9 130.5Q38.4 139.6 44.4 147.8ZM34 133.8Q28.2 126 18.6 127.5Q24.4 135.3 34 133.8ZM34 133.8Q40.2 126.2 36.4 117.3Q30.3 124.8 34 133.8ZM27.2 117.7Q23.5 109.2 14.2 108.5Q17.9 117 27.2 117.7ZM27.2 117.7Q34.5 112.1 33 102.9Q25.6 108.6 27.2 117.7ZM24.1 100.5Q22.5 91.8 14.1 89.2Q15.7 97.8 24.1 100.5ZM24.1 100.5Q32.2 96.9 32.7 88.1Q24.7 91.7 24.1 100.5ZM25.1 83.1Q25.5 74.7 18.3 70.4Q17.9 78.8 25.1 83.1ZM25.1 83.1Q33.3 81.4 35.7 73.4Q27.5 75.1 25.1 83.1ZM30 66.3Q32.2 58.7 26.5 53.2Q24.4 60.8 30 66.3ZM30 66.3Q37.9 66.6 41.9 59.7Q34 59.5 30 66.3ZM38.7 51.1Q42.3 44.6 38.3 38.3Q34.6 44.8 38.7 51.1ZM38.7 51.1Q45.9 53.1 51 47.6Q43.8 45.7 38.7 51.1ZM50.5 38.3Q55.3 33.1 52.9 26.5Q48.2 31.7 50.5 38.3ZM50.5 38.3Q56.7 41.6 62.5 37.8Q56.4 34.4 50.5 38.3ZM57.5 33Q64.4 32.5 67.4 26.3Q60.6 26.8 57.5 33Z"/><path d="M92.1 171.6A76 76 0 0 1 57.5 33" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></g><g transform="matrix(-1 0 0 1 200 0)"><path d="M73.3 167.1Q62.5 164.5 55.1 172.8Q65.9 175.4 73.3 167.1ZM73.3 167.1Q73.2 156.1 63.4 150.9Q63.4 162 73.3 167.1ZM57.7 159.2Q48.2 154.4 39.5 160.5Q49 165.3 57.7 159.2ZM57.7 159.2Q60.1 148.8 52 141.8Q49.7 152.2 57.7 159.2ZM44.4 147.8Q36.6 141.3 27.2 145.1Q35 151.6 44.4 147.8ZM44.4 147.8Q48.9 138.7 42.9 130.5Q38.4 139.6 44.4 147.8ZM34 133.8Q28.2 126 18.6 127.5Q24.4 135.3 34 133.8ZM34 133.8Q40.2 126.2 36.4 117.3Q30.3 124.8 34 133.8ZM27.2 117.7Q23.5 109.2 14.2 108.5Q17.9 117 27.2 117.7ZM27.2 117.7Q34.5 112.1 33 102.9Q25.6 108.6 27.2 117.7ZM24.1 100.5Q22.5 91.8 14.1 89.2Q15.7 97.8 24.1 100.5ZM24.1 100.5Q32.2 96.9 32.7 88.1Q24.7 91.7 24.1 100.5ZM25.1 83.1Q25.5 74.7 18.3 70.4Q17.9 78.8 25.1 83.1ZM25.1 83.1Q33.3 81.4 35.7 73.4Q27.5 75.1 25.1 83.1ZM30 66.3Q32.2 58.7 26.5 53.2Q24.4 60.8 30 66.3ZM30 66.3Q37.9 66.6 41.9 59.7Q34 59.5 30 66.3ZM38.7 51.1Q42.3 44.6 38.3 38.3Q34.6 44.8 38.7 51.1ZM38.7 51.1Q45.9 53.1 51 47.6Q43.8 45.7 38.7 51.1ZM50.5 38.3Q55.3 33.1 52.9 26.5Q48.2 31.7 50.5 38.3ZM50.5 38.3Q56.7 41.6 62.5 37.8Q56.4 34.4 50.5 38.3ZM57.5 33Q64.4 32.5 67.4 26.3Q60.6 26.8 57.5 33Z"/><path d="M92.1 171.6A76 76 0 0 1 57.5 33" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></g><path d="M100.0 164.0L101.7 168.7L106.7 168.8L102.8 171.9L104.1 176.7L100.0 173.9L95.9 176.7L97.2 171.9L93.3 168.8L98.3 168.7Z"/></symbol></svg>
       <ul class="awards-grid">
@@ -643,7 +563,6 @@ body.sg{background:#744334;--hvc:color-mix(in srgb,var(--color-surface) var(--hv
         <li class="award"><svg class="laurel" aria-hidden="true"><use href="#laurel"/></svg><span class="award-text"><strong>5 ★</strong><span>Bewertungen</span></span></li>
         <li class="award"><svg class="laurel" aria-hidden="true"><use href="#laurel"/></svg><span class="award-text"><strong>4</strong><span>Weiter&shy;bildungen</span></span></li>
       </ul>
-      <p class="sg-note" style="margin-top:var(--space-3)">Lorbeerkranz als selbst erzeugtes SVG-Symbol in Accent. Nur belegte Zahlen.</p>
 
       <h3 class="sg-h">Ovale</h3>
       <div class="service-ovals sg-ovals">
@@ -651,26 +570,26 @@ body.sg{background:#744334;--hvc:color-mix(in srgb,var(--color-surface) var(--hv
         <div class="service-oval" tabindex="0" role="group" aria-label="Wimpern &amp; Brauen"><h3 class="service-oval-title">Wimpern &amp; Brauen</h3><ul class="service-oval-list"><li><a href="https://beautinda.de/book/hebb68m5vleBjoPRrOEG3Bi5mP43/orders" target="_blank" rel="noopener">Korean Lashlift<span class="arr" aria-hidden="true">↗</span></a></li><li><a href="https://beautinda.de/book/hebb68m5vleBjoPRrOEG3Bi5mP43/orders" target="_blank" rel="noopener">Korean Lashlift &amp; Browlift<span class="arr" aria-hidden="true">↗</span></a></li><li><a href="https://beautinda.de/book/hebb68m5vleBjoPRrOEG3Bi5mP43/orders" target="_blank" rel="noopener">Wimpernverlängerung 1:1 Technik<span class="arr" aria-hidden="true">↗</span></a></li><li><a href="https://beautinda.de/book/hebb68m5vleBjoPRrOEG3Bi5mP43/orders" target="_blank" rel="noopener">Wimpernverlängerung 2–5D Volumen<span class="arr" aria-hidden="true">↗</span></a></li><li><a href="https://beautinda.de/book/hebb68m5vleBjoPRrOEG3Bi5mP43/orders" target="_blank" rel="noopener">Korean Browlift<span class="arr" aria-hidden="true">↗</span></a></li><li><a href="https://beautinda.de/book/hebb68m5vleBjoPRrOEG3Bi5mP43/orders" target="_blank" rel="noopener">Brow Shape &amp; Tint<span class="arr" aria-hidden="true">↗</span></a></li></ul></div>
         <div class="service-oval" tabindex="0" role="group" aria-label="Haut &amp; Permanent Make-up"><h3 class="service-oval-title">Haut &amp; Permanent Make-up</h3><ul class="service-oval-list"><li><a href="https://beautinda.de/book/hebb68m5vleBjoPRrOEG3Bi5mP43/orders" target="_blank" rel="noopener">Microblading<span class="arr" aria-hidden="true">↗</span></a></li><li><a href="https://beautinda.de/book/hebb68m5vleBjoPRrOEG3Bi5mP43/orders" target="_blank" rel="noopener">Powderbrows<span class="arr" aria-hidden="true">↗</span></a></li><li><a href="https://beautinda.de/book/hebb68m5vleBjoPRrOEG3Bi5mP43/orders" target="_blank" rel="noopener">Lippenpigmentierung<span class="arr" aria-hidden="true">↗</span></a></li><li><a href="https://beautinda.de/book/hebb68m5vleBjoPRrOEG3Bi5mP43/orders" target="_blank" rel="noopener">Aquafacial &amp; Microneedling<span class="arr" aria-hidden="true">↗</span></a></li><li><a href="https://beautinda.de/book/hebb68m5vleBjoPRrOEG3Bi5mP43/orders" target="_blank" rel="noopener">Classic Glow Facial<span class="arr" aria-hidden="true">↗</span></a></li><li><a href="https://beautinda.de/book/hebb68m5vleBjoPRrOEG3Bi5mP43/orders" target="_blank" rel="noopener">Dermaplaning<span class="arr" aria-hidden="true">↗</span></a></li></ul></div>
       </div>
-      <p class="sg-note" style="margin-top:var(--space-4)">Die Behandlungen als drei Ovale: in Ruhe nur Rahmen und Titel in der Mitte, beim Berühren füllt sich das Oval und zeigt sechs echte Leistungen seiner Gruppe, jede führt zur Buchung. Auf der Startseite stehen die drei am Desktop als Rahmenformen mit schrägen Kanten dicht nebeneinander (12 px Fugen), am Handy als Ovale untereinander wie hier.</p>
+      <p class="sg-note" style="margin-top:var(--space-4)">In Ruhe Rahmen und Titel, bei Berührung sechs echte Leistungen.</p>
     </div>
   </section>
 
   <!-- Bewegung -->
   <section id="bewegung" aria-labelledby="bewegung-h">
     <div class="container">
-      <span class="eyebrow">09 · Bewegung</span>
+      <span class="eyebrow">08 · Bewegung</span>
       <h2 id="bewegung-h">Ruhig, nie verspielt.</h2>
-      <p class="intro">Der Hintergrund fließt ständig, alles davor bleibt ruhig und bewegt sich nur, wenn man es berührt. Eine Kurve für fast alles: <span class="sg-code">cubic-bezier(.4, 0, .2, 1)</span>, schnell los und weich aus. Bei „Bewegung reduzieren“ fallen die Übergänge weg.</p>
+      <p class="intro">Der Hintergrund fließt, alles davor bewegt sich nur bei Berührung.</p>
       <div class="sg-moves">
         <article class="sg-move bare full">
           <div class="sg-fk" id="frameKit" aria-hidden="true"></div>
           <h3>Rahmen-Konstruktionen</h3>
-          <p class="sg-note">Die Rahmen der Startseite in ihrer echten Anordnung, verkleinert und ohne Inhalt: Über mich, Behandlungen, Schulungen, Gutscheine, Bewertungen, Kontakt. Fotos sind leicht gefüllt, Textpanels nur Rahmen, die Fugen hier zur Deutlichkeit doppelt so breit. Beim Scrollen bewegen sie sich wie auf der Website: Die Fugen beginnen beim Fünffachen und schließen sich, während die Gruppe an ihren Platz kommt, danach driften die Spalten senkrecht gegeneinander. Wo alles ineinandergreift (Bewertungen), atmen die Reihen stattdessen auseinander.</p>
+          <p class="sg-note">Die Rahmen der Startseite, verkleinert. Beim Hereinscrollen schließen sich die Fugen, danach driften die Spalten gegeneinander.</p>
         </article>
         <article class="sg-move bare wide">
           <div class="sg-move-stage sg-flow-demo"><span>Hier die Maus bewegen</span></div>
           <h3>Fließender Hintergrund</h3>
-          <p class="sg-note">Hinter allen Rahmen falten sich große, weiche Farbflächen in einer 14,6-s-Schleife. Der Zeiger hinterlässt eine Spur, die die Flächen verwirbelt und langsam ausläuft. Beim Scrollen wechselt die Farbe mit jedem Abschnitt zwischen Braun und Pink. Der Hintergrund dieser Seite ist derselbe wie auf der Website.</p>
+          <p class="sg-note">Weiche Farbflächen in Braun oder Pink, der Zeiger verwirbelt sie.</p>
         </article>
         <article class="sg-move bare">
           <div class="sg-move-stage sg-type-demo">
@@ -683,19 +602,14 @@ body.sg{background:#744334;--hvc:color-mix(in srgb,var(--color-surface) var(--hv
             </div>
           </div>
           <h3>Panel öffnet sich</h3>
-          <p class="sg-note">In Ruhe nur Rahmen und Titel. Maus darüber, Tab oder ein Fingertipp: die Fläche füllt sich, der Titel wandert an seinen Platz, der Inhalt blendet ein. Die Links darin fahren beim Hover eine Linie aus der Mitte aus.</p>
-        </article>
-        <article class="sg-move bare full">
-          <div class="sg-move-stage sg-fab-demo"><span class="sg-fab">Termin<br>buchen</span></div>
-          <h3>Header und Buchungsknopf</h3>
-          <p class="sg-note">Der Header fährt beim Runterscrollen nach oben weg und kommt beim Hochscrollen zurück. Der runde Knopf „Termin buchen“ bleibt unten rechts immer erreichbar und nimmt wie der Header die Farbe des Abschnitts an.</p>
+          <p class="sg-note">In Ruhe Rahmen und Titel, bei Berührung füllt sich die Fläche.</p>
         </article>
         <article class="sg-move sg-solid sg-pmw" id="pmWrite">
           <div class="sg-pmw-stage" id="pmwStage" title="Klicken: neu schreiben">
             <svg viewBox="30 -20 1590 950" fill="currentColor" role="img" aria-label="PM-Monogramm schreibt sich"><defs><mask id="pmwMask" maskUnits="userSpaceOnUse" x="-200" y="-300" width="2100" height="1600"><g id="pmwPieces" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round"></g></mask><mask id="pmwStemMask" maskUnits="userSpaceOnUse" x="-200" y="-300" width="2100" height="1600"><g id="pmwStemPieces" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round"></g></mask></defs><path id="pmwFill" mask="url(#pmwMask)"/><g mask="url(#pmwStemMask)"><path id="pmwFillStem" transform="translate(0 70)"/></g></svg>
           </div>
-          <h3>Monogramm schreibt sich (einstellbar)</h3>
-          <p class="sg-note">Wie mit dem Stift: Der große Zug schreibt sich ohne Zwischenbremsen von links nach rechts und bremst zum Tropfen unten rechts sanft ab. Danach kurz absetzen und den kleinen P-Stamm von oben nach unten ergänzen. „Anlauf“ und „Auslauf“ steuern den großen Zug; der kleine P-Strich behält sein eigenes Tempo. Das Bild rechts zeigt das Tempo des großen Zugs: hoch heißt schnell.</p>
+          <h3>Monogramm schreibt sich</h3>
+          <p class="sg-note">In einem Zug, wie mit dem Stift. Klicken schreibt neu.</p>
           <div class="sg-pmw-row">
             <div>
               <div class="sg-pmctl" style="margin-top:0">
@@ -736,100 +650,53 @@ body.sg{background:#744334;--hvc:color-mix(in srgb,var(--color-surface) var(--hv
           <span class="sg-code sg-pmw-out" id="pmwOut"></span>
         </article>
       </div>
-      <div class="sg-solid sg-panel raised">
-        <div class="sg-motion-wrap">
-          <table class="sg-motion">
-            <tr><th>Element</th><th>Dauer</th><th>Was passiert</th></tr>
-            <tr><td>Hintergrund fließt</td><td>14,6-s-Schleife</td><td>große, weiche Farbflächen falten sich ineinander, in Braun oder Pink</td></tr>
-            <tr><td>Farbwechsel beim Scrollen</td><td>0,9 s</td><td>der Abschnitt in der Bildschirmmitte bestimmt Braun oder Pink</td></tr>
-            <tr><td>Zeiger-Spur</td><td>× 0,98 pro Frame</td><td>verwirbelt die Flächen hinter dem Cursor und läuft langsam aus</td></tr>
-            <tr><td>Panel öffnen</td><td>0,34 s + 0,32 s</td><td>Fläche füllt sich, der Titel wandert aus der Mitte an seinen Platz, danach blendet der Inhalt ein</td></tr>
-            <tr><td>Panel schließen</td><td>0,16 s + 0,42 s</td><td>erst geht der Inhalt, dann wandert der Titel zurück in die Mitte</td></tr>
-            <tr><td>Oval öffnen</td><td>0,14 s + 0,3 s</td><td>Titel aus, Liste ein, nie beides gleichzeitig</td></tr>
-            <tr><td>Header</td><td>450 ms</td><td>fährt beim Runterscrollen weg, beim Hochscrollen zurück</td></tr>
-            <tr><td>Hover-Linie</td><td>450 / 350 ms</td><td>wächst aus der Mitte</td></tr>
-            <tr><td>Monogramm schreibt sich</td><td>2,6 s + 0,5 s Pause</td><td>großer Zug ohne Zwischenbremsen, längerer Auslauf am Ende (cubic-bezier(.53, 0, .45, 1))</td></tr>
-            <tr><td>Lorbeerkränze</td><td>1 s</td><td>Stiele zeichnen sich von unten (0,82 s), jedes Blatt wächst knapp dahinter aus seinem Ansatz, zuletzt der Stern; bei Hover erneut</td></tr>
-            <tr><td>Einblenden beim Scrollen</td><td>600 ms</td><td>14 px nach oben, Deckkraft 0 → 1</td></tr>
-          </table>
-        </div>
-        <div class="sg-curve" aria-hidden="true"><span class="sg-note">Kurve</span><div class="track"><span class="dot"></span></div></div>
-      </div>
     </div>
   </section>
 
-  <!-- Bildsprache -->
-  <section id="bilder" class="theme-pink" aria-labelledby="bilder-h">
-    <div class="container">
-      <span class="eyebrow">10 · Bildsprache</span>
-      <h2 id="bilder-h">Direktblitz, nah dran.</h2>
-      <p class="intro">Eine zusammenhängende Serie: warme Hauttöne, Braun, Beige und dosiertes Pink. Nahaufnahmen mit klarer Schärfe, sichtbarer Textur und harten Blitzreflexen, immer in den abgerundeten Rahmen der Marke.</p>
-      <div class="sg-photos">
-        <span><img src="images/mockups/serie-lippen-rose-v1.webp" alt="KI-Stimmungsbild: Roséfarbene Lippen mit klaren Blitzreflexen" loading="lazy" decoding="async" width="1024" height="1536"></span>
-        <span><img src="images/mockups/serie-brauen-wimpern-v1.webp" alt="KI-Stimmungsbild: Brauen und Wimpern am geschlossenen Auge" loading="lazy" decoding="async" width="1024" height="1536"></span>
-        <span><img src="images/mockups/serie-naegel-schoko-schildpatt-v1.webp" alt="KI-Stimmungsbild: Schokobraune Nägel mit Schildpatt-Akzenten" loading="lazy" decoding="async" width="1024" height="1536"></span>
-        <span><img src="images/mockups/serie-naegel-nude-blueten-v1.webp" alt="KI-Stimmungsbild: Nude-Nägel mit kleinen Blüten" loading="lazy" decoding="async" width="1024" height="1536"></span>
-        <span><img src="images/mockups/serie-facial-tuchmaske-v1.webp" alt="KI-Stimmungsbild: Tuchmaske auf einer Wange" loading="lazy" decoding="async" width="1024" height="1536"></span>
-        <span><img src="images/mockups/serie-behandlung-hautdetail-v1.webp" alt="KI-Stimmungsbild: Kosmetisches Behandlungsdetail an einer Wange" loading="lazy" decoding="async" width="1024" height="1536"></span>
-      </div>
-      <p class="sg-note" style="margin-top:var(--space-4)">KI-generierte Stimmungsbilder zur Bildsprache. Keine echten Kundinnen und keine Behandlungsergebnisse von Paula.</p>
-      <ul class="sg-list" style="margin-top:var(--space-5)">
-        <li><strong>Licht und Kamera:</strong> frontaler Direktblitz, kurze harte Schatten, kleine glänzende Highlights. Enge, ruhige Ausschnitte statt wechselnder Perspektiven.</li>
-        <li><strong>Farbe:</strong> die gemeinsame Farbwelt steckt bereits in den Bildern. Keine zusätzliche Braun- oder Pink-Tönung über die Fotos legen.</li>
-        <li><strong>Echte Arbeiten:</strong> nur belegte Originalfotos als Paulas Ergebnisse zeigen. KI-Motive bleiben klar als Stimmungsbilder oder Mockups gekennzeichnet.</li>
-        <li>Alt-Texte beschreiben das Motiv und nennen bei generierten Bildern den KI-Kontext.</li>
-      </ul>
-    </div>
-  </section>
 
   <!-- Anwendung -->
   <section id="anwendung" aria-labelledby="anwendung-h">
     <div class="container">
-      <span class="eyebrow">11 · Anwendung</span>
+      <span class="eyebrow">09 · Anwendung</span>
       <h2 id="anwendung-h">Die Marke im Alltag.</h2>
-      <p class="intro">Das PM-Monogramm auf Papier, im Raum und als Teil des Materials. Braun, Beige und Pink halten die Anwendungen zusammen. Die Fotos sind KI-generierte Anwendungskonzepte; die Handyvorschau zeigt die aktuelle Website.</p>
+      <p class="intro">Das Monogramm auf Papier, im Raum und im Material. KI-generierte Mockups.</p>
       <div class="sg-apps">
         <figure class="sg-app sg-solid">
           <div class="sg-app-media"><img src="images/mockups/visitenkarten-direktblitz-logo-v2.webp" alt="KI-generiertes Mockup: Braune und pinke Visitenkarten mit PM-Monogramm auf Leinen" loading="lazy" decoding="async" width="1536" height="1024"></div>
-          <figcaption class="cap"><h3>Visitenkarten</h3><p>Braun und Pink, das Monogramm mittig. Zwei Karten als zusammengehörige Anwendung.</p><p class="sg-note">KI-generiertes Mockup</p></figcaption>
+          <figcaption class="cap"><h3>Visitenkarten</h3></figcaption>
         </figure>
         <figure class="sg-app sg-solid">
           <div class="sg-app-media"><img src="images/mockups/terminkarte-direktblitz-logo-v2.webp" alt="KI-generiertes Mockup: Zartrosa Terminkarte mit braunem PM-Monogramm neben einem Stift" loading="lazy" decoding="async" width="1536" height="1024"></div>
-          <figcaption class="cap"><h3>Terminkarte</h3><p>Das Monogramm steht oben auf der Mittelachse. Darunter bleibt Platz zum Eintragen des Termins.</p><p class="sg-note">KI-generiertes Mockup</p></figcaption>
+          <figcaption class="cap"><h3>Terminkarte</h3></figcaption>
         </figure>
         <figure class="sg-app sg-solid">
           <div class="sg-app-media portrait"><img src="images/mockups/rezeption-thekenlogo-direktblitz-v1.webp" alt="KI-generiertes Mockup: Beauty-Salon-Empfang mit PM-Monogramm auf der linken Thekenfront" loading="lazy" decoding="async" width="1024" height="1536"></div>
-          <figcaption class="cap"><h3>Logo auf der Theke</h3><p>Kleine, ruhige Markenpräsenz auf einer abgerundeten Empfangstheke. Frei entworfener Raum.</p><p class="sg-note">KI-generiertes Mockup</p></figcaption>
+          <figcaption class="cap"><h3>Logo auf der Theke</h3></figcaption>
         </figure>
         <figure class="sg-app sg-solid">
           <div class="sg-app-media portrait"><img src="images/mockups/rezeption-wandlogo-direktblitz-v1.webp" alt="KI-generiertes Mockup: Beauty-Salon-Empfang mit PM-Monogramm an der Rückwand" loading="lazy" decoding="async" width="1024" height="1536"></div>
-          <figcaption class="cap"><h3>Logo im Raum</h3><p>Das Monogramm als Wandzeichen, eingerahmt von einer abgerundeten Nische. Frei entworfener Raum.</p><p class="sg-note">KI-generiertes Mockup</p></figcaption>
+          <figcaption class="cap"><h3>Logo im Raum</h3></figcaption>
         </figure>
         <figure class="sg-app sg-solid">
           <div class="sg-app-media portrait"><img src="images/mockups/glasbehaelter-logo-vertieft-direktblitz-v1.webp" alt="KI-generiertes Mockup: Klarer Glasbehälter mit transparent eingearbeitetem PM-Monogramm" loading="lazy" decoding="async" width="1024" height="1536"></div>
-          <figcaption class="cap"><h3>Logo im Glas</h3><p>Das Zeichen wird über Licht, Kanten und die vertiefte Glasstruktur sichtbar. Anwendungskonzept.</p><p class="sg-note">KI-generiertes Mockup</p></figcaption>
+          <figcaption class="cap"><h3>Logo im Glas</h3></figcaption>
         </figure>
         <figure class="sg-app sg-solid">
           <div class="sg-app-media portrait"><img src="images/mockups/wattestaebchen-pink-logo-direktblitz-v1.webp" alt="KI-generiertes Mockup: Offener pinker Wattestäbchen-Behälter mit weißem Deckel und Etikett mit pinkem PM-Monogramm" loading="lazy" decoding="async" width="1024" height="1536"></div>
-          <figcaption class="cap"><h3>Verpackung für kleine Details</h3><p>Pinker Behälter, weißes Etikett, weißer Deckel. Freies Verpackungskonzept, kein reales Verkaufsprodukt.</p><p class="sg-note">KI-generiertes Mockup</p></figcaption>
+          <figcaption class="cap"><h3>Verpackung für kleine Details</h3></figcaption>
         </figure>
         <figure class="sg-app sg-solid">
           <div class="sg-app-media"><img src="images/mockups/papierverpackung-direktblitz-logo-v3.webp" alt="KI-generiertes Mockup: Beige Papiertasche mit braunem PM-Monogramm und pinkem Anhänger mit weiterem Monogramm" loading="lazy" decoding="async" width="1536" height="1024"></div>
-          <figcaption class="cap"><h3>Tasche und Anhänger</h3><p>Das Logo auf der Tasche und auf dem pinken Anhänger verbindet die beiden Flächen.</p><p class="sg-note">KI-generiertes Mockup</p></figcaption>
-        </figure>
-        <figure class="sg-app sg-solid">
-          <div class="scene linen"><div class="sg-phone"><div class="screen"><iframe src="index.html" title="PM Beauty Website auf dem Handy" loading="lazy" tabindex="-1"></iframe></div></div></div>
-          <figcaption class="cap"><h3>Website auf dem Handy</h3><p>Die aktuelle Website als interaktive Vorschau im Handyrahmen.</p></figcaption>
+          <figcaption class="cap"><h3>Tasche und Anhänger</h3></figcaption>
         </figure>
       </div>
-      <p class="sg-note" style="margin-top:var(--space-4)">Die Empfangsräume und Verpackungen sind Entwürfe, keine Dokumentation von Paulas Studio oder ihrem Sortiment. Verwendete Prompts und Bildversionen: <a class="ul" href="branding/assets/mockups/PROMPTS.md">Bilddokumentation</a>.</p>
     </div>
   </section>
 
   <!-- Sprache -->
   <section id="sprache" class="theme-pink" aria-labelledby="sprache-h">
     <div class="container">
-      <span class="eyebrow">12 · Sprache</span>
+      <span class="eyebrow">10 · Sprache</span>
       <h2 id="sprache-h">Persönlich, klar, auf Deutsch.</h2>
       <div class="sg-do">
         <div class="sg-solid sg-panel"><span class="eyebrow">So klingt PM Beauty</span><ul class="sg-list" style="margin-top:var(--space-4)">
