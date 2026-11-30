@@ -320,6 +320,7 @@ body.sg{background:#744334;--hvc:color-mix(in srgb,var(--color-surface) var(--hv
 .sg-profile-btn:hover{background:#fff}
 .sg-toc{background:color-mix(in srgb,#543327 60%,transparent);border-bottom:1px solid color-mix(in srgb,var(--hvc) 30%,transparent)}
 .sg-toc a{color:var(--hvc)}
+.sg-toc{scrollbar-width:none}.sg-toc::-webkit-scrollbar{display:none}
 @media(min-width:1100px){
   .sg-toc{background:transparent;border-right:1px solid color-mix(in srgb,var(--hvc) 35%,transparent)}
   .sg-toc-title{color:var(--hvc)}
@@ -352,16 +353,19 @@ body.sg{background:#744334;--hvc:color-mix(in srgb,var(--color-surface) var(--hv
 .sg .sg-move.bare{background:transparent;border:0;outline:0;padding:0}
 .sg-flow-demo{display:grid;place-items:center;border-radius:var(--rounded-lg);border:1px dashed color-mix(in srgb,var(--hvc) 55%,transparent)}
 .sg-flow-demo span{font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;opacity:.85}
-.sg-drift{display:flex;align-items:center;justify-content:center;gap:12px;cursor:default}
-.sg-drift span{display:block;width:24%;border:var(--frame-w,3px) solid var(--hvc);border-radius:var(--rounded-lg)}
-.sg-drift span:nth-child(1){height:70%}.sg-drift span:nth-child(2){height:92%}.sg-drift span:nth-child(3){height:58%}
+.sg-move.full{grid-column:1 / -1}
+.sg-fk{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:var(--space-5) var(--frame-space,12px);margin-bottom:var(--space-2)}
+.sg-fk figure{margin:0;display:flex;flex-direction:column;gap:6px}
+.sg-fk svg{display:block;width:100%;height:190px;overflow:visible}
+.sg-fk path{fill:transparent;stroke:var(--hvc);stroke-width:1.5px;vector-effect:non-scaling-stroke}
+.sg-fk path.ph{fill:color-mix(in srgb,var(--hvc) 22%,transparent)}
+@media(max-width:560px){.sg-fk{grid-template-columns:repeat(2,minmax(0,1fr))}.sg-fk svg{height:150px}}
 .sg-type-demo .contact-panel.hv{max-width:420px}
 .sg-fab-demo{display:grid;place-items:center;cursor:default}
 .sg-fab{display:grid;place-items:center;width:96px;height:96px;border-radius:50%;background:var(--hvc);color:var(--color-on-surface)!important;font-size:.8rem;line-height:1.2;text-align:center}
 .sg .sg-ovals{margin-top:var(--space-3)}
 .sg .service-oval .service-oval-title{color:inherit!important}
 @media(max-width:899px){.sg-stage .e{height:auto;width:100%;max-height:120px}}
-@media(min-width:900px){.sg-move.span2{grid-column:span 2}}
 .sg-principle>*,.sg-moves>*{min-width:0}
 @media(max-width:899px){.sg-stage .grow-word{font-size:.95rem}.sg-pmctl{grid-template-columns:minmax(0,1fr)}.sg-pmctl label.wide{grid-column:auto}}
 .sg main output,.sg .sg-logo-sizes figcaption,.sg main label{color:var(--hvc)}
@@ -658,15 +662,15 @@ body.sg{background:#744334;--hvc:color-mix(in srgb,var(--color-surface) var(--hv
       <h2 id="bewegung-h">Ruhig, nie verspielt.</h2>
       <p class="intro">Der Hintergrund fließt ständig, alles davor bleibt ruhig und bewegt sich nur, wenn man es berührt. Eine Kurve für fast alles: <span class="sg-code">cubic-bezier(.4, 0, .2, 1)</span>, schnell los und weich aus. Bei „Bewegung reduzieren“ fallen die Übergänge weg.</p>
       <div class="sg-moves">
+        <article class="sg-move bare full">
+          <div class="sg-fk" id="frameKit" aria-hidden="true"></div>
+          <h3>Rahmen-Konstruktionen</h3>
+          <p class="sg-note">Alle Rahmen der Startseite in ihrer echten Anordnung, verkleinert und ohne Inhalt: Galerie, Über mich, Behandlungen, Schulungen, Gutscheine, Bewertungen, Kontakt. Fotos sind leicht gefüllt, Textpanels nur Rahmen. Beim Scrollen bewegen sie sich wie auf der Website: Die Fugen beginnen beim Fünffachen und schließen sich, während die Gruppe an ihren Platz kommt, danach driften die Spalten senkrecht gegeneinander. Wo alles ineinandergreift (Bewertungen), atmen die Reihen stattdessen auseinander.</p>
+        </article>
         <article class="sg-move bare wide">
           <div class="sg-move-stage sg-flow-demo"><span>Hier die Maus bewegen</span></div>
           <h3>Fließender Hintergrund</h3>
           <p class="sg-note">Hinter allen Rahmen falten sich große, weiche Farbflächen in einer 14,6-s-Schleife. Der Zeiger hinterlässt eine Spur, die die Flächen verwirbelt und langsam ausläuft. Beim Scrollen wechselt die Farbe mit jedem Abschnitt zwischen Braun und Pink. Der Hintergrund dieser Seite ist derselbe wie auf der Website.</p>
-        </article>
-        <article class="sg-move bare">
-          <div class="sg-move-stage sg-drift" id="driftDemo"><span></span><span></span><span></span></div>
-          <h3>Zusammensetzen und Driften</h3>
-          <p class="sg-note">Kommt eine Gruppe ins Bild, beginnen die Fugen beim Fünffachen und schließen sich, während sie an ihren Platz scrollt. Danach driften die Spalten leicht gegeneinander, nur senkrecht.</p>
         </article>
         <article class="sg-move bare">
           <div class="sg-move-stage sg-type-demo">
@@ -681,7 +685,7 @@ body.sg{background:#744334;--hvc:color-mix(in srgb,var(--color-surface) var(--hv
           <h3>Panel öffnet sich</h3>
           <p class="sg-note">In Ruhe nur Rahmen und Titel. Maus darüber, Tab oder ein Fingertipp: die Fläche füllt sich, der Titel wandert an seinen Platz, der Inhalt blendet ein. Die Links darin fahren beim Hover eine Linie aus der Mitte aus.</p>
         </article>
-        <article class="sg-move bare span2">
+        <article class="sg-move bare full">
           <div class="sg-move-stage sg-fab-demo"><span class="sg-fab">Termin<br>buchen</span></div>
           <h3>Header und Buchungsknopf</h3>
           <p class="sg-note">Der Header fährt beim Runterscrollen nach oben weg und kommt beim Hochscrollen zurück. Der runde Knopf „Termin buchen“ bleibt unten rechts immer erreichbar und nimmt wie der Header die Farbe des Abschnitts an.</p>
@@ -1116,22 +1120,51 @@ addEventListener('DOMContentLoaded', function () {
   function go() { if (window.pmFlip && ovals.length) window.pmFlip(ovals); }
   if (window.pmFlip) go(); else addEventListener('DOMContentLoaded', go);
 })();
-// Bewegung · Zusammensetzen und Driften: Fugen starten beim Fünffachen und schließen sich beim Hereinscrollen,
-// danach driften die Rahmen senkrecht gegeneinander (vereinfachte Fassung der Startseite)
+// Bewegung · Rahmen-Konstruktionen: Formen und Lage aus der Startseite (Desktop, 1440 px, Stand 30.11.2026, aus dem DOM gemessen).
+// Die Bewegung rechnet wie „Assemble and drift“ in js/service-variant.js, in Originalpixeln (viewBox), also maßstäblich verkleinert.
+window.PM_FRAMES = [{"key":"galerie","label":"Galerie","drift":56,"stagger":60,"rest":0,"single":false,"items":[{"x":0,"y":65,"d":"M0 24 A24 24 0 0 1 24 0 H232 A24 24 0 0 1 256 24 V289 A24 24 0 0 1 232 313 H24 A24 24 0 0 1 0 289 Z","p":1,"sy":-24,"row":-0.5,"col":0},{"x":0,"y":390,"d":"M0 24 A24 24 0 0 1 24 0 H232 A24 24 0 0 1 256 24 V419 A24 24 0 0 1 232 443 H24 A24 24 0 0 1 0 419 Z","p":1,"sy":24,"row":0.5,"col":0},{"x":267,"y":0,"d":"M0 24 A24 24 0 0 1 24 0 H232 A24 24 0 0 1 256 24 V419 A24 24 0 0 1 232 443 H24 A24 24 0 0 1 0 419 Z","p":1,"sy":-24,"row":-0.5,"col":1},{"x":267,"y":455,"d":"M0 24 A24 24 0 0 1 24 0 H232 A24 24 0 0 1 256 24 V289 A24 24 0 0 1 232 313 H24 A24 24 0 0 1 0 289 Z","p":1,"sy":24,"row":0.5,"col":1},{"x":535,"y":130,"d":"M0 24 A24 24 0 0 1 24 0 H232 A24 24 0 0 1 256 24 V289 A24 24 0 0 1 232 313 H24 A24 24 0 0 1 0 289 Z","p":1,"sy":-24,"row":-0.5,"col":2},{"x":535,"y":455,"d":"M0 24 A24 24 0 0 1 24 0 H232 A24 24 0 0 1 256 24 V419 A24 24 0 0 1 232 443 H24 A24 24 0 0 1 0 419 Z","p":1,"sy":24,"row":0.5,"col":2},{"x":803,"y":0,"d":"M0 24 A24 24 0 0 1 24 0 H232 A24 24 0 0 1 256 24 V354 A24 24 0 0 1 232 378 H24 A24 24 0 0 1 0 354 Z","p":1,"sy":-24,"row":-0.5,"col":3},{"x":803,"y":390,"d":"M0 24 A24 24 0 0 1 24 0 H232 A24 24 0 0 1 256 24 V159 A24 24 0 0 1 232 183 H24 A24 24 0 0 1 0 159 Z","p":1,"sy":24,"row":0.5,"col":3}],"w":1059,"h":898},{"key":"ueber","label":"Über mich","drift":36,"stagger":48,"rest":25,"single":false,"items":[{"x":0,"y":0,"d":"M 0 33.908 A 33.908 33.908 0 0 1 33.908 0 L 414.092 0 A 33.908 33.908 0 0 1 448 33.908 L 448 564.092 A 33.908 33.908 0 0 1 414.092 598 L 176.631 598 A 65.6726 65.6726 0 0 1 130.194 578.765 L 19.235 467.806 A 65.6726 65.6726 0 0 1 0 421.369 Z","p":1,"sy":0,"row":0,"col":0},{"x":460,"y":0,"d":"M 0 35.408 A 35.408 35.408 0 0 1 35.408 0 L 420.166 0 A 68.5777 68.5777 0 0 1 468.657 20.086 L 577.914 129.343 A 68.5777 68.5777 0 0 1 598 177.834 L 598 562.592 A 35.408 35.408 0 0 1 562.592 598 L 35.408 598 A 35.408 35.408 0 0 1 0 562.592 Z","p":0,"sy":0,"row":0,"col":1}],"w":1058,"h":598},{"key":"behandlungen","label":"Behandlungen","drift":36,"stagger":48,"rest":0,"single":false,"items":[{"x":0,"y":146,"d":"M 0 33.908 A 33.908 33.908 0 0 1 33.908 0 L 265.092 0 A 33.908 33.908 0 0 1 299 33.908 L 299 520.197 A 33.908 33.908 0 0 1 246.197 548.353 L 24.0595 399.276 A 54.3408 54.3408 0 0 1 0 354.154 Z","p":0,"sy":0,"row":0,"col":0},{"x":311,"y":0,"d":"M 0 176.786 A 48.3357 48.3357 0 0 1 27.05 133.39 L 250.16 23.9558 A 33.908 33.908 0 0 1 299 54.3989 L 299 553.583 A 47.9651 47.9651 0 0 1 271.759 596.84 L 48.5584 703.772 A 33.908 33.908 0 0 1 0 673.193 Z","p":0,"sy":0,"row":0,"col":1},{"x":622,"y":0,"d":"M 0 69.8476 A 33.908 33.908 0 0 1 54.882 43.2048 L 255.761 201.342 A 58.3028 58.3028 0 0 1 278 247.153 L 278 402.608 A 49.0781 49.0781 0 0 1 251.331 446.271 L 49.3906 549.913 A 33.908 33.908 0 0 1 0 519.747 Z","p":0,"sy":0,"row":0,"col":2}],"w":900,"h":730},{"key":"schulungen","label":"Schulungen","drift":36,"stagger":48,"rest":0,"single":false,"items":[{"x":392,"y":0,"d":"M0 32.6 A32.6 32.6 0 0 1 32.6 0 H241.4 A32.6 32.6 0 0 1 274 32.6 V482.4 A32.6 32.6 0 0 1 241.4 515 H225.3 Q208 515 197.2 501.6 L10.8 270.6 Q0 257.2 0 239.9 Z","p":1,"sy":-24,"row":-0.5,"col":1},{"x":678,"y":0,"d":"M0 32.6 A32.6 32.6 0 0 1 32.6 0 H347.4 A32.6 32.6 0 0 1 380 32.6 V482.4 A32.6 32.6 0 0 1 347.4 515 H32.6 A32.6 32.6 0 0 1 0 482.4 Z","p":0,"sy":-24,"row":-0.5,"col":2},{"x":392,"y":379,"d":"M0 32.6 A32.6 32.6 0 0 1 32.6 0 H48.7 Q66 0 76.8 13.4 L263.2 244.4 Q274 257.8 274 275.1 V482.4 A32.6 32.6 0 0 1 241.4 515 H32.6 A32.6 32.6 0 0 1 0 482.4 Z","p":1,"sy":24,"row":0.5,"col":1},{"x":0,"y":379,"d":"M0 32.6 A32.6 32.6 0 0 1 32.6 0 H347.4 A32.6 32.6 0 0 1 380 32.6 V482.4 A32.6 32.6 0 0 1 347.4 515 H32.6 A32.6 32.6 0 0 1 0 482.4 Z","p":0,"sy":24,"row":0.5,"col":0}],"w":1058,"h":894},{"key":"gutscheine","label":"Gutscheine","drift":36,"stagger":48,"rest":0,"single":false,"items":[{"x":0,"y":24,"d":"M0 32 A32 32 0 0 1 32 0 H281 A32 32 0 0 1 313 32 V189 A32 32 0 0 1 281 221 H32 A32 32 0 0 1 0 189 Z","p":0,"sy":0,"row":0,"col":0},{"x":325,"y":0,"d":"M0 32 A32 32 0 0 1 32 0 H375 A32 32 0 0 1 407 32 V237 A32 32 0 0 1 375 269 H32 A32 32 0 0 1 0 237 Z","p":0,"sy":0,"row":0,"col":1},{"x":745,"y":24,"d":"M0 32 A32 32 0 0 1 32 0 H281 A32 32 0 0 1 313 32 V189 A32 32 0 0 1 281 221 H32 A32 32 0 0 1 0 189 Z","p":0,"sy":0,"row":0,"col":2}],"w":1058,"h":269},{"key":"bewertungen","label":"Bewertungen","drift":24,"stagger":48,"rest":0,"single":true,"items":[{"x":0,"y":117,"d":"M 62.1126 24.1311 A 54.1907 54.1907 0 0 1 107.202 0 L 239.792 0 A 33.908 33.908 0 0 1 273.7 33.908 L 273.7 278.892 A 33.908 33.908 0 0 1 239.792 312.8 L 33.908 312.8 A 33.908 33.908 0 0 1 0 278.892 L 0 142.453 A 83.0733 83.0733 0 0 1 13.9521 96.3718 Z","p":0,"sy":0,"row":0,"col":0},{"x":286,"y":0,"d":"M 0 33.908 A 33.908 33.908 0 0 1 33.908 0 L 209.447 0 A 83.0733 83.0733 0 0 1 255.528 13.9521 L 327.769 62.1126 A 54.1907 54.1907 0 0 1 351.9 107.202 L 351.9 200.692 A 33.908 33.908 0 0 1 317.992 234.6 L 33.908 234.6 A 33.908 33.908 0 0 1 0 200.692 Z","p":0,"sy":-48,"row":-1,"col":0},{"x":286,"y":247,"d":"M 0 35.408 A 35.408 35.408 0 0 1 35.408 0 L 472.892 0 A 35.408 35.408 0 0 1 508.3 35.408 L 508.3 238.292 A 35.408 35.408 0 0 1 472.892 273.7 L 106.606 273.7 A 68.5777 68.5777 0 0 1 58.114 253.614 L 20.086 215.586 A 68.5777 68.5777 0 0 1 0 167.094 Z","p":0,"sy":0,"row":0,"col":0},{"x":78,"y":442,"d":"M 0 33.908 A 33.908 33.908 0 0 1 33.908 0 L 163.327 0 A 65.6726 65.6726 0 0 1 209.764 19.235 L 293.565 103.036 A 65.6726 65.6726 0 0 1 312.8 149.473 L 312.8 200.692 A 33.908 33.908 0 0 1 278.892 234.6 L 33.908 234.6 A 33.908 33.908 0 0 1 0 200.692 Z","p":0,"sy":48,"row":1,"col":0}],"w":794,"h":677},{"key":"kontakt","label":"Kontakt","drift":36,"stagger":48,"rest":0,"single":false,"items":[{"x":315,"y":0,"d":"M 117.9 0 L 317.09 0 A 33.91 33.91 0 0 1 351 33.91 L 351 228.09 A 33.91 33.91 0 0 1 317.09 262 L 33.91 262 A 33.91 33.91 0 0 1 0 228.09 L 0 117.9 A 117.9 117.9 0 0 1 117.9 0 Z","p":1,"sy":-24,"row":-0.5,"col":0},{"x":0,"y":274,"d":"M 33.91 0 L 358.09 0 A 33.91 33.91 0 0 1 392 33.91 L 392 374.09 A 33.91 33.91 0 0 1 358.09 408 L 266.41 408 A 58.97 58.97 0 0 1 226.02 392 L 23.22 201.35 A 73.71 73.71 0 0 1 0 147.65 L 0 33.91 A 33.91 33.91 0 0 1 33.91 0 Z","p":1,"sy":24,"row":0.5,"col":0},{"x":403,"y":274,"d":"M35.4 1.5 L227.6 1.5 A33.9 33.9 0 0 1 261.5 35.4 L261.5 195.7 A66.3 66.3 0 0 1 249.9 233.1 L149.1 380.8 A59 59 0 0 1 100.4 406.5 L35.4 406.5 A33.9 33.9 0 0 1 1.5 372.6 L1.5 35.4 A33.9 33.9 0 0 1 35.4 1.5 Z","p":0,"sy":24,"row":0.5,"col":0},{"x":679,"y":0,"d":"M35.4 1.5 L83 1.5 A103.2 103.2 0 0 1 148.9 25.2 L345.1 187.9 A109.2 109.2 0 0 1 344.2 356.6 L259.2 425.7 A66.3 66.3 0 0 1 217.4 440.5 L35.4 440.5 A33.9 33.9 0 0 1 1.5 406.6 L1.5 35.4 A33.9 33.9 0 0 1 35.4 1.5 Z","p":0,"sy":-24,"row":-0.5,"col":1}],"w":1059,"h":682}];
 (function () {
-  var d = document.getElementById('driftDemo'); if (!d) return;
-  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-  var kids = [].slice.call(d.children), raf = 0;
-  function upd() {
+  var box = document.getElementById('frameKit'); if (!box || !window.PM_FRAMES) return;
+  var NS = 'http://www.w3.org/2000/svg', PAD = 140, groups = [];
+  PM_FRAMES.forEach(function (g) {
+    var fig = document.createElement('figure'), svg = document.createElementNS(NS, 'svg');
+    svg.setAttribute('viewBox', '0 ' + (-PAD) + ' ' + g.w + ' ' + (g.h + 2 * PAD));
+    svg.setAttribute('preserveAspectRatio', 'xMidYMid meet');
+    var items = g.items.map(function (it) {
+      var el = document.createElementNS(NS, 'path'); el.setAttribute('d', it.d); el.setAttribute('class', it.p ? 'ph' : 'pn');
+      var gg = document.createElementNS(NS, 'g'); gg.append(el); svg.append(gg);
+      return {el: gg, x0: it.x, y0: it.y, sy: it.sy, row: it.row, col: it.col, y: 0};
+    });
+    fig.title = g.label; fig.append(svg); box.append(fig);
+    groups.push({g: g, fig: fig, items: items});
+  });
+  var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches, raf = 0, last = 0, settled = false;
+  function ease(t) { return t * t * (3 - 2 * t); }
+  function place(it) { it.el.setAttribute('transform', 'translate(' + it.x0 + ' ' + (it.y0 + it.y).toFixed(2) + ')'); }
+  function frame(now) {
     raf = 0;
-    var r = d.getBoundingClientRect(), h = innerHeight;
-    var p = Math.min(1, Math.max(0, (h - r.top) / (h * .6)));
-    d.style.gap = (12 * (1 + 4 * (1 - p))) + 'px';
-    var c = (r.top + r.height / 2 - h / 2) / h;
-    kids.forEach(function (k, i) { k.style.translate = '0 ' + ((i % 2 ? -1 : 1) * c * 22).toFixed(1) + 'px'; });
+    var dt = Math.min(64, now - (last || now)); last = now;
+    var k = last && dt ? 1 - Math.exp(-dt / 140) : 1, vh = innerHeight, moving = false;
+    groups.forEach(function (G) {
+      var r = G.fig.getBoundingClientRect(), s = G.g;
+      var p = Math.max(0, Math.min(1, (vh * .95 - r.top) / (vh * .55))), open = 1 - ease(p);
+      var d = Math.max(-1, Math.min(1, (r.top + r.height / 2 - vh / 2) / vh));
+      G.items.forEach(function (it) {
+        var side = it.col % 2 ? 1 : -1;
+        var move = s.single ? it.row * s.drift * Math.abs(d) : side * (s.stagger * open + s.drift * d + s.rest);
+        var ty = it.sy * open + move;
+        it.y += (ty - it.y) * (settled ? k : 1);
+        if (Math.abs(ty - it.y) > .1) moving = true;
+        place(it);
+      });
+    });
+    settled = true;
+    if (moving) raf = requestAnimationFrame(frame); else last = 0;
   }
-  function later() { if (!raf) raf = requestAnimationFrame(upd); }
-  addEventListener('scroll', later, {passive: true}); addEventListener('resize', later); upd();
+  function kick() { if (!raf) raf = requestAnimationFrame(frame); }
+  groups.forEach(function (G) { G.items.forEach(place); });
+  if (reduce) return;
+  addEventListener('scroll', kick, {passive: true}); addEventListener('resize', kick); kick();
 })();
 </script>
 <script src="js/logo-write.js?v=5"></script>
