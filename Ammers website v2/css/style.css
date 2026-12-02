@@ -183,7 +183,7 @@ h3{font-size:var(--type-h3);font-weight:500;letter-spacing:-.01em;line-height:1.
 .nav-dd-panel::before{content:"";position:absolute;left:0;right:0;top:-12px;height:12px}   /* Hover-Brücke */
 .nav-dd-panel a{padding:10px 12px;border-radius:var(--rounded-sm);text-decoration:none;font-size:.92rem}
 .nav-dd-panel a:hover,.nav-dd-panel a:focus-visible{background:var(--color-surface)}
-.nav-dd:hover .nav-dd-panel,.nav-dd:focus-within .nav-dd-panel,.nav-dd.open .nav-dd-panel{opacity:1;visibility:visible;transform:none}
+.nav-dd:hover .nav-dd-panel,.nav-dd.open .nav-dd-panel{opacity:1;visibility:visible;transform:none}
 .nav-dd:hover .chev,.nav-dd.open .chev{transform:rotate(180deg)}
 
 /* ---------- Mobiles Menü (Vollbild, Zeilen mit Trennlinien) ---------- */
@@ -600,3 +600,7 @@ h1,h2,h3,.hero h1,.legal h1,.award-text strong,.voucher .amount,.rating-badge .s
 .hero-name{position:absolute;z-index:1;top:calc(var(--header-h) + var(--space-3));left:calc(var(--gutter) + var(--space-5));font-family:var(--font-display,inherit);font-size:.95rem;font-weight:400;letter-spacing:.32em;text-transform:uppercase;color:rgba(255,255,255,.88);text-shadow:0 1px 10px rgba(0,0,0,.25);pointer-events:none}
 @media(min-width:900px){.hero-name{left:auto;right:calc(var(--gutter) + var(--space-6));top:calc(var(--header-h) + var(--space-5));font-size:1.05rem}}
 .hours-note{margin-top:var(--space-4);font-size:.85rem;line-height:1.6;color:var(--color-on-surface-muted)}
+
+/* Explicit dismissal wins over pointer hover until the pointer leaves the menu. */
+.nav-dd.is-dismissed .nav-dd-panel{opacity:0;visibility:hidden;transform:translateY(-6px);pointer-events:none}
+.nav-dd.is-dismissed .chev{transform:none}

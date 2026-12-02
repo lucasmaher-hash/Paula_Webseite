@@ -1,0 +1,1908 @@
+{
+  "date": "2026-12-02",
+  "main": [
+    {
+      "engine": "chromium",
+      "path": "/",
+      "width": 375,
+      "errors": [],
+      "missing": [],
+      "requestFailures": [],
+      "checks": [
+        {
+          "name": "one h1",
+          "pass": true
+        },
+        {
+          "name": "horizontal fit",
+          "pass": true
+        },
+        {
+          "name": "header fit",
+          "pass": true
+        },
+        {
+          "name": "hero image",
+          "pass": true
+        },
+        {
+          "name": "mobile menu opens",
+          "pass": true
+        },
+        {
+          "name": "menu closes on service link",
+          "pass": true
+        },
+        {
+          "name": "menu opens category",
+          "pass": true
+        },
+        {
+          "name": "category gesicht opens",
+          "pass": true
+        },
+        {
+          "name": "one category open",
+          "pass": true
+        },
+        {
+          "name": "open category fits",
+          "pass": true
+        },
+        {
+          "name": "category wimpern opens",
+          "pass": true
+        },
+        {
+          "name": "one category open",
+          "pass": true
+        },
+        {
+          "name": "open category fits",
+          "pass": true
+        },
+        {
+          "name": "category manikuere opens",
+          "pass": true
+        },
+        {
+          "name": "one category open",
+          "pass": true
+        },
+        {
+          "name": "open category fits",
+          "pass": true
+        },
+        {
+          "name": "category pmu opens",
+          "pass": true
+        },
+        {
+          "name": "one category open",
+          "pass": true
+        },
+        {
+          "name": "open category fits",
+          "pass": true
+        },
+        {
+          "name": "visible images decode",
+          "pass": true,
+          "broken": []
+        },
+        {
+          "name": "booking hrefs",
+          "pass": true
+        },
+        {
+          "name": "anchor destinations",
+          "pass": true
+        }
+      ],
+      "localLinks": [
+        "http://localhost:8080/#top",
+        "http://localhost:8080/#studio",
+        "http://localhost:8080/#gesicht",
+        "http://localhost:8080/#wimpern",
+        "http://localhost:8080/#manikuere",
+        "http://localhost:8080/#pmu",
+        "http://localhost:8080/#behandlungen",
+        "http://localhost:8080/#schulungen",
+        "http://localhost:8080/#gutscheine",
+        "http://localhost:8080/#bewertungen",
+        "http://localhost:8080/#kontakt",
+        "http://localhost:8080/impressum.html",
+        "http://localhost:8080/datenschutz.html"
+      ],
+      "danglingAnchors": []
+    },
+    {
+      "engine": "chromium",
+      "path": "/",
+      "width": 900,
+      "errors": [],
+      "missing": [],
+      "requestFailures": [],
+      "checks": [
+        {
+          "name": "one h1",
+          "pass": true
+        },
+        {
+          "name": "horizontal fit",
+          "pass": true
+        },
+        {
+          "name": "header fit",
+          "pass": true
+        },
+        {
+          "name": "hero image",
+          "pass": true
+        },
+        {
+          "name": "mobile menu opens",
+          "pass": true
+        },
+        {
+          "name": "menu closes on service link",
+          "pass": true
+        },
+        {
+          "name": "menu opens category",
+          "pass": true
+        },
+        {
+          "name": "category gesicht opens",
+          "pass": true
+        },
+        {
+          "name": "one category open",
+          "pass": true
+        },
+        {
+          "name": "open category fits",
+          "pass": true
+        },
+        {
+          "name": "category wimpern opens",
+          "pass": true
+        },
+        {
+          "name": "one category open",
+          "pass": true
+        },
+        {
+          "name": "open category fits",
+          "pass": true
+        },
+        {
+          "name": "category manikuere opens",
+          "pass": true
+        },
+        {
+          "name": "one category open",
+          "pass": true
+        },
+        {
+          "name": "open category fits",
+          "pass": true
+        },
+        {
+          "name": "category pmu opens",
+          "pass": true
+        },
+        {
+          "name": "one category open",
+          "pass": true
+        },
+        {
+          "name": "open category fits",
+          "pass": true
+        },
+        {
+          "name": "visible images decode",
+          "pass": true,
+          "broken": []
+        },
+        {
+          "name": "booking hrefs",
+          "pass": true
+        },
+        {
+          "name": "anchor destinations",
+          "pass": true
+        }
+      ],
+      "localLinks": [
+        "http://localhost:8080/#top",
+        "http://localhost:8080/#studio",
+        "http://localhost:8080/#gesicht",
+        "http://localhost:8080/#wimpern",
+        "http://localhost:8080/#manikuere",
+        "http://localhost:8080/#pmu",
+        "http://localhost:8080/#behandlungen",
+        "http://localhost:8080/#schulungen",
+        "http://localhost:8080/#gutscheine",
+        "http://localhost:8080/#bewertungen",
+        "http://localhost:8080/#kontakt",
+        "http://localhost:8080/impressum.html",
+        "http://localhost:8080/datenschutz.html"
+      ],
+      "danglingAnchors": []
+    },
+    {
+      "engine": "chromium",
+      "path": "/",
+      "width": 1440,
+      "errors": [],
+      "missing": [],
+      "requestFailures": [],
+      "checks": [
+        {
+          "name": "one h1",
+          "pass": true
+        },
+        {
+          "name": "horizontal fit",
+          "pass": true
+        },
+        {
+          "name": "header fit",
+          "pass": true
+        },
+        {
+          "name": "hero image",
+          "pass": true
+        },
+        {
+          "name": "desktop dropdown opens",
+          "pass": true
+        },
+        {
+          "name": "category gesicht opens",
+          "pass": true
+        },
+        {
+          "name": "one category open",
+          "pass": true
+        },
+        {
+          "name": "open category fits",
+          "pass": true
+        },
+        {
+          "name": "category wimpern opens",
+          "pass": true
+        },
+        {
+          "name": "one category open",
+          "pass": true
+        },
+        {
+          "name": "open category fits",
+          "pass": true
+        },
+        {
+          "name": "category manikuere opens",
+          "pass": true
+        },
+        {
+          "name": "one category open",
+          "pass": true
+        },
+        {
+          "name": "open category fits",
+          "pass": true
+        },
+        {
+          "name": "category pmu opens",
+          "pass": true
+        },
+        {
+          "name": "one category open",
+          "pass": true
+        },
+        {
+          "name": "open category fits",
+          "pass": true
+        },
+        {
+          "name": "visible images decode",
+          "pass": true,
+          "broken": []
+        },
+        {
+          "name": "booking hrefs",
+          "pass": true
+        },
+        {
+          "name": "anchor destinations",
+          "pass": true
+        }
+      ],
+      "localLinks": [
+        "http://localhost:8080/#top",
+        "http://localhost:8080/#studio",
+        "http://localhost:8080/#gesicht",
+        "http://localhost:8080/#wimpern",
+        "http://localhost:8080/#manikuere",
+        "http://localhost:8080/#pmu",
+        "http://localhost:8080/#behandlungen",
+        "http://localhost:8080/#schulungen",
+        "http://localhost:8080/#gutscheine",
+        "http://localhost:8080/#bewertungen",
+        "http://localhost:8080/#kontakt",
+        "http://localhost:8080/impressum.html",
+        "http://localhost:8080/datenschutz.html"
+      ],
+      "danglingAnchors": []
+    },
+    {
+      "engine": "chromium",
+      "path": "/v1/",
+      "width": 375,
+      "errors": [],
+      "missing": [],
+      "requestFailures": [],
+      "checks": [
+        {
+          "name": "one h1",
+          "pass": true
+        },
+        {
+          "name": "horizontal fit",
+          "pass": true
+        },
+        {
+          "name": "header fit",
+          "pass": true
+        },
+        {
+          "name": "hero image",
+          "pass": true
+        },
+        {
+          "name": "mobile menu opens",
+          "pass": true
+        },
+        {
+          "name": "menu closes on service link",
+          "pass": true
+        },
+        {
+          "name": "menu opens category",
+          "pass": true
+        },
+        {
+          "name": "category gesicht opens",
+          "pass": true
+        },
+        {
+          "name": "one category open",
+          "pass": true
+        },
+        {
+          "name": "open category fits",
+          "pass": true
+        },
+        {
+          "name": "category wimpern opens",
+          "pass": true
+        },
+        {
+          "name": "one category open",
+          "pass": true
+        },
+        {
+          "name": "open category fits",
+          "pass": true
+        },
+        {
+          "name": "category manikuere opens",
+          "pass": true
+        },
+        {
+          "name": "one category open",
+          "pass": true
+        },
+        {
+          "name": "open category fits",
+          "pass": true
+        },
+        {
+          "name": "category pmu opens",
+          "pass": true
+        },
+        {
+          "name": "one category open",
+          "pass": true
+        },
+        {
+          "name": "open category fits",
+          "pass": true
+        },
+        {
+          "name": "visible images decode",
+          "pass": true,
+          "broken": []
+        },
+        {
+          "name": "booking hrefs",
+          "pass": true
+        },
+        {
+          "name": "anchor destinations",
+          "pass": true
+        }
+      ],
+      "localLinks": [
+        "http://localhost:8080/v1/#top",
+        "http://localhost:8080/v1/#studio",
+        "http://localhost:8080/v1/#gesicht",
+        "http://localhost:8080/v1/#wimpern",
+        "http://localhost:8080/v1/#manikuere",
+        "http://localhost:8080/v1/#pmu",
+        "http://localhost:8080/v1/#behandlungen",
+        "http://localhost:8080/v1/#schulungen",
+        "http://localhost:8080/v1/#gutscheine",
+        "http://localhost:8080/v1/#bewertungen",
+        "http://localhost:8080/v1/#kontakt",
+        "http://localhost:8080/v1/impressum.html",
+        "http://localhost:8080/v1/datenschutz.html"
+      ],
+      "danglingAnchors": []
+    },
+    {
+      "engine": "chromium",
+      "path": "/v1/",
+      "width": 900,
+      "errors": [],
+      "missing": [],
+      "requestFailures": [],
+      "checks": [
+        {
+          "name": "one h1",
+          "pass": true
+        },
+        {
+          "name": "horizontal fit",
+          "pass": true
+        },
+        {
+          "name": "header fit",
+          "pass": true
+        },
+        {
+          "name": "hero image",
+          "pass": true
+        },
+        {
+          "name": "mobile menu opens",
+          "pass": true
+        },
+        {
+          "name": "menu closes on service link",
+          "pass": true
+        },
+        {
+          "name": "menu opens category",
+          "pass": true
+        },
+        {
+          "name": "category gesicht opens",
+          "pass": true
+        },
+        {
+          "name": "one category open",
+          "pass": true
+        },
+        {
+          "name": "open category fits",
+          "pass": true
+        },
+        {
+          "name": "category wimpern opens",
+          "pass": true
+        },
+        {
+          "name": "one category open",
+          "pass": true
+        },
+        {
+          "name": "open category fits",
+          "pass": true
+        },
+        {
+          "name": "category manikuere opens",
+          "pass": true
+        },
+        {
+          "name": "one category open",
+          "pass": true
+        },
+        {
+          "name": "open category fits",
+          "pass": true
+        },
+        {
+          "name": "category pmu opens",
+          "pass": true
+        },
+        {
+          "name": "one category open",
+          "pass": true
+        },
+        {
+          "name": "open category fits",
+          "pass": true
+        },
+        {
+          "name": "visible images decode",
+          "pass": true,
+          "broken": []
+        },
+        {
+          "name": "booking hrefs",
+          "pass": true
+        },
+        {
+          "name": "anchor destinations",
+          "pass": true
+        }
+      ],
+      "localLinks": [
+        "http://localhost:8080/v1/#top",
+        "http://localhost:8080/v1/#studio",
+        "http://localhost:8080/v1/#gesicht",
+        "http://localhost:8080/v1/#wimpern",
+        "http://localhost:8080/v1/#manikuere",
+        "http://localhost:8080/v1/#pmu",
+        "http://localhost:8080/v1/#behandlungen",
+        "http://localhost:8080/v1/#schulungen",
+        "http://localhost:8080/v1/#gutscheine",
+        "http://localhost:8080/v1/#bewertungen",
+        "http://localhost:8080/v1/#kontakt",
+        "http://localhost:8080/v1/impressum.html",
+        "http://localhost:8080/v1/datenschutz.html"
+      ],
+      "danglingAnchors": []
+    },
+    {
+      "engine": "chromium",
+      "path": "/v1/",
+      "width": 1440,
+      "errors": [],
+      "missing": [],
+      "requestFailures": [],
+      "checks": [
+        {
+          "name": "one h1",
+          "pass": true
+        },
+        {
+          "name": "horizontal fit",
+          "pass": true
+        },
+        {
+          "name": "header fit",
+          "pass": true
+        },
+        {
+          "name": "hero image",
+          "pass": true
+        },
+        {
+          "name": "desktop dropdown opens",
+          "pass": true
+        },
+        {
+          "name": "category gesicht opens",
+          "pass": true
+        },
+        {
+          "name": "one category open",
+          "pass": true
+        },
+        {
+          "name": "open category fits",
+          "pass": true
+        },
+        {
+          "name": "category wimpern opens",
+          "pass": true
+        },
+        {
+          "name": "one category open",
+          "pass": true
+        },
+        {
+          "name": "open category fits",
+          "pass": true
+        },
+        {
+          "name": "category manikuere opens",
+          "pass": true
+        },
+        {
+          "name": "one category open",
+          "pass": true
+        },
+        {
+          "name": "open category fits",
+          "pass": true
+        },
+        {
+          "name": "category pmu opens",
+          "pass": true
+        },
+        {
+          "name": "one category open",
+          "pass": true
+        },
+        {
+          "name": "open category fits",
+          "pass": true
+        },
+        {
+          "name": "visible images decode",
+          "pass": true,
+          "broken": []
+        },
+        {
+          "name": "booking hrefs",
+          "pass": true
+        },
+        {
+          "name": "anchor destinations",
+          "pass": true
+        }
+      ],
+      "localLinks": [
+        "http://localhost:8080/v1/#top",
+        "http://localhost:8080/v1/#studio",
+        "http://localhost:8080/v1/#gesicht",
+        "http://localhost:8080/v1/#wimpern",
+        "http://localhost:8080/v1/#manikuere",
+        "http://localhost:8080/v1/#pmu",
+        "http://localhost:8080/v1/#behandlungen",
+        "http://localhost:8080/v1/#schulungen",
+        "http://localhost:8080/v1/#gutscheine",
+        "http://localhost:8080/v1/#bewertungen",
+        "http://localhost:8080/v1/#kontakt",
+        "http://localhost:8080/v1/impressum.html",
+        "http://localhost:8080/v1/datenschutz.html"
+      ],
+      "danglingAnchors": []
+    },
+    {
+      "engine": "chromium",
+      "path": "/v2/",
+      "width": 375,
+      "errors": [],
+      "missing": [],
+      "requestFailures": [],
+      "checks": [
+        {
+          "name": "one h1",
+          "pass": true
+        },
+        {
+          "name": "horizontal fit",
+          "pass": true
+        },
+        {
+          "name": "header fit",
+          "pass": true
+        },
+        {
+          "name": "hero image",
+          "pass": true
+        },
+        {
+          "name": "mobile menu opens",
+          "pass": true
+        },
+        {
+          "name": "menu closes on service link",
+          "pass": true
+        },
+        {
+          "name": "v2 treatments interactive",
+          "pass": true
+        },
+        {
+          "name": "visible images decode",
+          "pass": true,
+          "broken": []
+        },
+        {
+          "name": "booking hrefs",
+          "pass": true
+        },
+        {
+          "name": "anchor destinations",
+          "pass": true
+        }
+      ],
+      "localLinks": [
+        "http://localhost:8080/v2/#top",
+        "http://localhost:8080/v2/#studio",
+        "http://localhost:8080/v2/#manikuere",
+        "http://localhost:8080/v2/#pmu",
+        "http://localhost:8080/v2/#gesicht",
+        "http://localhost:8080/v2/#wimpern",
+        "http://localhost:8080/v2/#brauen",
+        "http://localhost:8080/v2/#behandlungen",
+        "http://localhost:8080/v2/#schulungen",
+        "http://localhost:8080/v2/#gutscheine",
+        "http://localhost:8080/v2/#bewertungen",
+        "http://localhost:8080/v2/#kontakt",
+        "http://localhost:8080/v2/impressum.html",
+        "http://localhost:8080/v2/datenschutz.html"
+      ],
+      "danglingAnchors": []
+    },
+    {
+      "engine": "chromium",
+      "path": "/v2/",
+      "width": 900,
+      "errors": [],
+      "missing": [],
+      "requestFailures": [],
+      "checks": [
+        {
+          "name": "one h1",
+          "pass": true
+        },
+        {
+          "name": "horizontal fit",
+          "pass": true
+        },
+        {
+          "name": "header fit",
+          "pass": true
+        },
+        {
+          "name": "hero image",
+          "pass": true
+        },
+        {
+          "name": "mobile menu opens",
+          "pass": true
+        },
+        {
+          "name": "menu closes on service link",
+          "pass": true
+        },
+        {
+          "name": "v2 treatments interactive",
+          "pass": true
+        },
+        {
+          "name": "visible images decode",
+          "pass": true,
+          "broken": []
+        },
+        {
+          "name": "booking hrefs",
+          "pass": true
+        },
+        {
+          "name": "anchor destinations",
+          "pass": true
+        }
+      ],
+      "localLinks": [
+        "http://localhost:8080/v2/#top",
+        "http://localhost:8080/v2/#studio",
+        "http://localhost:8080/v2/#manikuere",
+        "http://localhost:8080/v2/#pmu",
+        "http://localhost:8080/v2/#gesicht",
+        "http://localhost:8080/v2/#wimpern",
+        "http://localhost:8080/v2/#brauen",
+        "http://localhost:8080/v2/#behandlungen",
+        "http://localhost:8080/v2/#schulungen",
+        "http://localhost:8080/v2/#gutscheine",
+        "http://localhost:8080/v2/#bewertungen",
+        "http://localhost:8080/v2/#kontakt",
+        "http://localhost:8080/v2/impressum.html",
+        "http://localhost:8080/v2/datenschutz.html"
+      ],
+      "danglingAnchors": []
+    },
+    {
+      "engine": "chromium",
+      "path": "/v2/",
+      "width": 1440,
+      "errors": [],
+      "missing": [],
+      "requestFailures": [
+        {
+          "url": "http://localhost:8080/v2/js/logo-write.js?v=5",
+          "error": "net::ERR_SOCKET_NOT_CONNECTED"
+        }
+      ],
+      "checks": [
+        {
+          "name": "one h1",
+          "pass": true
+        },
+        {
+          "name": "horizontal fit",
+          "pass": true
+        },
+        {
+          "name": "header fit",
+          "pass": true
+        },
+        {
+          "name": "hero image",
+          "pass": true
+        },
+        {
+          "name": "desktop dropdown opens",
+          "pass": true
+        },
+        {
+          "name": "v2 treatments interactive",
+          "pass": true
+        },
+        {
+          "name": "visible images decode",
+          "pass": true,
+          "broken": []
+        },
+        {
+          "name": "booking hrefs",
+          "pass": true
+        },
+        {
+          "name": "anchor destinations",
+          "pass": true
+        }
+      ],
+      "localLinks": [
+        "http://localhost:8080/v2/#top",
+        "http://localhost:8080/v2/#studio",
+        "http://localhost:8080/v2/#manikuere",
+        "http://localhost:8080/v2/#pmu",
+        "http://localhost:8080/v2/#gesicht",
+        "http://localhost:8080/v2/#wimpern",
+        "http://localhost:8080/v2/#brauen",
+        "http://localhost:8080/v2/#behandlungen",
+        "http://localhost:8080/v2/#schulungen",
+        "http://localhost:8080/v2/#gutscheine",
+        "http://localhost:8080/v2/#bewertungen",
+        "http://localhost:8080/v2/#kontakt",
+        "http://localhost:8080/v2/impressum.html",
+        "http://localhost:8080/v2/datenschutz.html"
+      ],
+      "danglingAnchors": [],
+      "retry": {
+        "result": "passed",
+        "resource": "/v2/js/logo-write.js?v=5",
+        "httpStatus": 200,
+        "logoDrawingInitialised": true,
+        "failedRequests": []
+      }
+    },
+    {
+      "engine": "webkit",
+      "path": "/",
+      "width": 375,
+      "errors": [],
+      "missing": [],
+      "requestFailures": [],
+      "checks": [
+        {
+          "name": "one h1",
+          "pass": true
+        },
+        {
+          "name": "horizontal fit",
+          "pass": true
+        },
+        {
+          "name": "header fit",
+          "pass": true
+        },
+        {
+          "name": "hero image",
+          "pass": true
+        },
+        {
+          "name": "mobile menu opens",
+          "pass": true
+        },
+        {
+          "name": "menu closes on service link",
+          "pass": true
+        },
+        {
+          "name": "menu opens category",
+          "pass": true
+        },
+        {
+          "name": "category gesicht opens",
+          "pass": true
+        },
+        {
+          "name": "one category open",
+          "pass": true
+        },
+        {
+          "name": "open category fits",
+          "pass": true
+        },
+        {
+          "name": "category wimpern opens",
+          "pass": true
+        },
+        {
+          "name": "one category open",
+          "pass": true
+        },
+        {
+          "name": "open category fits",
+          "pass": true
+        },
+        {
+          "name": "category manikuere opens",
+          "pass": true
+        },
+        {
+          "name": "one category open",
+          "pass": true
+        },
+        {
+          "name": "open category fits",
+          "pass": true
+        },
+        {
+          "name": "category pmu opens",
+          "pass": true
+        },
+        {
+          "name": "one category open",
+          "pass": true
+        },
+        {
+          "name": "open category fits",
+          "pass": true
+        },
+        {
+          "name": "visible images decode",
+          "pass": true,
+          "broken": []
+        },
+        {
+          "name": "booking hrefs",
+          "pass": true
+        },
+        {
+          "name": "anchor destinations",
+          "pass": true
+        }
+      ],
+      "localLinks": [
+        "http://localhost:8080/#top",
+        "http://localhost:8080/#studio",
+        "http://localhost:8080/#gesicht",
+        "http://localhost:8080/#wimpern",
+        "http://localhost:8080/#manikuere",
+        "http://localhost:8080/#pmu",
+        "http://localhost:8080/#behandlungen",
+        "http://localhost:8080/#schulungen",
+        "http://localhost:8080/#gutscheine",
+        "http://localhost:8080/#bewertungen",
+        "http://localhost:8080/#kontakt",
+        "http://localhost:8080/impressum.html",
+        "http://localhost:8080/datenschutz.html"
+      ],
+      "danglingAnchors": []
+    },
+    {
+      "engine": "webkit",
+      "path": "/",
+      "width": 1440,
+      "errors": [],
+      "missing": [],
+      "requestFailures": [],
+      "checks": [
+        {
+          "name": "one h1",
+          "pass": true
+        },
+        {
+          "name": "horizontal fit",
+          "pass": true
+        },
+        {
+          "name": "header fit",
+          "pass": true
+        },
+        {
+          "name": "hero image",
+          "pass": true
+        },
+        {
+          "name": "desktop dropdown opens",
+          "pass": true
+        },
+        {
+          "name": "category gesicht opens",
+          "pass": true
+        },
+        {
+          "name": "one category open",
+          "pass": true
+        },
+        {
+          "name": "open category fits",
+          "pass": true
+        },
+        {
+          "name": "category wimpern opens",
+          "pass": true
+        },
+        {
+          "name": "one category open",
+          "pass": true
+        },
+        {
+          "name": "open category fits",
+          "pass": true
+        },
+        {
+          "name": "category manikuere opens",
+          "pass": true
+        },
+        {
+          "name": "one category open",
+          "pass": true
+        },
+        {
+          "name": "open category fits",
+          "pass": true
+        },
+        {
+          "name": "category pmu opens",
+          "pass": true
+        },
+        {
+          "name": "one category open",
+          "pass": true
+        },
+        {
+          "name": "open category fits",
+          "pass": true
+        },
+        {
+          "name": "visible images decode",
+          "pass": true,
+          "broken": []
+        },
+        {
+          "name": "booking hrefs",
+          "pass": true
+        },
+        {
+          "name": "anchor destinations",
+          "pass": true
+        }
+      ],
+      "localLinks": [
+        "http://localhost:8080/#top",
+        "http://localhost:8080/#studio",
+        "http://localhost:8080/#gesicht",
+        "http://localhost:8080/#wimpern",
+        "http://localhost:8080/#manikuere",
+        "http://localhost:8080/#pmu",
+        "http://localhost:8080/#behandlungen",
+        "http://localhost:8080/#schulungen",
+        "http://localhost:8080/#gutscheine",
+        "http://localhost:8080/#bewertungen",
+        "http://localhost:8080/#kontakt",
+        "http://localhost:8080/impressum.html",
+        "http://localhost:8080/datenschutz.html"
+      ],
+      "danglingAnchors": []
+    },
+    {
+      "engine": "webkit",
+      "path": "/v1/",
+      "width": 375,
+      "errors": [],
+      "missing": [],
+      "requestFailures": [],
+      "checks": [
+        {
+          "name": "one h1",
+          "pass": true
+        },
+        {
+          "name": "horizontal fit",
+          "pass": true
+        },
+        {
+          "name": "header fit",
+          "pass": true
+        },
+        {
+          "name": "hero image",
+          "pass": true
+        },
+        {
+          "name": "mobile menu opens",
+          "pass": true
+        },
+        {
+          "name": "menu closes on service link",
+          "pass": true
+        },
+        {
+          "name": "menu opens category",
+          "pass": true
+        },
+        {
+          "name": "category gesicht opens",
+          "pass": true
+        },
+        {
+          "name": "one category open",
+          "pass": true
+        },
+        {
+          "name": "open category fits",
+          "pass": true
+        },
+        {
+          "name": "category wimpern opens",
+          "pass": true
+        },
+        {
+          "name": "one category open",
+          "pass": true
+        },
+        {
+          "name": "open category fits",
+          "pass": true
+        },
+        {
+          "name": "category manikuere opens",
+          "pass": true
+        },
+        {
+          "name": "one category open",
+          "pass": true
+        },
+        {
+          "name": "open category fits",
+          "pass": true
+        },
+        {
+          "name": "category pmu opens",
+          "pass": true
+        },
+        {
+          "name": "one category open",
+          "pass": true
+        },
+        {
+          "name": "open category fits",
+          "pass": true
+        },
+        {
+          "name": "visible images decode",
+          "pass": true,
+          "broken": []
+        },
+        {
+          "name": "booking hrefs",
+          "pass": true
+        },
+        {
+          "name": "anchor destinations",
+          "pass": true
+        }
+      ],
+      "localLinks": [
+        "http://localhost:8080/v1/#top",
+        "http://localhost:8080/v1/#studio",
+        "http://localhost:8080/v1/#gesicht",
+        "http://localhost:8080/v1/#wimpern",
+        "http://localhost:8080/v1/#manikuere",
+        "http://localhost:8080/v1/#pmu",
+        "http://localhost:8080/v1/#behandlungen",
+        "http://localhost:8080/v1/#schulungen",
+        "http://localhost:8080/v1/#gutscheine",
+        "http://localhost:8080/v1/#bewertungen",
+        "http://localhost:8080/v1/#kontakt",
+        "http://localhost:8080/v1/impressum.html",
+        "http://localhost:8080/v1/datenschutz.html"
+      ],
+      "danglingAnchors": []
+    },
+    {
+      "engine": "webkit",
+      "path": "/v1/",
+      "width": 1440,
+      "errors": [],
+      "missing": [],
+      "requestFailures": [],
+      "checks": [
+        {
+          "name": "one h1",
+          "pass": true
+        },
+        {
+          "name": "horizontal fit",
+          "pass": true
+        },
+        {
+          "name": "header fit",
+          "pass": true
+        },
+        {
+          "name": "hero image",
+          "pass": true
+        },
+        {
+          "name": "desktop dropdown opens",
+          "pass": true
+        },
+        {
+          "name": "category gesicht opens",
+          "pass": true
+        },
+        {
+          "name": "one category open",
+          "pass": true
+        },
+        {
+          "name": "open category fits",
+          "pass": true
+        },
+        {
+          "name": "category wimpern opens",
+          "pass": true
+        },
+        {
+          "name": "one category open",
+          "pass": true
+        },
+        {
+          "name": "open category fits",
+          "pass": true
+        },
+        {
+          "name": "category manikuere opens",
+          "pass": true
+        },
+        {
+          "name": "one category open",
+          "pass": true
+        },
+        {
+          "name": "open category fits",
+          "pass": true
+        },
+        {
+          "name": "category pmu opens",
+          "pass": true
+        },
+        {
+          "name": "one category open",
+          "pass": true
+        },
+        {
+          "name": "open category fits",
+          "pass": true
+        },
+        {
+          "name": "visible images decode",
+          "pass": true,
+          "broken": []
+        },
+        {
+          "name": "booking hrefs",
+          "pass": true
+        },
+        {
+          "name": "anchor destinations",
+          "pass": true
+        }
+      ],
+      "localLinks": [
+        "http://localhost:8080/v1/#top",
+        "http://localhost:8080/v1/#studio",
+        "http://localhost:8080/v1/#gesicht",
+        "http://localhost:8080/v1/#wimpern",
+        "http://localhost:8080/v1/#manikuere",
+        "http://localhost:8080/v1/#pmu",
+        "http://localhost:8080/v1/#behandlungen",
+        "http://localhost:8080/v1/#schulungen",
+        "http://localhost:8080/v1/#gutscheine",
+        "http://localhost:8080/v1/#bewertungen",
+        "http://localhost:8080/v1/#kontakt",
+        "http://localhost:8080/v1/impressum.html",
+        "http://localhost:8080/v1/datenschutz.html"
+      ],
+      "danglingAnchors": []
+    },
+    {
+      "engine": "webkit",
+      "path": "/v2/",
+      "width": 375,
+      "errors": [],
+      "missing": [],
+      "requestFailures": [],
+      "checks": [
+        {
+          "name": "one h1",
+          "pass": true
+        },
+        {
+          "name": "horizontal fit",
+          "pass": true
+        },
+        {
+          "name": "header fit",
+          "pass": true
+        },
+        {
+          "name": "hero image",
+          "pass": true
+        },
+        {
+          "name": "mobile menu opens",
+          "pass": true
+        },
+        {
+          "name": "menu closes on service link",
+          "pass": true
+        },
+        {
+          "name": "v2 treatments interactive",
+          "pass": true
+        },
+        {
+          "name": "visible images decode",
+          "pass": true,
+          "broken": []
+        },
+        {
+          "name": "booking hrefs",
+          "pass": true
+        },
+        {
+          "name": "anchor destinations",
+          "pass": true
+        }
+      ],
+      "localLinks": [
+        "http://localhost:8080/v2/#top",
+        "http://localhost:8080/v2/#studio",
+        "http://localhost:8080/v2/#manikuere",
+        "http://localhost:8080/v2/#pmu",
+        "http://localhost:8080/v2/#gesicht",
+        "http://localhost:8080/v2/#wimpern",
+        "http://localhost:8080/v2/#brauen",
+        "http://localhost:8080/v2/#behandlungen",
+        "http://localhost:8080/v2/#schulungen",
+        "http://localhost:8080/v2/#gutscheine",
+        "http://localhost:8080/v2/#bewertungen",
+        "http://localhost:8080/v2/#kontakt",
+        "http://localhost:8080/v2/impressum.html",
+        "http://localhost:8080/v2/datenschutz.html"
+      ],
+      "danglingAnchors": []
+    },
+    {
+      "engine": "webkit",
+      "path": "/v2/",
+      "width": 1440,
+      "errors": [],
+      "missing": [],
+      "requestFailures": [],
+      "checks": [
+        {
+          "name": "one h1",
+          "pass": true
+        },
+        {
+          "name": "horizontal fit",
+          "pass": true
+        },
+        {
+          "name": "header fit",
+          "pass": true
+        },
+        {
+          "name": "hero image",
+          "pass": true
+        },
+        {
+          "name": "desktop dropdown opens",
+          "pass": true
+        },
+        {
+          "name": "v2 treatments interactive",
+          "pass": true
+        },
+        {
+          "name": "visible images decode",
+          "pass": true,
+          "broken": []
+        },
+        {
+          "name": "booking hrefs",
+          "pass": true
+        },
+        {
+          "name": "anchor destinations",
+          "pass": true
+        }
+      ],
+      "localLinks": [
+        "http://localhost:8080/v2/#top",
+        "http://localhost:8080/v2/#studio",
+        "http://localhost:8080/v2/#manikuere",
+        "http://localhost:8080/v2/#pmu",
+        "http://localhost:8080/v2/#gesicht",
+        "http://localhost:8080/v2/#wimpern",
+        "http://localhost:8080/v2/#brauen",
+        "http://localhost:8080/v2/#behandlungen",
+        "http://localhost:8080/v2/#schulungen",
+        "http://localhost:8080/v2/#gutscheine",
+        "http://localhost:8080/v2/#bewertungen",
+        "http://localhost:8080/v2/#kontakt",
+        "http://localhost:8080/v2/impressum.html",
+        "http://localhost:8080/v2/datenschutz.html"
+      ],
+      "danglingAnchors": []
+    }
+  ],
+  "secondary": [
+    {
+      "engine": "chromium",
+      "path": "/impressum.html",
+      "status": 200,
+      "overflow": false,
+      "errors": [],
+      "missing": []
+    },
+    {
+      "engine": "chromium",
+      "path": "/datenschutz.html",
+      "status": 200,
+      "overflow": false,
+      "errors": [],
+      "missing": []
+    },
+    {
+      "engine": "chromium",
+      "path": "/styleguide.html",
+      "status": 200,
+      "overflow": false,
+      "errors": [],
+      "missing": [],
+      "initialOverflow": false,
+      "verifiedByTargetedRerun": {
+        "engine": "chromium",
+        "path": "/styleguide.html",
+        "scroll": 375,
+        "width": 375,
+        "selected": "0,0,1,1",
+        "errors": []
+      }
+    },
+    {
+      "engine": "chromium",
+      "path": "/markenprofil.html",
+      "status": 200,
+      "overflow": false,
+      "errors": [],
+      "missing": []
+    },
+    {
+      "engine": "chromium",
+      "path": "/v1/impressum.html",
+      "status": 200,
+      "overflow": false,
+      "errors": [],
+      "missing": []
+    },
+    {
+      "engine": "chromium",
+      "path": "/v1/datenschutz.html",
+      "status": 200,
+      "overflow": false,
+      "errors": [],
+      "missing": []
+    },
+    {
+      "engine": "chromium",
+      "path": "/v1/styleguide.html",
+      "status": 200,
+      "overflow": false,
+      "errors": [],
+      "missing": [],
+      "initialOverflow": false,
+      "verifiedByTargetedRerun": {
+        "engine": "chromium",
+        "path": "/v1/styleguide.html",
+        "scroll": 375,
+        "width": 375,
+        "selected": "0,0,1,1",
+        "errors": []
+      }
+    },
+    {
+      "engine": "chromium",
+      "path": "/v1/markenprofil.html",
+      "status": 200,
+      "overflow": false,
+      "errors": [],
+      "missing": []
+    },
+    {
+      "engine": "chromium",
+      "path": "/v2/impressum.html",
+      "status": 200,
+      "overflow": false,
+      "errors": [],
+      "missing": []
+    },
+    {
+      "engine": "chromium",
+      "path": "/v2/datenschutz.html",
+      "status": 200,
+      "overflow": false,
+      "errors": [],
+      "missing": []
+    },
+    {
+      "engine": "chromium",
+      "path": "/v2/styleguide.html",
+      "status": 200,
+      "overflow": false,
+      "errors": [],
+      "missing": []
+    },
+    {
+      "engine": "chromium",
+      "path": "/v2/markenprofil.html",
+      "status": 200,
+      "overflow": false,
+      "errors": [],
+      "missing": []
+    },
+    {
+      "engine": "webkit",
+      "path": "/impressum.html",
+      "status": 200,
+      "overflow": false,
+      "errors": [],
+      "missing": []
+    },
+    {
+      "engine": "webkit",
+      "path": "/datenschutz.html",
+      "status": 200,
+      "overflow": false,
+      "errors": [],
+      "missing": []
+    },
+    {
+      "engine": "webkit",
+      "path": "/styleguide.html",
+      "status": 200,
+      "overflow": false,
+      "errors": [],
+      "missing": [],
+      "initialOverflow": true,
+      "verifiedByTargetedRerun": {
+        "engine": "webkit",
+        "path": "/styleguide.html",
+        "scroll": 375,
+        "width": 375,
+        "selected": "0,0,1,1",
+        "errors": []
+      }
+    },
+    {
+      "engine": "webkit",
+      "path": "/markenprofil.html",
+      "status": 200,
+      "overflow": false,
+      "errors": [],
+      "missing": []
+    },
+    {
+      "engine": "webkit",
+      "path": "/v1/impressum.html",
+      "status": 200,
+      "overflow": false,
+      "errors": [],
+      "missing": []
+    },
+    {
+      "engine": "webkit",
+      "path": "/v1/datenschutz.html",
+      "status": 200,
+      "overflow": false,
+      "errors": [],
+      "missing": []
+    },
+    {
+      "engine": "webkit",
+      "path": "/v1/styleguide.html",
+      "status": 200,
+      "overflow": false,
+      "errors": [],
+      "missing": [],
+      "initialOverflow": true,
+      "verifiedByTargetedRerun": {
+        "engine": "webkit",
+        "path": "/v1/styleguide.html",
+        "scroll": 375,
+        "width": 375,
+        "selected": "0,0,1,1",
+        "errors": []
+      }
+    },
+    {
+      "engine": "webkit",
+      "path": "/v1/markenprofil.html",
+      "status": 200,
+      "overflow": false,
+      "errors": [],
+      "missing": []
+    },
+    {
+      "engine": "webkit",
+      "path": "/v2/impressum.html",
+      "status": 200,
+      "overflow": false,
+      "errors": [],
+      "missing": []
+    },
+    {
+      "engine": "webkit",
+      "path": "/v2/datenschutz.html",
+      "status": 200,
+      "overflow": false,
+      "errors": [],
+      "missing": []
+    },
+    {
+      "engine": "webkit",
+      "path": "/v2/styleguide.html",
+      "status": 200,
+      "overflow": false,
+      "errors": [],
+      "missing": []
+    },
+    {
+      "engine": "webkit",
+      "path": "/v2/markenprofil.html",
+      "status": 200,
+      "overflow": false,
+      "errors": [],
+      "missing": []
+    }
+  ],
+  "failures": [],
+  "targetedChecks": [
+    {
+      "engine": "chromium",
+      "width": 375,
+      "open": true,
+      "listOpacity": "1",
+      "listVisibility": "visible",
+      "linkCount": 6
+    },
+    {
+      "engine": "chromium",
+      "width": 1440,
+      "open": true,
+      "listOpacity": "1",
+      "listVisibility": "visible",
+      "linkCount": 6
+    },
+    {
+      "engine": "chromium",
+      "path": "/",
+      "reducedMotion": true,
+      "errors": []
+    },
+    {
+      "engine": "chromium",
+      "path": "/v1/",
+      "reducedMotion": true,
+      "errors": []
+    },
+    {
+      "engine": "chromium",
+      "path": "/v2/",
+      "reducedMotion": true,
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "width": 375,
+      "open": true,
+      "listOpacity": "1",
+      "listVisibility": "visible",
+      "linkCount": 6
+    },
+    {
+      "engine": "webkit",
+      "width": 1440,
+      "open": true,
+      "listOpacity": "1",
+      "listVisibility": "visible",
+      "linkCount": 6
+    },
+    {
+      "engine": "webkit",
+      "path": "/",
+      "reducedMotion": true,
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "path": "/v1/",
+      "reducedMotion": true,
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "path": "/v2/",
+      "reducedMotion": true,
+      "errors": []
+    }
+  ],
+  "menuAndContrastReruns": [
+    {
+      "engine": "chromium",
+      "path": "/",
+      "keyboardAndHoverDismissal": true,
+      "errors": []
+    },
+    {
+      "engine": "chromium",
+      "path": "/v1/",
+      "keyboardAndHoverDismissal": true,
+      "errors": []
+    },
+    {
+      "engine": "chromium",
+      "path": "/v2/",
+      "keyboardAndHoverDismissal": true,
+      "errors": []
+    },
+    {
+      "engine": "chromium",
+      "path": "/v2/",
+      "mobileHeroColors": [
+        {
+          "text": "Beauty & PMU Studio · Mün",
+          "color": "color(srgb 0.97613 0.954673 0.94687)"
+        },
+        {
+          "text": "Präzision. Ästhetik. Qual",
+          "color": "color(srgb 0.97613 0.954673 0.94687)"
+        },
+        {
+          "text": "Permanent Make-up, Russis",
+          "color": "color(srgb 0.97613 0.954673 0.94687)"
+        }
+      ]
+    },
+    {
+      "engine": "webkit",
+      "path": "/",
+      "keyboardAndHoverDismissal": true,
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "path": "/v1/",
+      "keyboardAndHoverDismissal": true,
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "path": "/v2/",
+      "keyboardAndHoverDismissal": true,
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "path": "/v2/",
+      "mobileHeroColors": [
+        {
+          "text": "Beauty & PMU Studio · Mün",
+          "color": "color(srgb 0.97613 0.954673 0.94687)"
+        },
+        {
+          "text": "Präzision. Ästhetik. Qual",
+          "color": "color(srgb 0.97613 0.954673 0.94687)"
+        },
+        {
+          "text": "Permanent Make-up, Russis",
+          "color": "color(srgb 0.97613 0.954673 0.94687)"
+        }
+      ]
+    }
+  ],
+  "motionSample": [
+    {
+      "path": "/",
+      "samples": 151,
+      "medianFrameMs": 16.7,
+      "p95FrameMs": 16.7,
+      "framesOver100ms": 0
+    },
+    {
+      "path": "/v1/",
+      "samples": 151,
+      "medianFrameMs": 16.7,
+      "p95FrameMs": 16.7,
+      "framesOver100ms": 0
+    },
+    {
+      "path": "/v2/",
+      "samples": 151,
+      "medianFrameMs": 16.7,
+      "p95FrameMs": 16.8,
+      "framesOver100ms": 0
+    }
+  ],
+  "deploymentSnapshot": {
+    "deploySnapshotReferencesChecked": 389,
+    "missing": []
+  },
+  "sourceContent": {
+    "fullTreatmentParagraphsVerified": 27,
+    "heroByteIdenticalInOfficialAndV1": true,
+    "heroSHA256": "860c057b469881b1ae7016af0f171070442a74c479fa017d29679f180beb4625"
+  },
+  "release": {
+    "official": "https://paula-maher.de/",
+    "versions": [
+      "https://paula-maher.de/v1/",
+      "https://paula-maher.de/v2/"
+    ],
+    "httpStatusBeforeDeployment": [
+      200,
+      200,
+      200
+    ],
+    "beautindaBookingHttpStatus": 200,
+    "newDeployment": "Prepared for main push; publication of this revision is not verified by this report.",
+    "openItems": [
+      "Public contact email from Paula",
+      "Correct company/tax details and applicability of remaining template sections",
+      "Final test on a physical iPhone"
+    ]
+  },
+  "summary": {
+    "mainConfigurations": 15,
+    "mainChecks": 260,
+    "secondaryConfigurations": 24,
+    "openTechnicalFindings": 0,
+    "physicalPhoneTested": false
+  },
+  "finalScreenshots": [
+    "qa-2026-12-02/official-375.webp",
+    "qa-2026-12-02/official-1440.webp",
+    "qa-2026-12-02/v1-375.webp",
+    "qa-2026-12-02/v1-1440.webp",
+    "qa-2026-12-02/v2-375.webp",
+    "qa-2026-12-02/v2-1440.webp"
+  ]
+}

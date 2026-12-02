@@ -108,8 +108,11 @@
     var allLink = dd.querySelector('a[href="#behandlungen"]');
     var mouse = window.matchMedia('(hover:hover)');
     btn.addEventListener('click', function () {
-      var shown = dd.classList.contains('open') || (mouse.matches && dd.matches(':hover'));
+      var dismissed = dd.classList.contains('is-dismissed');
+      dd.classList.remove('is-dismissed');
+      var shown = !dismissed && (dd.classList.contains('open') || (mouse.matches && dd.matches(':hover')));
       if (shown && allLink) {
+        dd.classList.add('is-dismissed');
         dd.classList.remove('open'); btn.setAttribute('aria-expanded', 'false'); btn.blur();
         allLink.click();
         return;
@@ -120,8 +123,13 @@
     document.addEventListener('click', function (e) {
       if (!dd.contains(e.target)) { dd.classList.remove('open'); btn.setAttribute('aria-expanded', 'false'); }
     });
+    dd.addEventListener('pointerenter', function () { dd.classList.remove('is-dismissed'); });
+    dd.addEventListener('pointerleave', function () { dd.classList.remove('is-dismissed'); });
+    dd.addEventListener('focusout', function (e) {
+      if (!dd.contains(e.relatedTarget)) { dd.classList.remove('open'); btn.setAttribute('aria-expanded', 'false'); }
+    });
     dd.addEventListener('keydown', function (e) {
-      if (e.key === 'Escape') { dd.classList.remove('open'); btn.setAttribute('aria-expanded', 'false'); btn.focus(); }
+      if (e.key === 'Escape') { e.preventDefault(); dd.classList.remove('open'); dd.classList.add('is-dismissed'); btn.setAttribute('aria-expanded', 'false'); btn.focus(); }
     });
   });
 
@@ -214,8 +222,9 @@
     });
   });
   function openFromHash(id) {
-    var d = document.getElementById(id);
-    if (d && d.tagName === 'DETAILS') d.open = true;
+    var target = document.getElementById(id);
+    var d = target && (target.tagName === 'DETAILS' ? target : target.closest('details'));
+    if (d) d.open = true;
   }
   document.querySelectorAll('[data-open]').forEach(function (a) {
     a.addEventListener('click', function () { openFromHash(a.getAttribute('data-open')); });

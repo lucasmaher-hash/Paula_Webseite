@@ -2,6 +2,20 @@
 
 > **Stand 18.10.2026:** Teilweise veraltet. Preise werden auf der Website nicht mehr gezeigt, die Bilder sind echte Fotos, Schulungen sind dazugekommen. Aktueller Stand und Arbeitsweise: `docs/HANDOFF.md`. Die Fakten unten (Leistungen, Zitate, Links, Zeiten) gelten weiter.
 
+## Neue Angaben von Paula, 02.12.2026 (Hauptwebsite und v1)
+
+Quelle: `paula-input-2026-12-02.txt` (vollständiger von Lucas bereitgestellter Text), zusätzlich seine Chat-Screenshots und zehn Dateien aus Downloads. Diese Angaben ersetzen die älteren Fakten unten, wo sie sich widersprechen:
+- Adresse: **Sternstr. 17, 80538 München**.
+- Kontakt: **0176 56844767**; internationaler Telefonlink `tel:+4917656844767`.
+- Termine Montag–Freitag 10:00–20:00; Samstag/Sonntag Schulungen.
+- Über 50 5-Sterne-Bewertungen; fünf Jahre Erfahrung. Die Anzahl der Weiterbildungen soll nicht mehr gezeigt werden.
+- Hero-Text: „The art of skin & beauty.“ / „Beauty Studio München“; zwei ergänzende Sätze wie in der Quelle.
+- Vier Behandlungsgruppen in der gewünschten Reihenfolge: Gesichtsbehandlungen, Lash & Brow Treatments, Russische Maniküre, Permanent Make-up. Vollständige Erläuterungen und aktuelle Angebotsnamen aus der Textquelle; keine Preise ergänzen.
+- Von Paula markiertes erstes Bild: Porträt mit Hand am Kinn (`WhatsApp Image 2026-12-01 at 10.59.32.jpeg`), unverändert zu verwenden. Die zehn Bildquellen stehen in `../branding/assets/photos/paula-2026-12-02/sources.json`. Noch keine neuen Studiofotos.
+- Bereits belegte Bewertungszitate werden beibehalten; keine neuen Zitate oder Bewertungsdaten erfunden.
+
+Lucas’ anschließende Entscheidung: Die aktuelle Hauptwebsite bleibt offiziell; die neuen Inhalte werden auch dort eingearbeitet und v1 aktualisiert. V2 behält seinen bisherigen Inhalts-/Gestaltungsstand, wird aber technisch geprüft. Die folgenden älteren Abschnitte dokumentieren den bisherigen Stand.
+
 ## Overview
 
 - **Produkt:** Einseitige Marketing-Website für „PM Beauty" — Beauty-Studio von Paula Maher, Fürstenrieder Straße 11, München.

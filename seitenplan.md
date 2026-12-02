@@ -56,3 +56,15 @@ Eyebrow-Label · Akkordeon-Zeile · Pillen-Button (Hauptbutton braun, Zweitbutto
 ## Typografie v1, 02.12.2026
 
 `Ammers website v1/`: Überschriften und große Zahlen in Italiana Regular 400, gemäß dem von Lucas bestätigten Schriftbeispiel. Reihenfolge, Komponenten und Buchungswege bleiben wie beschrieben. Details in `kurs/Marke/design.md`, Abschnitt „v1-Typografie“.
+
+## Inhaltsupdate v1, 02.12.2026
+
+Nur `Ammers website v1/`, nach Paulas Text und Lucas’ Chat-Screenshots:
+- Header: Schriftzug PM BEAUTY; Hero: „The art of skin & beauty.“ mit unverändertem Paula-Porträt und drei Aktionen (Buchung, Schulungen, Instagram).
+- Nachweise: zwei längliche Kacheln, über 50 5-Sterne-Bewertungen und fünf Jahre Erfahrung. Weiterbildungs-Kachel und zusätzliche Erfahrungszeile im Studio entfallen.
+- Galerie und Über-mich-Foto mit den neuen Vorlagen besetzt; noch fehlende Studio-/Schulungsbilder bleiben wie bisher.
+- Behandlungen: Gesichtsbehandlungen → Wimpern & Augenbrauen → Nägel → Permanent Make-up. Vier aufklappbare Texte mit Bildern, ein gemeinsamer Buchungsbutton darunter. Keine Behandlungspreise.
+- Bestehende echten Bewertungszitate übernommen; Anzahl nach Paula auf „über 50“ angehoben.
+- Kontakt in Studio, Kontaktbereich und Rechtsseiten: Sternstr. 17, 80538 München; Telefon 0176 56844767; Termine Mo–Fr 10–20 Uhr, Sa/So Schulungen.
+
+Die übrige Abschnittsreihenfolge bleibt bestehen. Nach Lucas’ anschließender Entscheidung gelten die neuen Inhalte und vier Kategorien auch für die offizielle Hauptwebsite unter `/`; ihre bestehende Gambarino-Typografie bleibt. Die frühere Fünfer-Kategorisierung oben ist seit diesem Update historisch.

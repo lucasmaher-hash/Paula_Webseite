@@ -1,0 +1,128 @@
+[
+  {
+    "name": "paula-hero",
+    "source": "WhatsApp Image 2026-12-01 at 10.59.32.jpeg",
+    "width": 1086,
+    "height": 1448,
+    "generated": false,
+    "web_file": "Ammers website v1/images/paula-2026-12/paula-hero-original.jpeg",
+    "preservation": "Byte-identical JPEG copy; no resizing, retouching, generation, tint, mask or crop.",
+    "sha256": "860c057b469881b1ae7016af0f171070442a74c479fa017d29679f180beb4625",
+    "archivedOriginal": "claude_background/branding/assets/photos/originals/paula-2026-12-02/paula-hero.jpeg"
+  },
+  {
+    "name": "paula-about",
+    "source": "WhatsApp Image 2026-12-01 at 10.59.32 (1).jpeg",
+    "width": 1086,
+    "height": 1448,
+    "variants": [
+      480,
+      960,
+      1600
+    ],
+    "generated": false,
+    "archivedOriginal": "claude_background/branding/assets/photos/originals/paula-2026-12-02/paula-about.jpeg"
+  },
+  {
+    "name": "naegel-design",
+    "source": "WhatsApp Image 2026-12-01 at 11.07.35 (1).jpeg",
+    "width": 2268,
+    "height": 4032,
+    "variants": [
+      480,
+      960,
+      1600
+    ],
+    "generated": false,
+    "archivedOriginal": "claude_background/branding/assets/photos/originals/paula-2026-12-02/naegel-design.jpeg"
+  },
+  {
+    "name": "naegel-detail",
+    "source": "WhatsApp Image 2026-12-01 at 11.07.35.jpeg",
+    "width": 1162,
+    "height": 2048,
+    "variants": [
+      480,
+      960,
+      1600
+    ],
+    "generated": false,
+    "archivedOriginal": "claude_background/branding/assets/photos/originals/paula-2026-12-02/naegel-detail.jpeg"
+  },
+  {
+    "name": "lip-blush",
+    "source": "WhatsApp Image 2026-12-01 at 23.49.25.jpeg",
+    "width": 941,
+    "height": 1672,
+    "variants": [
+      480,
+      960
+    ],
+    "generated": false,
+    "archivedOriginal": "claude_background/branding/assets/photos/originals/paula-2026-12-02/lip-blush.jpeg"
+  },
+  {
+    "name": "browlift",
+    "source": "WhatsApp Image 2026-12-02 at 09.20.56.jpeg",
+    "width": 595,
+    "height": 1057,
+    "variants": [
+      480,
+      960
+    ],
+    "generated": false,
+    "archivedOriginal": "claude_background/branding/assets/photos/originals/paula-2026-12-02/browlift.jpeg"
+  },
+  {
+    "name": "aquafacial-detail",
+    "source": "WhatsApp Image 2026-12-02 at 10.38.46 (1).jpeg",
+    "width": 3414,
+    "height": 5120,
+    "variants": [
+      480,
+      960,
+      1600
+    ],
+    "generated": false,
+    "archivedOriginal": "claude_background/branding/assets/photos/originals/paula-2026-12-02/aquafacial-detail.jpeg"
+  },
+  {
+    "name": "facial-maske",
+    "source": "WhatsApp Image 2026-12-02 at 10.38.46 (2).jpeg",
+    "width": 3414,
+    "height": 5120,
+    "variants": [
+      480,
+      960,
+      1600
+    ],
+    "generated": false,
+    "archivedOriginal": "claude_background/branding/assets/photos/originals/paula-2026-12-02/facial-maske.jpeg"
+  },
+  {
+    "name": "microneedling",
+    "source": "WhatsApp Image 2026-12-02 at 10.38.46 (3).jpeg",
+    "width": 2832,
+    "height": 4240,
+    "variants": [
+      480,
+      960,
+      1600
+    ],
+    "generated": false,
+    "archivedOriginal": "claude_background/branding/assets/photos/originals/paula-2026-12-02/microneedling.jpeg"
+  },
+  {
+    "name": "aquafacial",
+    "source": "WhatsApp Image 2026-12-02 at 10.38.46.jpeg",
+    "width": 1206,
+    "height": 1779,
+    "variants": [
+      480,
+      960,
+      1600
+    ],
+    "generated": false,
+    "archivedOriginal": "claude_background/branding/assets/photos/originals/paula-2026-12-02/aquafacial.jpeg"
+  }
+]

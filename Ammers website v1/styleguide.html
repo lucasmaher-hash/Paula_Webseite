@@ -3,12 +3,15 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="theme-color" content="#F6EDEA">
 <meta name="robots" content="noindex">
 <title>PM Beauty Styleguide</title>
 <meta name="description" content="Styleguide der Marke PM Beauty: Gestaltungsprinzip, Moodboard, Logo, Farben mit Bedeutung, Schrift, Komponenten, Bewegung, Bildsprache und Anwendungen.">
 <link rel="stylesheet" href="fonts/fonts.css?v=3">
-<link rel="stylesheet" href="css/style.css?v=74">
+<link rel="stylesheet" href="css/style.css?v=76">
 <link rel="stylesheet" href="css/service-panels.css?v=8">
 <style>
 /* Nur für den Styleguide. Alle Marken-Werte kommen aus css/style.css (gleiche Datei wie die Website). */
@@ -302,6 +305,26 @@
 @keyframes sgw-grow{to{transform:none}}
 @media(prefers-reduced-motion:reduce){.sg-write-fill .mk{stroke-dasharray:none;fill:#fff}.sg-write-logo .e{transform:none}.sg-write.is-on .sg-write-logo path{animation:none}}
 .sg-glow-panel.is-lit{background-image:radial-gradient(circle 240px at var(--gx) var(--gy),hsl(var(--tone-h) calc(var(--tone-s) * 1%) 42% / .24) 0%,hsl(var(--tone-h) calc(var(--tone-s) * 1%) 42% / .096) 45%,transparent 100%);background-origin:border-box}
+/* Keep intrinsic demo sizes inside the mobile grid. */
+@media(max-width:899px){
+ .sg-principle{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .sg-panel,.sg-principle>*{min-width:0}
+ .sg-stage .grow-word{white-space:normal;text-align:center;overflow-wrap:anywhere}
+ .sg-stage svg{max-width:100%}
+ .sg-pmctl{grid-template-columns:minmax(0,1fr)}
+ .sg-pmctl label.wide{grid-column:auto}
+ /* WebKit paints long native select labels beyond the assigned flex width. */
+ .sg-pmctl label.wide{overflow:hidden}
+ .sg-pmw-row>*{min-width:0}
+ .sg .contact-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .sg .contact-panel{min-width:0}
+ .sg-moves{grid-template-columns:minmax(0,1fr)}
+ .sg-move.wide{grid-column:1/-1}
+ .sg-move,.sg-move-stage{min-width:0}
+ .sg-type-demo .fact-address a{white-space:normal}
+ .sg-pmctl select,.sg-pmctl input[type=range]{width:0;min-width:0;max-width:100%;flex:1 1 0%}
+ .sg-swatch figcaption b{overflow-wrap:anywhere}
+}
 </style>
 </head>
 <body class="sg">
@@ -619,7 +642,7 @@
           <div class="sg-move-stage sg-type-demo">
             <div class="contact-panel contact-facts">
               <ul class="facts contact-list">
-                <li class="fact fact-address"><span>Adresse</span><span><a href="https://www.google.com/maps?q=48.1418,11.50383" target="_blank" rel="noopener">Fürstenrieder Str. 11, München ↗</a></span></li>
+                <li class="fact fact-address"><span>Adresse</span><span><a href="https://www.google.com/maps?q=48.1418,11.50383" target="_blank" rel="noopener">Sternstr. 17, 80538 München ↗</a></span></li>
                 <li class="fact"><span>Instagram</span><span><a href="https://www.instagram.com/pm_beauty___/" target="_blank" rel="noopener">@pm_beauty___ ↗</a></span></li>
                 <li class="fact"><span>Buchung</span><span><a href="https://beautinda.de/book/hebb68m5vleBjoPRrOEG3Bi5mP43/orders" target="_blank" rel="noopener">beautinda.de ↗</a></span></li>
               </ul>
@@ -763,7 +786,7 @@
           <figcaption class="cap"><h3>Website auf dem Handy</h3><p>Die aktuelle Website als interaktive Vorschau im Handyrahmen.</p></figcaption>
         </figure>
       </div>
-      <p class="sg-note" style="margin-top:var(--space-4)">Die Empfangsräume und Verpackungen sind Entwürfe, keine Dokumentation von Paulas Studio oder ihrem Sortiment. Verwendete Prompts und Bildversionen: <a class="ul" href="branding/assets/mockups/PROMPTS.md">Bilddokumentation</a>.</p>
+      <p class="sg-note" style="margin-top:var(--space-4)">Die Empfangsräume und Verpackungen sind Entwürfe, keine Dokumentation von Paulas Studio oder ihrem Sortiment. Verwendete Prompts und Bildversionen: <a class="ul" href="../branding/assets/mockups/PROMPTS.md">Bilddokumentation</a>.</p>
     </div>
   </section>
 
@@ -790,7 +813,7 @@
 </main>
 
 <footer class="container sg-footer">
-  PM Beauty Styleguide · Fürstenrieder Str. 11, München · <a class="ul" href="index.html">Zur Website</a>
+  PM Beauty Styleguide · Sternstr. 17, 80538 München · <a class="ul" href="index.html">Zur Website</a>
 </footer>
 
 <script>
