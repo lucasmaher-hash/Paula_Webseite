@@ -76,3 +76,5 @@ Die übrige Abschnittsreihenfolge bleibt bestehen. Nach Lucas’ anschließender
 - V1 ist archiviert. `/v1/` und seine alten HTML-Unterseiten leiten auf die entsprechende Seite des offiziellen Auftritts um; keine dritte aktive Hauptseite. Alte Datei-Links bleiben kompatibel.
 
 Ältere Versionsvergleiche und Fünfer-Kategorien oben sind historisch. Die vorhandene Abschnittsreihenfolge bleibt erhalten.
+
+02.12.2026, Abstandsfeinschliff Hauptwebsite: Behandlungen unten 48 px, direkt folgende Schulungen oben 72 px; gemeinsamer Buchungsbutton bleibt unter den vier Kategorien.
