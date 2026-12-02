@@ -10,6 +10,13 @@
 <script>
 // Markiert JS-fähige Seiten, damit Startzustände von Animationen schon beim ersten Zeichnen gelten.
 document.documentElement.classList.add('js');
+// Header-Logo schreibt sich beim ersten Laden einer Sitzung (js/logo-write.js): bis dahin unsichtbar, nach 4 s spätestens sichtbar.
+try {
+  if (!sessionStorage.getItem('pmLogoWrittenV2:' + location.pathname) && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    document.documentElement.classList.add('logo-intro');
+    setTimeout(function () { document.documentElement.classList.remove('logo-intro'); }, 4000);
+  }
+} catch (e) {}
 // Vor dem Seitenaufbau verhindern, dass Neuladen zum letzten Abschnitt springt.
 if (performance.getEntriesByType('navigation')[0]?.type === 'reload') {
   history.scrollRestoration = 'manual';
@@ -31,8 +38,9 @@ if (performance.getEntriesByType('navigation')[0]?.type === 'reload') {
 <link rel="canonical" href="https://paula-maher.de/">
 <meta property="og:image" content="https://paula-maher.de/images/paula-2026-12/paula-hero-original.jpeg">
 <link rel="stylesheet" href="fonts/fonts.css?v=3">
-<link rel="stylesheet" href="https://api.fontshare.com/v2/css?f%5B%5D=gambarino%40400&amp;display=swap">
-<link rel="stylesheet" href="css/style.css?v=75">
+<link rel="stylesheet" href="css/style.css?v=78">
+<link rel="stylesheet" href="css/experiment-frames.css?v=8">
+<link rel="stylesheet" href="css/service-panels.css?v=15">
 </head>
 <body>
 <!-- PM-Monogramm v12: v10-Kontur unverändert, nur der separate linke P-Stamm optisch zentriert. -->
@@ -40,9 +48,7 @@ if (performance.getEntriesByType('navigation')[0]?.type === 'reload') {
 
 <header class="site-header">
   <div class="container header-inner">
-    <a class="brand" href="#top" aria-label="PM Beauty — zum Seitenanfang">
-      <span class="brand-text">PM Beauty</span>
-    </a>
+    <a class="brand" href="#top" aria-label="PM Beauty — zum Seitenanfang"><span class="brand-text">PM BEAUTY</span></a>
 
     <nav class="site-nav" aria-label="Hauptnavigation">
       <a class="ul" href="#studio">Studio</a>
@@ -78,7 +84,7 @@ if (performance.getEntriesByType('navigation')[0]?.type === 'reload') {
 <!-- Mobiles Menü (Vollbild) -->
 <div class="mobile-menu" id="mobile-menu" hidden>
   <div class="mobile-menu-head">
-    <a class="brand" href="#top" aria-label="PM Beauty — zum Seitenanfang" data-close><span class="brand-text">PM Beauty</span></a>
+    <a class="brand" href="#top" aria-label="PM Beauty — zum Seitenanfang" data-close><span class="brand-text">PM BEAUTY</span></a>
     <button class="icon-btn icon-btn-primary" type="button" data-close aria-label="Menü schließen">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
     </button>
@@ -132,14 +138,14 @@ if (performance.getEntriesByType('navigation')[0]?.type === 'reload') {
     </div>
   </section>
 
-  <!-- Ergebnisse: horizontaler Bilderstreifen -->
+  <!-- Einblicke: von Paula am 02.12.2026 bereitgestellte Aufnahmen. -->
   <section class="results" aria-labelledby="results-heading">
     <div class="container">
-      <span class="eyebrow">Ergebnisse</span>
-      <h2 id="results-heading">Arbeiten aus dem Studio.</h2>
+      <span class="eyebrow">Einblicke</span>
+      <h2 id="results-heading">Beauty, nah dran.</h2>
     </div>
-    <!-- Reihenfolge = Raster am Desktop (4 Spalten, 12 Zeilen-Einheiten): Spalte 1 kurz+hoch, 2 hoch+kurz, 3 kurz+hoch, 4 hoch+flach mit Luft darunter -->
-    <div class="strip" aria-label="Bilder von Behandlungsergebnissen"><figure><img src="images/paula-2026-12/lip-blush-960.webp" srcset="images/paula-2026-12/lip-blush-480.webp 480w, images/paula-2026-12/lip-blush-960.webp 941w" sizes="(min-width: 900px) 28vw, 90vw" alt="Lippenpigmentierung – Lip Blush" loading="lazy" decoding="async" width="941" height="1672"></figure><figure><img src="images/paula-2026-12/browlift-960.webp" srcset="images/paula-2026-12/browlift-480.webp 480w, images/paula-2026-12/browlift-960.webp 595w" sizes="(min-width: 900px) 28vw, 90vw" alt="Geformte Augenbraue nach einem Browlift" loading="lazy" decoding="async" width="595" height="1057"></figure><figure><img src="images/paula-2026-12/aquafacial-1600.webp" srcset="images/paula-2026-12/aquafacial-480.webp 480w, images/paula-2026-12/aquafacial-960.webp 960w, images/paula-2026-12/aquafacial-1600.webp 1206w" sizes="(min-width: 900px) 28vw, 90vw" alt="Aquafacial-Behandlung im Gesicht" loading="lazy" decoding="async" width="1206" height="1779"></figure><figure><img src="images/paula-2026-12/naegel-design-1600.webp" srcset="images/paula-2026-12/naegel-design-480.webp 480w, images/paula-2026-12/naegel-design-960.webp 960w, images/paula-2026-12/naegel-design-1600.webp 1600w" sizes="(min-width: 900px) 28vw, 90vw" alt="Maniküre mit braunem und Schildpatt-Nageldesign" loading="lazy" decoding="async" width="2268" height="4032"></figure><figure><img src="images/paula-2026-12/naegel-detail-1600.webp" srcset="images/paula-2026-12/naegel-detail-480.webp 480w, images/paula-2026-12/naegel-detail-960.webp 960w, images/paula-2026-12/naegel-detail-1600.webp 1162w" sizes="(min-width: 900px) 28vw, 90vw" alt="Detail einer dunkelroten Maniküre" loading="lazy" decoding="async" width="1162" height="2048"></figure><figure><img src="images/paula-2026-12/microneedling-1600.webp" srcset="images/paula-2026-12/microneedling-480.webp 480w, images/paula-2026-12/microneedling-960.webp 960w, images/paula-2026-12/microneedling-1600.webp 1600w" sizes="(min-width: 900px) 28vw, 90vw" alt="Microneedling-Behandlung im Gesicht" loading="lazy" decoding="async" width="2832" height="4240"></figure><figure><img src="images/paula-2026-12/facial-maske-1600.webp" srcset="images/paula-2026-12/facial-maske-480.webp 480w, images/paula-2026-12/facial-maske-960.webp 960w, images/paula-2026-12/facial-maske-1600.webp 1600w" sizes="(min-width: 900px) 28vw, 90vw" alt="Gesichtsbehandlung mit Maske" loading="lazy" decoding="async" width="3414" height="5120"></figure><figure><img src="images/paula-2026-12/aquafacial-detail-1600.webp" srcset="images/paula-2026-12/aquafacial-detail-480.webp 480w, images/paula-2026-12/aquafacial-detail-960.webp 960w, images/paula-2026-12/aquafacial-detail-1600.webp 1600w" sizes="(min-width: 900px) 28vw, 90vw" alt="Aquafacial-Behandlung an der Wange" loading="lazy" decoding="async" width="3414" height="5120"></figure></div>
+    <!-- Bestehendes Raster: acht Motive, am Handy als Wischstreifen. -->
+    <div class="strip" aria-label="Behandlungen und Ergebnisse"><figure><img src="images/paula-2026-12/lip-blush-960.webp" srcset="images/paula-2026-12/lip-blush-480.webp 480w, images/paula-2026-12/lip-blush-960.webp 941w" sizes="(min-width: 900px) 28vw, 90vw" alt="Lippenpigmentierung – Lip Blush" loading="lazy" decoding="async" width="941" height="1672"></figure><figure><img src="images/paula-2026-12/browlift-960.webp" srcset="images/paula-2026-12/browlift-480.webp 480w, images/paula-2026-12/browlift-960.webp 595w" sizes="(min-width: 900px) 28vw, 90vw" alt="Geformte Augenbraue nach einem Browlift" loading="lazy" decoding="async" width="595" height="1057"></figure><figure><img src="images/paula-2026-12/aquafacial-1600.webp" srcset="images/paula-2026-12/aquafacial-480.webp 480w, images/paula-2026-12/aquafacial-960.webp 960w, images/paula-2026-12/aquafacial-1600.webp 1206w" sizes="(min-width: 900px) 28vw, 90vw" alt="Aquafacial-Behandlung im Gesicht" loading="lazy" decoding="async" width="1206" height="1779"></figure><figure><img src="images/paula-2026-12/naegel-design-1600.webp" srcset="images/paula-2026-12/naegel-design-480.webp 480w, images/paula-2026-12/naegel-design-960.webp 960w, images/paula-2026-12/naegel-design-1600.webp 1600w" sizes="(min-width: 900px) 28vw, 90vw" alt="Maniküre mit braunem und Schildpatt-Nageldesign" loading="lazy" decoding="async" width="2268" height="4032"></figure><figure><img src="images/paula-2026-12/naegel-detail-1600.webp" srcset="images/paula-2026-12/naegel-detail-480.webp 480w, images/paula-2026-12/naegel-detail-960.webp 960w, images/paula-2026-12/naegel-detail-1600.webp 1162w" sizes="(min-width: 900px) 28vw, 90vw" alt="Detail einer dunkelroten Maniküre" loading="lazy" decoding="async" width="1162" height="2048"></figure><figure><img src="images/paula-2026-12/microneedling-1600.webp" srcset="images/paula-2026-12/microneedling-480.webp 480w, images/paula-2026-12/microneedling-960.webp 960w, images/paula-2026-12/microneedling-1600.webp 1600w" sizes="(min-width: 900px) 28vw, 90vw" alt="Microneedling-Behandlung im Gesicht" loading="lazy" decoding="async" width="2832" height="4240"></figure><figure><img src="images/paula-2026-12/facial-maske-1600.webp" srcset="images/paula-2026-12/facial-maske-480.webp 480w, images/paula-2026-12/facial-maske-960.webp 960w, images/paula-2026-12/facial-maske-1600.webp 1600w" sizes="(min-width: 900px) 28vw, 90vw" alt="Gesichtsbehandlung mit Maske" loading="lazy" decoding="async" width="3414" height="5120"></figure><figure><img src="images/paula-2026-12/aquafacial-detail-1600.webp" srcset="images/paula-2026-12/aquafacial-detail-480.webp 480w, images/paula-2026-12/aquafacial-detail-960.webp 960w, images/paula-2026-12/aquafacial-detail-1600.webp 1600w" sizes="(min-width: 900px) 28vw, 90vw" alt="Aquafacial-Behandlung an der Wange" loading="lazy" decoding="async" width="3414" height="5120"></figure></div>
   </section>
 
   <!-- Über Paula & Studio -->
@@ -171,7 +177,7 @@ if (performance.getEntriesByType('navigation')[0]?.type === 'reload') {
         <p class="muted">Entdecke die Behandlung, die zu dir passt.</p>
       </div></div>
       <div class="accordion accordion-editorial"><details id="gesicht">
-  <summary><img src="images/paula-2026-12/aquafacial-480.webp" srcset="images/paula-2026-12/aquafacial-480.webp 480w, images/paula-2026-12/aquafacial-960.webp 960w, images/paula-2026-12/aquafacial-1600.webp 1206w" sizes="80px" alt="Aquafacial-Behandlung im Gesicht" loading="lazy" decoding="async" width="1206" height="1779"><h3>Gesichts&shy;behandlungen</h3><span class="indicator" aria-hidden="true"></span></summary>
+  <summary><h3>Gesichts&shy;behandlungen</h3><span class="indicator" aria-hidden="true"></span></summary>
   <div class="service-panel">
     <div class="service-editorial">
       <div class="service-story"><p class="service-kicker">Für gesunde, strahlende Haut</p><p>Bei PM Beauty stehen die Gesundheit und Schönheit deiner Haut im Mittelpunkt. Jede Haut ist einzigartig und hat unterschiedliche Bedürfnisse. Deshalb stimme ich meine Gesichtsbehandlungen individuell auf dein Hautbild und deine persönlichen Hautziele ab.</p>
@@ -194,7 +200,7 @@ if (performance.getEntriesByType('navigation')[0]?.type === 'reload') {
     </div>
   </div>
 </details><details id="wimpern">
-  <summary><img src="images/paula-2026-12/browlift-480.webp" srcset="images/paula-2026-12/browlift-480.webp 480w, images/paula-2026-12/browlift-960.webp 595w" sizes="80px" alt="Geformte Augenbraue nach einem Browlift" loading="lazy" decoding="async" width="595" height="1057"><h3>Wimpern &amp; Augenbrauen</h3><span class="indicator" aria-hidden="true"></span></summary>
+  <summary><h3>Wimpern &amp; Augenbrauen</h3><span class="indicator" aria-hidden="true"></span></summary>
   <div class="service-panel"><span id="brauen" class="service-anchor" aria-hidden="true"></span>
     <div class="service-editorial">
       <div class="service-story"><p class="service-kicker">Lash &amp; Brow Treatments</p><p>Ausdrucksstarke Augen und perfekt geformte Augenbrauen verleihen deinem Gesicht eine besondere Ausstrahlung. Bei PM Beauty stehen präzise Arbeit, individuelle Ergebnisse und die natürliche Schönheit deiner Augen im Mittelpunkt.</p>
@@ -212,7 +218,7 @@ if (performance.getEntriesByType('navigation')[0]?.type === 'reload') {
     </div>
   </div>
 </details><details id="manikuere">
-  <summary><img src="images/paula-2026-12/naegel-design-480.webp" srcset="images/paula-2026-12/naegel-design-480.webp 480w, images/paula-2026-12/naegel-design-960.webp 960w, images/paula-2026-12/naegel-design-1600.webp 1600w" sizes="80px" alt="Maniküre mit braunem und Schildpatt-Nageldesign" loading="lazy" decoding="async" width="2268" height="4032"><h3>Nägel</h3><span class="indicator" aria-hidden="true"></span></summary>
+  <summary><h3>Nägel</h3><span class="indicator" aria-hidden="true"></span></summary>
   <div class="service-panel">
     <div class="service-editorial">
       <div class="service-story"><p class="service-kicker">Russische Maniküre – Präzision bis ins kleinste Detail</p><p>Die Russische Maniküre ist eine besonders präzise und detailorientierte Technik, bei der die Nagelhaut mithilfe spezieller Fräsertechnik sorgfältig gelöst und überschüssige, abgestorbene Nagelhaut anschließend mit einer speziellen Schere entfernt wird. Dadurch entsteht eine besonders saubere, fein ausgearbeitete Nagelkontur.</p>
@@ -223,7 +229,7 @@ if (performance.getEntriesByType('navigation')[0]?.type === 'reload') {
     </div>
   </div>
 </details><details id="pmu">
-  <summary><img src="images/paula-2026-12/lip-blush-480.webp" srcset="images/paula-2026-12/lip-blush-480.webp 480w, images/paula-2026-12/lip-blush-960.webp 941w" sizes="80px" alt="Lippenpigmentierung – Lip Blush" loading="lazy" decoding="async" width="941" height="1672"><h3>Permanent Make-up</h3><span class="indicator" aria-hidden="true"></span></summary>
+  <summary><h3>Permanent Make-up</h3><span class="indicator" aria-hidden="true"></span></summary>
   <div class="service-panel">
     <div class="service-editorial">
       <div class="service-story"><p class="service-kicker">Natürliche Schönheit, die bleibt</p><p>Permanent Make-up ist eine kosmetische Pigmentiertechnik, bei der hochwertige Farbpigmente gezielt in die oberen Hautschichten eingearbeitet werden. Ziel ist es, natürliche Gesichtszüge sanft zu betonen, Konturen zu definieren und deine individuelle Schönheit zu unterstreichen.</p>
@@ -248,7 +254,7 @@ if (performance.getEntriesByType('navigation')[0]?.type === 'reload') {
     </div>
   </section>
 
-  <!-- Schulungen (Inhalte von Paula, 18.10.2026). Bilder sind vorläufig: Fotos aus dem Studio, die Kursgrafiken kommen später. -->
+  <!-- Schulungen: Inhalte wie bisher; Fotos sind illustrative KI-Motive für die Entwurfsansicht. -->
   <section class="training" id="schulungen" aria-labelledby="training-heading">
     <div class="container">
       <div class="section-head">
@@ -261,7 +267,8 @@ if (performance.getEntriesByType('navigation')[0]?.type === 'reload') {
 
       <div class="courses">
         <article class="course reveal" id="schulung-lashlift">
-          <div class="course-media tint-brown" id="schulung-lashlift-image" style="--tint:.5"><img src="images/lashlift.jpg" alt="Korean Lashlift, Ergebnis aus Paulas Studio" loading="lazy" width="675" height="1200"></div>
+          <div class="course-media course-media-poster" id="schulung-lashlift-image"><img src="images/mockups/schulung-lash-brow-portrait-v1.webp" srcset="images/mockups/schulung-lash-brow-portrait-v1-480.webp 480w, images/mockups/schulung-lash-brow-portrait-v1-960.webp 960w, images/mockups/schulung-lash-brow-portrait-v1.webp 1086w" sizes="(min-width: 1240px) 324px, (min-width: 900px) 28vw, 90vw" alt="Illustratives Schulungs-Stillleben: Augenzeichnung, Lashlift-Pads und zwei Werkzeuge" loading="lazy" decoding="async" width="1086" height="1448"><svg class="course-mark" viewBox="30 -20 1590 950" aria-hidden="true" focusable="false"><use href="#pm10s"/></svg></div>
+          <div class="course-panel">
           <div class="course-heading">
             <div class="badges">
               <span class="badge">1 Schulungstag</span>
@@ -287,10 +294,12 @@ if (performance.getEntriesByType('navigation')[0]?.type === 'reload') {
             </ul>
             <a class="btn btn-brown" href="https://www.instagram.com/pm_beauty___/" target="_blank" rel="noopener">Per DM anfragen <span class="btn-ic" aria-hidden="true"><svg viewBox="0 0 12 12"><path d="M3.5 8.5l5-5M4.5 3.5h4v4" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
           </div>
+          </div>
         </article>
 
         <article class="course reveal" id="schulung-manikuere">
-          <div class="course-media tint-brown" id="schulung-manikuere-image"><img src="images/nails.jpg" alt="Gelnagel aus Paulas Studio" loading="lazy" width="681" height="1200"></div>
+          <div class="course-media course-media-poster" id="schulung-manikuere-image"><img src="images/mockups/schulung-manicure-portrait-v1.webp" srcset="images/mockups/schulung-manicure-portrait-v1-480.webp 480w, images/mockups/schulung-manicure-portrait-v1-960.webp 960w, images/mockups/schulung-manicure-portrait-v1.webp 1060w" sizes="(min-width: 1240px) 324px, (min-width: 900px) 28vw, 90vw" alt="Illustratives Schulungs-Stillleben: fünf Nagelmuster, Formkarte und Maniküre-Werkzeuge" loading="lazy" decoding="async" width="1060" height="1484"><svg class="course-mark" viewBox="30 -20 1590 950" aria-hidden="true" focusable="false"><use href="#pm10s"/></svg></div>
+          <div class="course-panel">
           <div class="course-heading">
             <div class="badges">
               <span class="badge">2 Tage</span>
@@ -316,6 +325,7 @@ if (performance.getEntriesByType('navigation')[0]?.type === 'reload') {
             </ul>
             <a class="btn btn-brown" href="https://www.instagram.com/pm_beauty___/" target="_blank" rel="noopener">Per DM anfragen <span class="btn-ic" aria-hidden="true"><svg viewBox="0 0 12 12"><path d="M3.5 8.5l5-5M4.5 3.5h4v4" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
           </div>
+          </div>
         </article>
       </div>
     </div>
@@ -339,7 +349,7 @@ if (performance.getEntriesByType('navigation')[0]?.type === 'reload') {
           <p>Für Aquafacial, Microneedling oder eine Kombi-Behandlung.</p>
           <a class="btn btn-primary" href="https://buy.stripe.com/PLATZHALTER_100" target="_blank" rel="noopener">Kaufen <span class="btn-ic" aria-hidden="true"><svg viewBox="0 0 12 12"><path d="M3.5 8.5l5-5M4.5 3.5h4v4" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
         </div>
-        <div class="voucher reveal">
+        <div class="voucher voucher-featured reveal">
           <div class="voucher-top"><svg class="voucher-ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="8" width="17" height="4" rx="1" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M5 12v7.5a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V12M12 8v12.5" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/><path d="M12 8C10.6 5 7.2 4.3 7.2 6.3 7.2 7.6 9.4 8 12 8zm0 0c1.4-3 4.8-3.7 4.8-1.7 0 1.3-2.2 1.7-4.8 1.7z" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/></svg></div>
           <div class="amount">150&nbsp;€</div>
           <p>Das große Verwöhn-Budget — bis hin zum Permanent Make-up.</p>
@@ -398,15 +408,15 @@ if (performance.getEntriesByType('navigation')[0]?.type === 'reload') {
   <!-- Kontakt -->
   <section class="contact" id="kontakt" aria-labelledby="contact-heading">
     <!-- Raster am Desktop: Text | Bild | Öffnungszeiten (hoch) / Bild | Kontaktdaten | Öffnungszeiten.
-         Die beiden Raumfotos sind vorläufige Stimmungsbilder, nicht Paulas Studio. -->
+         Empfang und Verpackung sind KI-generierte Visualisierungen, keine Aufnahmen aus Paulas Studio. -->
     <div class="container contact-grid">
       <div class="contact-panel contact-intro">
         <span class="eyebrow">Kontakt</span>
         <h2 id="contact-heading">Besuch mich im Studio.</h2>
         <p class="muted">Termine buchst du am schnellsten direkt online über Beautinda — dort siehst du alle freien Slots in Echtzeit.</p>
       </div>
-      <figure class="contact-figure contact-figure-a tint-brown"><img src="images/studio-glass.jpg" alt="" loading="lazy" width="640" height="640"></figure>
-      <figure class="contact-figure contact-figure-b tint-pink"><img src="images/studio-pink.jpg" alt="" loading="lazy" width="1080" height="810"></figure>
+      <figure class="contact-figure contact-figure-a"><img src="images/mockups/rezeption-wandlogo-direktblitz-v1.webp" alt="Raumkonzept: Empfang mit PM-Monogramm an der Wand" loading="lazy" decoding="async" width="1024" height="1536" style="object-position:50% 30%"></figure>
+      <figure class="contact-figure contact-figure-b"><img src="images/mockups/papierverpackung-direktblitz-logo-v3.webp" alt="Visualisierung: Papiertüte mit PM-Monogramm und pinkem Logo-Anhänger" loading="lazy" decoding="async" width="1536" height="1024" style="object-position:50% 50%"></figure>
       <div class="contact-panel contact-facts">
         <ul class="facts contact-list">
           <li class="fact fact-address"><span>Adresse</span><span><a href="https://www.google.com/maps/search/?api=1&amp;query=Sternstr.%2017%2C%2080538%20M%C3%BCnchen" target="_blank" rel="noopener">Sternstr. 17,<br>80538 München ↗</a></span></li>
@@ -437,7 +447,7 @@ if (performance.getEntriesByType('navigation')[0]?.type === 'reload') {
 
 <footer class="site-footer">
   <div class="container footer-inner">
-    <a class="brand" href="#top" aria-label="PM Beauty — zum Seitenanfang"><svg viewBox="30 -20 1590 950" fill="currentColor" aria-hidden="true" focusable="false"><use href="#pm10"/></svg></a>
+    <a class="brand" href="#top" aria-label="PM Beauty — zum Seitenanfang"><span class="brand-text">PM BEAUTY</span></a>
     <div class="footer-links">
       <a href="impressum.html">Impressum</a>
       <a href="datenschutz.html">Datenschutz</a>
@@ -447,7 +457,9 @@ if (performance.getEntriesByType('navigation')[0]?.type === 'reload') {
   </div>
 </footer>
 
+<script src="js/service-variant.js?v=16"></script>
+<script src="js/service-tuner.js?v=4"></script>
 <script src="js/main.js?v=41"></script>
-<script src="js/frame-draw.js?v=1"></script>
+<script src="js/logo-write.js?v=5"></script>
 </body>
 </html>

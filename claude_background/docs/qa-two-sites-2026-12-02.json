@@ -1,0 +1,472 @@
+{
+  "date": "2026-12-02",
+  "activeSites": {
+    "official": "/",
+    "course": "/v2/"
+  },
+  "archived": "/v1/ HTML routes redirect to official site; assets retained for compatibility",
+  "browserConfigurations": [
+    {
+      "engine": "chromium",
+      "path": "/",
+      "width": 375,
+      "errors": [],
+      "missing": [],
+      "frames": [
+        {
+          "source": "images/mockups/schulung-lash-brow-portrait-v1.webp",
+          "native": [
+            337,
+            450
+          ],
+          "frame": [
+            333,
+            401.25
+          ]
+        },
+        {
+          "source": "images/mockups/schulung-manicure-portrait-v1.webp",
+          "native": [
+            337,
+            472
+          ],
+          "frame": [
+            333,
+            401.25
+          ]
+        }
+      ]
+    },
+    {
+      "engine": "chromium",
+      "path": "/",
+      "width": 900,
+      "errors": [],
+      "missing": [],
+      "frames": [
+        {
+          "source": "images/mockups/schulung-lash-brow-portrait-v1.webp",
+          "native": [
+            251,
+            336
+          ],
+          "frame": [
+            228.484375,
+            485.78125
+          ]
+        },
+        {
+          "source": "images/mockups/schulung-manicure-portrait-v1.webp",
+          "native": [
+            251,
+            352
+          ],
+          "frame": [
+            228.484375,
+            560.21875
+          ]
+        }
+      ]
+    },
+    {
+      "engine": "chromium",
+      "path": "/",
+      "width": 1440,
+      "errors": [],
+      "missing": [],
+      "frames": [
+        {
+          "source": "images/mockups/schulung-lash-brow-portrait-v1.webp",
+          "native": [
+            324,
+            432
+          ],
+          "frame": [
+            323.671875,
+            428.328125
+          ]
+        },
+        {
+          "source": "images/mockups/schulung-manicure-portrait-v1.webp",
+          "native": [
+            324,
+            453
+          ],
+          "frame": [
+            323.671875,
+            453.140625
+          ]
+        }
+      ]
+    },
+    {
+      "engine": "chromium",
+      "path": "/v2/",
+      "width": 375,
+      "errors": [],
+      "missing": [],
+      "frames": [
+        {
+          "source": "images/mockups/schulung-lash-brow-form-v3.webp",
+          "native": [
+            1024,
+            1536
+          ],
+          "frame": [
+            335,
+            418.75
+          ]
+        },
+        {
+          "source": "images/mockups/schulung-manicure-form-v3.webp",
+          "native": [
+            916,
+            1718
+          ],
+          "frame": [
+            335,
+            418.75
+          ]
+        }
+      ]
+    },
+    {
+      "engine": "chromium",
+      "path": "/v2/",
+      "width": 900,
+      "errors": [],
+      "missing": [],
+      "frames": [
+        {
+          "source": "images/mockups/schulung-lash-brow-form-v3.webp",
+          "native": [
+            1024,
+            1536
+          ],
+          "frame": [
+            168.703125,
+            381.578125
+          ]
+        },
+        {
+          "source": "images/mockups/schulung-manicure-form-v3.webp",
+          "native": [
+            916,
+            1718
+          ],
+          "frame": [
+            168.703125,
+            381.578125
+          ]
+        }
+      ]
+    },
+    {
+      "engine": "chromium",
+      "path": "/v2/",
+      "width": 1440,
+      "errors": [],
+      "missing": [],
+      "frames": [
+        {
+          "source": "images/mockups/schulung-lash-brow-form-v3.webp",
+          "native": [
+            1024,
+            1536
+          ],
+          "frame": [
+            273.703125,
+            514.5625
+          ]
+        },
+        {
+          "source": "images/mockups/schulung-manicure-form-v3.webp",
+          "native": [
+            916,
+            1718
+          ],
+          "frame": [
+            273.703125,
+            514.5625
+          ]
+        }
+      ]
+    },
+    {
+      "engine": "webkit",
+      "path": "/",
+      "width": 375,
+      "errors": [],
+      "missing": [],
+      "frames": [
+        {
+          "source": "images/mockups/schulung-lash-brow-portrait-v1.webp",
+          "native": [
+            337,
+            450
+          ],
+          "frame": [
+            333,
+            401.25
+          ]
+        },
+        {
+          "source": "images/mockups/schulung-manicure-portrait-v1.webp",
+          "native": [
+            337,
+            472
+          ],
+          "frame": [
+            333,
+            401.25
+          ]
+        }
+      ]
+    },
+    {
+      "engine": "webkit",
+      "path": "/",
+      "width": 900,
+      "errors": [],
+      "missing": [],
+      "frames": [
+        {
+          "source": "images/mockups/schulung-lash-brow-portrait-v1.webp",
+          "native": [
+            251,
+            336
+          ],
+          "frame": [
+            228.484375,
+            485.71875
+          ]
+        },
+        {
+          "source": "images/mockups/schulung-manicure-portrait-v1.webp",
+          "native": [
+            251,
+            352
+          ],
+          "frame": [
+            228.484375,
+            560.15625
+          ]
+        }
+      ]
+    },
+    {
+      "engine": "webkit",
+      "path": "/",
+      "width": 1440,
+      "errors": [],
+      "missing": [],
+      "frames": [
+        {
+          "source": "images/mockups/schulung-lash-brow-portrait-v1.webp",
+          "native": [
+            324,
+            432
+          ],
+          "frame": [
+            323.671875,
+            428.28125
+          ]
+        },
+        {
+          "source": "images/mockups/schulung-manicure-portrait-v1.webp",
+          "native": [
+            324,
+            453
+          ],
+          "frame": [
+            323.671875,
+            453.09375
+          ]
+        }
+      ]
+    },
+    {
+      "engine": "webkit",
+      "path": "/v2/",
+      "width": 375,
+      "errors": [],
+      "missing": [],
+      "frames": [
+        {
+          "source": "images/mockups/schulung-lash-brow-form-v3.webp",
+          "native": [
+            1024,
+            1536
+          ],
+          "frame": [
+            335,
+            418.75
+          ]
+        },
+        {
+          "source": "images/mockups/schulung-manicure-form-v3.webp",
+          "native": [
+            916,
+            1718
+          ],
+          "frame": [
+            335,
+            418.75
+          ]
+        }
+      ]
+    },
+    {
+      "engine": "webkit",
+      "path": "/v2/",
+      "width": 900,
+      "errors": [],
+      "missing": [],
+      "frames": [
+        {
+          "source": "images/mockups/schulung-lash-brow-form-v3.webp",
+          "native": [
+            1024,
+            1536
+          ],
+          "frame": [
+            168.703125,
+            381.5
+          ]
+        },
+        {
+          "source": "images/mockups/schulung-manicure-form-v3.webp",
+          "native": [
+            916,
+            1718
+          ],
+          "frame": [
+            168.703125,
+            381.5
+          ]
+        }
+      ]
+    },
+    {
+      "engine": "webkit",
+      "path": "/v2/",
+      "width": 1440,
+      "errors": [],
+      "missing": [],
+      "frames": [
+        {
+          "source": "images/mockups/schulung-lash-brow-form-v3.webp",
+          "native": [
+            1024,
+            1536
+          ],
+          "frame": [
+            273.703125,
+            514.5625
+          ]
+        },
+        {
+          "source": "images/mockups/schulung-manicure-form-v3.webp",
+          "native": [
+            916,
+            1718
+          ],
+          "frame": [
+            273.703125,
+            514.5625
+          ]
+        }
+      ]
+    }
+  ],
+  "newTrainingAssets": [
+    {
+      "name": "schulung-lash-brow-wide-v1",
+      "width": 1448,
+      "height": 1086,
+      "ratio": 1.3333333333333333,
+      "roots": [],
+      "usage": "generated archive alternative; not referenced by active sites"
+    },
+    {
+      "name": "schulung-manicure-wide-v1",
+      "width": 1355,
+      "height": 1161,
+      "ratio": 1.1670973298880276,
+      "roots": [],
+      "usage": "generated archive alternative; not referenced by active sites"
+    },
+    {
+      "name": "schulung-lash-brow-portrait-v1",
+      "width": 1086,
+      "height": 1448,
+      "ratio": 0.75,
+      "roots": [
+        "Paula's website",
+        "Ammers website v1"
+      ]
+    },
+    {
+      "name": "schulung-manicure-portrait-v1",
+      "width": 1060,
+      "height": 1484,
+      "ratio": 0.7142857142857143,
+      "roots": [
+        "Paula's website",
+        "Ammers website v1"
+      ]
+    }
+  ],
+  "selectedTrainingAssets": [
+    "schulung-lash-brow-portrait-v1",
+    "schulung-manicure-portrait-v1"
+  ],
+  "checks": {
+    "noCategoryTitleThumbnails": true,
+    "noAnimatedContourRendererOnOfficial": true,
+    "italianaOnOfficial": true,
+    "footerWordmarkBothActiveSites": true,
+    "physicalPhoneTested": false
+  },
+  "deploymentBuild": {
+    "localReferencesChecked": 228,
+    "missing": [],
+    "legacyRedirects": {
+      "v1/index.html": "/",
+      "v1/styleguide.html": "/styleguide.html",
+      "index-experimentell.html": "/",
+      "1/index.html": "/v2/",
+      "font-gambarino.html": "/",
+      "v2/font-melodrama.html": "/v2/"
+    },
+    "actualWorkflowBuildPassed": true
+  },
+  "originalHeroSHA256": "860c057b469881b1ae7016af0f171070442a74c479fa017d29679f180beb4625",
+  "finalHeadChecks": [
+    {
+      "route": "/",
+      "status": 200,
+      "location": null
+    },
+    {
+      "route": "/v2/",
+      "status": 200,
+      "location": null
+    },
+    {
+      "route": "/v1/?review=1",
+      "status": 302,
+      "location": "/?review=1"
+    },
+    {
+      "route": "/v1/styleguide.html",
+      "status": 302,
+      "location": "/styleguide.html"
+    },
+    {
+      "route": "/1/",
+      "status": 302,
+      "location": "/v2/"
+    }
+  ]
+}

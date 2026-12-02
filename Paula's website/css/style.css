@@ -8,7 +8,7 @@
   --pink-text:32; --pink-button:47; --pink-opacity:100; --pink-border:17.6;
   --hero-wall:#A39588;              /* Wandton des Hero-Fotos */
 
-  --font-display:"Gambarino","Lora",Georgia,serif;
+  --font-display:"Italiana","Instrument Sans",system-ui,sans-serif;
   --font-sans:"Instrument Sans",system-ui,-apple-system,sans-serif;
   --font-mono:"Space Mono",ui-monospace,monospace;
 
@@ -551,8 +551,8 @@ body.menu-open{overflow:hidden}
   .reveal{opacity:1;transform:none}
 }
 
-/* Gambarino shapes the display hierarchy; body text and controls stay sans. */
-h1,h2,h3,.hero h1,.legal h1,.award-text strong,.voucher .amount,.rating-badge .score{
+/* Italiana shapes headings and large numbers; body text and controls use Instrument Sans. */
+h1,h2,h3,h4,h5,h6,.hero h1,.legal h1,.award-text strong,.voucher .amount,.rating-badge .score{
   font-family:var(--font-display);font-weight:400;font-synthesis:none;letter-spacing:-.02em;
 }
 .hero h1{line-height:1.14}
@@ -617,6 +617,7 @@ h1,h2,h3,.hero h1,.legal h1,.award-text strong,.voucher .amount,.rating-badge .s
 .hours-note{margin-top:var(--space-4);font-size:.85rem;line-height:1.6;color:var(--color-on-surface-muted)}
 
 /* Paulas Inhaltsupdate, 02.12.2026: unverändertes Hero-Original, separate Ergänzung. */
+.site-header .brand-text,.mobile-menu-head .brand-text{font-size:1.28rem;letter-spacing:.14em;line-height:1.2}
 .hero-supplied .hero-media{padding-top:var(--header-h)}
 .hero-supplied .hero-media img{width:100%;height:auto;aspect-ratio:1086/1448;object-fit:contain;object-position:center;mask-image:none;filter:none}
 .hero-supplied .hero-content{margin-top:0;padding-top:var(--space-6);padding-bottom:var(--space-6)}
@@ -629,7 +630,6 @@ h1,h2,h3,.hero h1,.legal h1,.award-text strong,.voucher .amount,.rating-badge .s
 .awards-editorial .award-text strong{font-size:clamp(1.7rem,5vw,2.4rem)}
 .awards-editorial .award-text span{font-size:.72rem;letter-spacing:0;text-transform:none}
 .accordion-editorial summary{gap:16px;padding:14px 18px}
-.accordion-editorial summary>img{width:62px;height:76px;flex-shrink:0;object-fit:cover;border-radius:10px}
 .accordion-editorial summary h3{flex:1;margin:0;font-size:clamp(1.3rem,3.8vw,1.9rem);line-height:1.2;overflow-wrap:normal;hyphens:manual}
 .accordion-editorial summary .indicator{flex-shrink:0}
 .service-anchor{display:block;scroll-margin-top:96px}
@@ -653,6 +653,7 @@ h1,h2,h3,.hero h1,.legal h1,.award-text strong,.voucher .amount,.rating-badge .s
  .hero-supplied .hero-actions .btn{padding-inline:20px}
 }
 @media(min-width:900px){
+ .site-header .brand-text{font-size:1.45rem}
  .hero-supplied{min-height:clamp(680px,90vh,900px)}
  .hero-supplied .hero-media{display:flex;align-items:stretch;padding-top:0}
  .hero-supplied .hero-media::before{content:"";flex:1;min-width:0;
@@ -666,7 +667,6 @@ h1,h2,h3,.hero h1,.legal h1,.award-text strong,.voucher .amount,.rating-badge .s
  .hero-supplied h1{font-size:clamp(2.4rem,5vw,4.4rem)}
  .awards-editorial .award{min-height:132px;padding:28px 20px}
  .accordion-editorial summary{padding:18px 28px;gap:24px}
- .accordion-editorial summary>img{width:78px;height:92px}
  .service-editorial{grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(28px,4vw,60px);padding:16px 30px 36px}
  .service-photos{grid-row:auto;position:sticky;top:96px}
  .service-photos-1{max-width:none}
@@ -676,3 +676,5 @@ h1,h2,h3,.hero h1,.legal h1,.award-text strong,.voucher .amount,.rating-badge .s
 /* Explicit dismissal wins over pointer hover until the pointer leaves the menu. */
 .nav-dd.is-dismissed .nav-dd-panel{opacity:0;visibility:hidden;transform:translateY(-6px);pointer-events:none}
 .nav-dd.is-dismissed .chev{transform:none}
+
+.site-footer .brand-text{font-family:"Italiana",var(--font-sans);font-size:1.28rem;font-weight:400;letter-spacing:.14em;line-height:1.2}

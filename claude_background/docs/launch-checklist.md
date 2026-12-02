@@ -1,5 +1,7 @@
 # PM Beauty: Veröffentlichung · 02.12.2026
 
+Aktuell nach Lucas’ späterer Entscheidung: **zwei aktive Fassungen**, offizielle Hauptseite unter `/` (v1-Look ohne animierte Konturen, mit Paulas Inhalten) und Ammers Kursversion unter `/v2/`. V1 ist Quellenarchiv; alte HTML-Links leiten auf die Hauptseite um. Neuester Prüfbericht: [qa-two-sites-2026-12-02.json](qa-two-sites-2026-12-02.json). Die Dreifach-Prüfung unten dokumentiert den vorangegangenen Stand.
+
 Statische HTML/CSS/JavaScript-Website auf GitHub Pages mit bestehender Domain paula-maher.de. Kein Backend, kein eigenes Kundenkonto und keine neue Hosting-Einrichtung erforderlich. 🤖 = Agent · 🧑 = Lucas/Paula · 🤝 = gemeinsam. Restdauer nach Paulas Antworten: ungefähr 15–25 Minuten.
 
 - [x] 🤝 **Offizielle Fassung festlegen, 1 Minute.** Lucas: Die aktuelle Hauptwebsite unter `/` bleibt offiziell; die neuen Inhalte werden auch dort eingearbeitet und v1 aktualisiert. V2 bleibt die Kursfassung. **Erkennbar daran:** Das bestehende Pages-Deployment liefert weiterhin `/`, `/v1/` und `/v2/` aus.

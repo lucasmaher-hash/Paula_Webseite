@@ -604,3 +604,5 @@ h1,h2,h3,.hero h1,.legal h1,.award-text strong,.voucher .amount,.rating-badge .s
 /* Explicit dismissal wins over pointer hover until the pointer leaves the menu. */
 .nav-dd.is-dismissed .nav-dd-panel{opacity:0;visibility:hidden;transform:translateY(-6px);pointer-events:none}
 .nav-dd.is-dismissed .chev{transform:none}
+
+.site-footer .brand-text{font-family:"Italiana",var(--font-sans);font-size:1.28rem;font-weight:400;letter-spacing:.14em;line-height:1.2}

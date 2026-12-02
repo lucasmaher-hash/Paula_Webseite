@@ -1,3 +1,9 @@
+# Aktueller Betriebsstand · 02.12.2026
+
+Lucas möchte nur noch zwei aktive Fassungen: `Paula's website/` unter `/` (aus v1 übernommen, mit Paulas Änderungen, Italiana, PM-BEAUTY-Schriftzug oben/unten, ohne animierte Konturen) und `Ammers website v2/` unter `/v2/` (Kursfassung mit Fließhintergrund/schrägen Frames). V1 bleibt Quellenarchiv; alte HTML-Adressen leiten zur Hauptseite um. Schulungsmotive der Hauptseite sind neue Hochformat-Stillleben im v2-Stil, das echte PM-Monogramm liegt dort separat als SVG. Keine Behandlungs-Miniaturen neben den Titeln; Bilder bleiben im geöffneten Panel. Das gelieferte Hero-JPEG ist unverändert. Kontaktdaten und vollständige Behandlungstexte von Paula stehen in `paula-input-2026-12-02.txt` / PRD. E-Mail und Unternehmens-/Steuerangaben noch bei Paula erfragen (in Obsidian gemerkt).
+
+Die folgenden älteren Einträge sind Verlauf, nicht die aktuelle Versionsstruktur.
+
 # Übergabe: PM Beauty Website (Stand 28.10.2026)
 
 **Ordner ab 10.11.2026 (Claude, Lucas' Vorgabe):** Drei getrennte, vollständige Websites: `Paula's website/` (echte Studio-Seite, live `/`, nicht anfassen), `Ammers website v1/` (früher `index-experimentell.html`, live `/v1/`, abgeschlossen), `Ammers website v2/` (früher `/1/`, live `/v2/`, einzige Arbeitsfassung). Regler auf v2 seit 10.11.2026 abends entfernt, Lucas' Werte fest in `js/service-variant.js` (Braun Standard, `?bg=pink`). Kein Erzeugen mehr aus einer gemeinsamen Quelle (`build-variants.py` gelöscht); alte Adressen leiten weiter. Lokal: `python3 claude_background/scripts/serve.py`. Ältere Pfadangaben `website/…` unten beziehen sich auf den Stand davor.

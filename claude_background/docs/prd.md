@@ -14,7 +14,7 @@ Quelle: `paula-input-2026-12-02.txt` (vollständiger von Lucas bereitgestellter 
 - Von Paula markiertes erstes Bild: Porträt mit Hand am Kinn (`WhatsApp Image 2026-12-01 at 10.59.32.jpeg`), unverändert zu verwenden. Die zehn Bildquellen stehen in `../branding/assets/photos/paula-2026-12-02/sources.json`. Noch keine neuen Studiofotos.
 - Bereits belegte Bewertungszitate werden beibehalten; keine neuen Zitate oder Bewertungsdaten erfunden.
 
-Lucas’ anschließende Entscheidung: Die aktuelle Hauptwebsite bleibt offiziell; die neuen Inhalte werden auch dort eingearbeitet und v1 aktualisiert. V2 behält seinen bisherigen Inhalts-/Gestaltungsstand, wird aber technisch geprüft. Die folgenden älteren Abschnitte dokumentieren den bisherigen Stand.
+Lucas’ anschließende Entscheidung: Die aktuelle Hauptwebsite bleibt offiziell; die neuen Inhalte werden auch dort eingearbeitet und v1 aktualisiert. V2 bleibt die getrennte Kursfassung. Nach Lucas’ weiterer Entscheidung gibt es nur noch zwei aktive Websites: die offizielle Hauptseite übernimmt den v1-Look ohne animierte Konturen; V1 wird Quellenarchiv mit Weiterleitungen. Footer beider aktiven Seiten: PM BEAUTY. Die folgenden älteren Abschnitte dokumentieren den bisherigen Stand.
 
 ## Overview
 
