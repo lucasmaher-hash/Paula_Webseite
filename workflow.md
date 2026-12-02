@@ -13,6 +13,7 @@ Nachträglich zusammengefasst am 31.10.2026 aus dem Logbuch unten, damit die Web
 - 27.10.: Briefing ausgefüllt (Claude), danach von Lucas und Codex überarbeitet; experimentelle Basis neben die Hauptseite gestellt.
 - 28.10.: Codex mit Bildgenerierung liefert Porträts und Schulungsmotive; 3D-Panels für alle Leistungen in der Vorschau.
 - 31.10.: Kurs- und Projektordner zusammengeführt, `design.md`, `seitenplan.md` und Briefing-Bereinigung (Claude).
+- 02.12.: Auf Lucas’ Wunsch v1 auf Italiana Regular für Überschriften und große Zahlen umgestellt (Codex); v1-Styleguide nachgeführt.
 
 **Was die KI getan hat und was ich:** Code, Bildvarianten und Messungen kamen von Claude und Codex. Entschieden haben Lucas (Logo, Farben, was wieder entfernt wird) und Paula (Inhalte, keine Preise). Fakten über das Studio kommen nur von Paula.
 
@@ -1236,3 +1237,8 @@ Der nachträglich formulierte Logo-Prompt mit Bewertungskriterien steht in `bran
 - Versucht: Lucas findet den Styleguide zu voll („no clutter“) und will das Markenprofil im gleichen Look.
 - Funktioniert: Styleguide auf das Nötige gekürzt (Ammers Pflichtteile bleiben: Marke, Prinzip, Moodboard, Logo, Farben mit Bedeutung und Harmonie, Schrift, Bewegung, Anwendung, dazu Komponenten und Sprache). Entfernt: Abschnitte „Abstände & Radien“ und „Bildsprache“ (doppelte Fotos), Badges, Prinzip-Liste, Moodboard-Beschriftungen, Logo-Größen und Erklärtext, Schrift-Zeilen H2/H3, Labels/Badges und Hover-Linie bei den Komponenten, Header-Karte und Zeitentabelle bei Bewegung, Handy-Vorschau und Beschreibungen bei Anwendung; alle Intros auf einen Satz. Regler für Logo-Stärke und Schreibanimation verborgen (Skript braucht sie). Markenprofil neu im v2-Look: Fließhintergrund, fast weiße Flächen, die drei Werte als Reveal-Panels, Texte gekürzt, Fakten unverändert. Beide Seiten bei 1440 und 390 px geprüft: keine Konsolenfehler, kein seitliches Scrollen, Hover funktioniert.
 - Nicht funktioniert / offen: Echtes Handy nicht geprüft. Gestalterische Freigabe durch Lucas offen.
+
+### Codex, 02.12.2026: Italiana für die Überschriften von v1
+- Versucht: Lucas’ Ausschnitt „PM BEAUTY“ mit Italiana und Gambarino im Browser verglichen; Italiana nach seiner Bestätigung für alle Überschriften und großen Zahlen von v1 eingesetzt. Lokale Schriftdatei genutzt, unnötige Fontshare-Einbindung entfernt, v1-Styleguide und Dokumentation angepasst.
+- Funktioniert: Gemeinsame Display-Variable auf Italiana Regular 400 umgestellt, Cache-Version auf 74 erhöht; Instrument Sans und Space Mono behalten ihre Rollen. In Chrome bei 375 und 1440 px geprüft: 22 Überschriften/Zahlen in Italiana 400, tatsächliche lokale Schrift für das Hero per Browser-Fontprüfung bestätigt, keine Lade-/JS-Fehler, kein seitliches Scrollen, Akkordeon und Buchungslink funktionieren. Hero- und Behandlungs-Screenshots angesehen; auch die Überschriften von Styleguide, Markenprofil und Rechtstexten geprüft. Referenz aus design-examples: 03-setio-dashboard (Typohierarchie); die bestehende PM-Gestaltung bleibt maßgeblich.
+- Nicht funktioniert / offen: Echtes Handy nicht geprüft. Nur die von Lucas gewünschte Abweichung vom bisherigen Designplan: Italiana statt Gambarino in v1; Größen, Laufweiten und Farben bleiben bestehen. Die alten ausdrücklich benannten Schriftvergleichsseiten behalten ihre jeweilige Vergleichsschrift.

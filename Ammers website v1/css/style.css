@@ -8,7 +8,7 @@
   --pink-text:32; --pink-button:47; --pink-opacity:100; --pink-border:17.6;
   --hero-wall:#A39588;              /* Wandton des Hero-Fotos */
 
-  --font-display:"Gambarino","Lora",Georgia,serif;
+  --font-display:"Italiana","Instrument Sans",system-ui,sans-serif;
   --font-sans:"Instrument Sans",system-ui,-apple-system,sans-serif;
   --font-mono:"Space Mono",ui-monospace,monospace;
 
@@ -551,8 +551,8 @@ body.menu-open{overflow:hidden}
   .reveal{opacity:1;transform:none}
 }
 
-/* Gambarino shapes the display hierarchy; body text and controls stay sans. */
-h1,h2,h3,.hero h1,.legal h1,.award-text strong,.voucher .amount,.rating-badge .score{
+/* Italiana shapes headings and large numbers; body text and controls use Instrument Sans. */
+h1,h2,h3,h4,h5,h6,.hero h1,.legal h1,.award-text strong,.voucher .amount,.rating-badge .score{
   font-family:var(--font-display);font-weight:400;font-synthesis:none;letter-spacing:-.02em;
 }
 .hero h1{line-height:1.14}

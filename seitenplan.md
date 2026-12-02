@@ -52,3 +52,7 @@ Eyebrow-Label · Akkordeon-Zeile · Pillen-Button (Hauptbutton braun, Zweitbutto
 - Gutschein-Kaufweg: echte Stripe-Links von Paula oder ein Anfrageweg (z. B. Instagram-Nachricht).
 - Impressum und Datenschutz: offene Felder, Angaben von Paula nötig.
 - Test auf echtem Handy, Zielgruppenannahmen von Paula bestätigen lassen.
+
+## Typografie v1, 02.12.2026
+
+`Ammers website v1/`: Überschriften und große Zahlen in Italiana Regular 400, gemäß dem von Lucas bestätigten Schriftbeispiel. Reihenfolge, Komponenten und Buchungswege bleiben wie beschrieben. Details in `kurs/Marke/design.md`, Abschnitt „v1-Typografie“.
