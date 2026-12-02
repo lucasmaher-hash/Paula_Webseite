@@ -1883,12 +1883,13 @@
       200
     ],
     "beautindaBookingHttpStatus": 200,
-    "newDeployment": "Prepared for main push; publication of this revision is not verified by this report.",
+    "newDeployment": "Runtime revision dba92f4 pushed to main; automatic Pages deployment triggered. Publication completion was not waited on.",
     "openItems": [
       "Public contact email from Paula",
       "Correct company/tax details and applicability of remaining template sections",
       "Final test on a physical iPhone"
-    ]
+    ],
+    "runtimeCommit": "dba92f4"
   },
   "summary": {
     "mainConfigurations": 15,
