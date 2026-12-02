@@ -4,8 +4,8 @@ Start from the repo root: python3 claude_background/scripts/serve.py  (port 8080
   /index-experimentell.html and /1/ redirect like on the live site."""
 import http.server, pathlib, posixpath, urllib.parse
 repo = pathlib.Path(__file__).resolve().parents[2]
-# V1 is an asset compatibility namespace only; every old HTML entry redirects below.
-SITES = {'/v2/': repo / 'Ammers website v2', '/v1/': repo / 'Ammers website v1'}
+# Only the two retained source folders are served.
+SITES = {'/v2/': repo / 'Ammers website v2'}
 PAULA = repo / "Paula's website"
 REDIRECTS = {'/index-experimentell.html': '/', '/font-gambarino.html': '/', '/font-melodrama.html': '/', '/v2/font-gambarino.html': '/v2/', '/v2/font-melodrama.html': '/v2/', '/1': '/v2/', '/1/': '/v2/', '/1/index.html': '/v2/', '/v1': '/', '/v2': '/v2/'}
 class Handler(http.server.SimpleHTTPRequestHandler):

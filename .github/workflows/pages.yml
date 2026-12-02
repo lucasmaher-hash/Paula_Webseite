@@ -21,7 +21,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/configure-pages@v5
       - name: Zwei aktive Websites zusammenstellen
-        # / = aktuelle Studio-Website, /v2/ = Ammers Kursversion. V1 ist nur noch Quellenarchiv.
+        # / = aktuelle Studio-Website, /v2/ = Ammers Kursversion. V1 ist gelöscht; alte HTML-Adressen leiten nur weiter.
         # Alte Adressen /index-experimentell.html und /1/ leiten weiter.
         run: |
           mkdir _site
@@ -30,12 +30,8 @@ jobs:
           cp workflow.md briefing.md _site/branding/
           cp -R "Ammers website v2" _site/v2
           redirect() { mkdir -p "$(dirname "$1")"; printf '<!DOCTYPE html><meta charset="utf-8"><meta name="robots" content="noindex"><meta http-equiv="refresh" content="0;url=%s"><link rel="canonical" href="%s"><script>location.replace("%s"+location.search+location.hash)</script><a href="%s">Weiter</a>\n' "$2" "$2" "$2" "$2" > "$1"; }
-          # Old v1 pages redirect to the official site; assets stay available for cached links.
-          mkdir -p _site/v1
-          for folder in css js fonts images; do cp -R "Ammers website v1/$folder" "_site/v1/$folder"; done
-          cp "Ammers website v1/favicon.svg" "Ammers website v1/favicon-32.png" "Ammers website v1/apple-touch-icon.png" _site/v1/
-          for page in "Ammers website v1/"*.html; do
-            name="$(basename "$page")"
+          # Redirect documents contain no archived v1 site or assets.
+          for name in index.html styleguide.html markenprofil.html impressum.html datenschutz.html font-gambarino.html font-melodrama.html; do
             target="/$name"
             case "$name" in index.html|font-gambarino.html|font-melodrama.html) target=/ ;; esac
             redirect "_site/v1/$name" "$target"

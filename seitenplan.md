@@ -78,3 +78,5 @@ Die übrige Abschnittsreihenfolge bleibt bestehen. Nach Lucas’ anschließender
 Ältere Versionsvergleiche und Fünfer-Kategorien oben sind historisch. Die vorhandene Abschnittsreihenfolge bleibt erhalten.
 
 02.12.2026, Abstandsfeinschliff Hauptwebsite: Behandlungen unten 48 px, direkt folgende Schulungen oben 72 px; gemeinsamer Buchungsbutton bleibt unter den vier Kategorien.
+
+02.12.2026, endgültige Bereinigung auf Lucas’ Wunsch: `Ammers website v1/` vollständig gelöscht, kein Quellenarchiv im Projekt mehr. Nur Paula und V2 bleiben als Website-Ordner. V1-HTML-Weiterleitungen werden ohne V1-Quelldateien erzeugt.
