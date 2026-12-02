@@ -60,7 +60,7 @@ Eyebrow-Label · Akkordeon-Zeile · Pillen-Button (Hauptbutton braun, Zweitbutto
 ## Inhaltsupdate v1, 02.12.2026
 
 Nur `Ammers website v1/`, nach Paulas Text und Lucas’ Chat-Screenshots:
-- Header: Schriftzug PM BEAUTY; Hero: „The art of skin & beauty.“ mit unverändertem Paula-Porträt und drei Aktionen (Buchung, Schulungen, Instagram).
+- Header: Schriftzug PM BEAUTY; Hero: „The art of skin & beauty.“ mit unverändertem Paula-Porträt und drei Aktionen (Schulungen, Buchung, Instagram; Buchung mittig, alle drei braun).
 - Nachweise: zwei längliche Kacheln, über 50 5-Sterne-Bewertungen und fünf Jahre Erfahrung. Weiterbildungs-Kachel und zusätzliche Erfahrungszeile im Studio entfallen.
 - Galerie und Über-mich-Foto mit den neuen Vorlagen besetzt; noch fehlende Studio-/Schulungsbilder bleiben wie bisher.
 - Behandlungen: Gesichtsbehandlungen → Wimpern & Augenbrauen → Nägel → Permanent Make-up. Vier aufklappbare Texte mit Bildern, ein gemeinsamer Buchungsbutton darunter. Keine Behandlungspreise.
