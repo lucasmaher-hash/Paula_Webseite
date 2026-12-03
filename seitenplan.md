@@ -80,3 +80,7 @@ Die übrige Abschnittsreihenfolge bleibt bestehen. Nach Lucas’ anschließender
 02.12.2026, Abstandsfeinschliff Hauptwebsite: Behandlungen unten 48 px, direkt folgende Schulungen oben 72 px; gemeinsamer Buchungsbutton bleibt unter den vier Kategorien.
 
 02.12.2026, endgültige Bereinigung auf Lucas’ Wunsch: `Ammers website v1/` vollständig gelöscht, kein Quellenarchiv im Projekt mehr. Nur Paula und V2 bleiben als Website-Ordner. V1-HTML-Weiterleitungen werden ohne V1-Quelldateien erzeugt.
+
+## V2-Inhaltsabgleich, 03.12.2026
+
+Die bisherige V2-Abschnittsreihenfolge und Rahmen-Komposition bleiben. Übernommen werden Italiana, Hero mit unverändertem Originalfoto und separater Ergänzung, aktuelle Texte und drei Hero-Buttons, zwei Nachweise statt der Weiterbildungskachel, acht echte Galerie-Fotos, neues Über-mich-Foto, Sternstr. 17/Telefon/Schulungszeiten, aktuelle Behandlungsnamen in drei Ovalen und der gemeinsame Buchungsbutton darunter. Rechtsseiten und Styleguide führen dieselben Fakten. Die langen Behandlungserläuterungen bleiben auf der offiziellen Seite; in V2 bleibt die kompakte Auswahl.

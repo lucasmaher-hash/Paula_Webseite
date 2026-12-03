@@ -109,17 +109,17 @@ window.pmFlip = function (list) {
   var section = document.querySelector('#behandlungen');
   var accordion = section && section.querySelector('.accordion');
   if (!accordion) return;
-  var booking = section.querySelector('.section-head .btn') || document.querySelector('.fab[href*="beautinda"]');   // the head button may be gone; the booking FAB has the same link
+  var booking = section.querySelector('.services-booking .btn') || document.querySelector('.fab[href*="beautinda"]');   // the head button may be gone; the booking FAB has the same link
   var url = booking ? booking.href : '#kontakt';
   var all = {};
   accordion.querySelectorAll('details').forEach(function (d) {
     all[d.id] = Array.from(d.querySelectorAll('.service-list .name')).map(function (n) { return n.textContent.trim(); });
   });
-  // Six real service names per oval (sample), shortened for display only.
+  // Compact selection from Paula's current treatments, retaining the three course-version ovals.
   var groups = [
-    {id:'manikuere', anchors:[], title:'Maniküre', pick:[['manikuere',4],['manikuere',2],['manikuere',0],['manikuere',5],['manikuere',7],['manikuere',11]]},
-    {id:'wimpern', anchors:['brauen'], title:'Wimpern & Brauen', pick:[['wimpern',0],['wimpern',1],['wimpern',3],['wimpern',4],['brauen',1],['brauen',2]]},
-    {id:'gesicht', anchors:['pmu'], title:'Haut & Permanent Make-up', pick:[['pmu',0],['pmu',1],['pmu',2],['gesicht',1],['gesicht',6],['gesicht',5]]}
+    {id:'manikuere', anchors:[], title:'Nägel & Maniküre', pick:[['manikuere',0],['manikuere',1],['manikuere',2],['manikuere',3]]},
+    {id:'wimpern', anchors:['brauen'], title:'Wimpern & Brauen', pick:[['wimpern',0],['wimpern',1],['brauen',0]]},
+    {id:'gesicht', anchors:['pmu'], title:'Haut & Permanent Make-up', pick:[['pmu',0],['pmu',1],['pmu',2],['gesicht',0],['gesicht',1],['gesicht',2]]}
   ];
   function short(name) { return name.replace(/\s*\(.*?\)\s*/g, ' ').replace(/\s+—\s+.*$/, '').replace(/[„"“”]/g, '').trim(); }
   function count(g) { return [g.id].concat(g.anchors).reduce(function (n, id) { return n + (all[id] ? all[id].length : 0); }, 0); }

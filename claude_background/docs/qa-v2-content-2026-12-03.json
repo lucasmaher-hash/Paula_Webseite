@@ -1,0 +1,633 @@
+{
+  "date": "2026-12-03",
+  "browserConfigurations": [
+    {
+      "engine": "chromium",
+      "width": 375,
+      "errors": [],
+      "missing": [],
+      "overflow": false,
+      "hero": {
+        "src": "images/paula-2026-12/paula-hero-original.jpeg",
+        "fit": "contain",
+        "mask": "none",
+        "filter": "none"
+      },
+      "panelSizes": [
+        {
+          "class": "course-panel hv is-open",
+          "panelHeight": 261.734375,
+          "contentHeight": 178.4375,
+          "contentBottom": 619.75,
+          "bottom": 647.75,
+          "contentRight": 327,
+          "right": 355
+        },
+        {
+          "class": "course-panel hv is-open",
+          "panelHeight": 304.953125,
+          "contentHeight": 221.65625,
+          "contentBottom": 641.453125,
+          "bottom": 669.453125,
+          "contentRight": 327,
+          "right": 355
+        },
+        {
+          "class": "contact-panel contact-facts hv is-open",
+          "panelHeight": 420.671875,
+          "contentHeight": 329.375,
+          "contentBottom": 694.984375,
+          "bottom": 726.984375,
+          "contentRight": 331,
+          "right": 355
+        },
+        {
+          "class": "hours hv is-open",
+          "panelHeight": 316.421875,
+          "contentHeight": 225.125,
+          "contentBottom": 917.90625,
+          "bottom": 949.90625,
+          "contentRight": 331,
+          "right": 355
+        }
+      ]
+    },
+    {
+      "engine": "chromium",
+      "width": 900,
+      "errors": [],
+      "missing": [],
+      "overflow": false,
+      "hero": {
+        "src": "images/paula-2026-12/paula-hero-original.jpeg",
+        "fit": "contain",
+        "mask": "none",
+        "filter": "none"
+      },
+      "panelSizes": [
+        {
+          "class": "course-panel hv is-open",
+          "panelHeight": 381.578125,
+          "contentHeight": 264.875,
+          "contentBottom": 663.296875,
+          "bottom": 708,
+          "contentRight": 752.75,
+          "right": 780.75
+        },
+        {
+          "class": "course-panel hv is-open",
+          "panelHeight": 381.578125,
+          "contentHeight": 286.484375,
+          "contentBottom": 930,
+          "bottom": 950.25,
+          "contentRight": 325.640625,
+          "right": 353.640625
+        },
+        {
+          "class": "contact-panel contact-facts hv is-open",
+          "panelHeight": 478.828125,
+          "contentHeight": 378,
+          "contentBottom": 708.546875,
+          "bottom": 756.828125,
+          "contentRight": 515.75,
+          "right": 536.484375
+        },
+        {
+          "class": "hours hv is-open",
+          "panelHeight": 545.796875,
+          "contentHeight": 417.484375,
+          "contentBottom": 607.046875,
+          "bottom": 629.59375,
+          "contentRight": 710.859375,
+          "right": 780.75
+        }
+      ]
+    },
+    {
+      "engine": "chromium",
+      "width": 1440,
+      "errors": [],
+      "missing": [],
+      "overflow": false,
+      "hero": {
+        "src": "images/paula-2026-12/paula-hero-original.jpeg",
+        "fit": "contain",
+        "mask": "none",
+        "filter": "none"
+      },
+      "panelSizes": [
+        {
+          "class": "course-panel hv is-open",
+          "panelHeight": 514.5625,
+          "contentHeight": 182.75,
+          "contentBottom": 626.078125,
+          "bottom": 773.84375,
+          "contentRight": 1206,
+          "right": 1249.1875
+        },
+        {
+          "class": "course-panel hv is-open",
+          "panelHeight": 514.5625,
+          "contentHeight": 228.125,
+          "contentBottom": 825.125,
+          "bottom": 950.203125,
+          "contentRight": 527.953125,
+          "right": 571.140625
+        },
+        {
+          "class": "contact-panel contact-facts hv is-open",
+          "panelHeight": 485.859375,
+          "contentHeight": 329.375,
+          "contentBottom": 680.734375,
+          "bottom": 759.671875,
+          "contentRight": 823.671875,
+          "right": 857.578125
+        },
+        {
+          "class": "hours hv is-open",
+          "panelHeight": 481.484375,
+          "contentHeight": 280.109375,
+          "contentBottom": 528.78125,
+          "bottom": 565.625,
+          "contentRight": 1134.9375,
+          "right": 1249.1875
+        }
+      ]
+    },
+    {
+      "engine": "webkit",
+      "width": 375,
+      "errors": [],
+      "missing": [],
+      "overflow": false,
+      "hero": {
+        "src": "images/paula-2026-12/paula-hero-original.jpeg",
+        "fit": "contain",
+        "mask": "none",
+        "filter": "none"
+      },
+      "panelSizes": [
+        {
+          "class": "course-panel hv is-open",
+          "panelHeight": 261.609375,
+          "contentHeight": 178.3125,
+          "contentBottom": 619.421875,
+          "bottom": 647.421875,
+          "contentRight": 327,
+          "right": 355
+        },
+        {
+          "class": "course-panel hv is-open",
+          "panelHeight": 304.765625,
+          "contentHeight": 221.46875,
+          "contentBottom": 640.9375,
+          "bottom": 668.9375,
+          "contentRight": 327,
+          "right": 355
+        },
+        {
+          "class": "contact-panel contact-facts hv is-open",
+          "panelHeight": 420.546875,
+          "contentHeight": 329.25,
+          "contentBottom": 695.203125,
+          "bottom": 727.203125,
+          "contentRight": 331,
+          "right": 355
+        },
+        {
+          "class": "hours hv is-open",
+          "panelHeight": 316.390625,
+          "contentHeight": 225.09375,
+          "contentBottom": 917.09375,
+          "bottom": 949.09375,
+          "contentRight": 331,
+          "right": 355
+        }
+      ]
+    },
+    {
+      "engine": "webkit",
+      "width": 900,
+      "errors": [],
+      "missing": [],
+      "overflow": false,
+      "hero": {
+        "src": "images/paula-2026-12/paula-hero-original.jpeg",
+        "fit": "contain",
+        "mask": "none",
+        "filter": "none"
+      },
+      "panelSizes": [
+        {
+          "class": "course-panel hv is-open",
+          "panelHeight": 381.515625,
+          "contentHeight": 264.625,
+          "contentBottom": 662.984375,
+          "bottom": 707.78125,
+          "contentRight": 752.734375,
+          "right": 780.734375
+        },
+        {
+          "class": "course-panel hv is-open",
+          "panelHeight": 381.515625,
+          "contentHeight": 286.203125,
+          "contentBottom": 929.609375,
+          "bottom": 949.96875,
+          "contentRight": 325.640625,
+          "right": 353.640625
+        },
+        {
+          "class": "contact-panel contact-facts hv is-open",
+          "panelHeight": 478.671875,
+          "contentHeight": 377.84375,
+          "contentBottom": 707.9375,
+          "bottom": 756.21875,
+          "contentRight": 515.75,
+          "right": 536.484375
+        },
+        {
+          "class": "hours hv is-open",
+          "panelHeight": 545.625,
+          "contentHeight": 417.3125,
+          "contentBottom": 607.515625,
+          "bottom": 630.0625,
+          "contentRight": 710.859375,
+          "right": 780.75
+        }
+      ]
+    },
+    {
+      "engine": "webkit",
+      "width": 1440,
+      "errors": [],
+      "missing": [],
+      "overflow": false,
+      "hero": {
+        "src": "images/paula-2026-12/paula-hero-original.jpeg",
+        "fit": "contain",
+        "mask": "none",
+        "filter": "none"
+      },
+      "panelSizes": [
+        {
+          "class": "course-panel hv is-open",
+          "panelHeight": 514.5625,
+          "contentHeight": 182.625,
+          "contentBottom": 626,
+          "bottom": 773.84375,
+          "contentRight": 1206,
+          "right": 1249.1875
+        },
+        {
+          "class": "course-panel hv is-open",
+          "panelHeight": 514.5625,
+          "contentHeight": 227.9375,
+          "contentBottom": 824.015625,
+          "bottom": 949.203125,
+          "contentRight": 527.953125,
+          "right": 571.140625
+        },
+        {
+          "class": "contact-panel contact-facts hv is-open",
+          "panelHeight": 485.71875,
+          "contentHeight": 329.25,
+          "contentBottom": 680.5625,
+          "bottom": 759.5,
+          "contentRight": 823.671875,
+          "right": 857.578125
+        },
+        {
+          "class": "hours hv is-open",
+          "panelHeight": 481.40625,
+          "contentHeight": 280.046875,
+          "contentBottom": 528.671875,
+          "bottom": 565.515625,
+          "contentRight": 1134.953125,
+          "right": 1249.203125
+        }
+      ]
+    }
+  ],
+  "heroOriginalSHA256": "860c057b469881b1ae7016af0f171070442a74c479fa017d29679f180beb4625",
+  "heroOriginalIdenticalToOfficial": true,
+  "preservedStructure": [
+    "flowing background",
+    "three treatment ovals",
+    "eight gallery frames with flip",
+    "two angled training images/panels",
+    "contact shapes",
+    "dynamic course-header monogram"
+  ],
+  "physicalPhoneTested": false,
+  "desktopFrameDimensions1440": [
+    {
+      "selector": ".about-figure",
+      "boxes": [
+        {
+          "w": 448,
+          "h": 598
+        }
+      ]
+    },
+    {
+      "selector": ".about-panel",
+      "boxes": [
+        {
+          "w": 598,
+          "h": 598
+        }
+      ]
+    },
+    {
+      "selector": ".service-oval",
+      "boxes": [
+        {
+          "w": 299,
+          "h": 584
+        },
+        {
+          "w": 299,
+          "h": 727
+        },
+        {
+          "w": 278,
+          "h": 575
+        }
+      ]
+    },
+    {
+      "selector": ".course-media",
+      "boxes": [
+        {
+          "w": 274,
+          "h": 515
+        },
+        {
+          "w": 274,
+          "h": 515
+        }
+      ]
+    },
+    {
+      "selector": ".course-panel",
+      "boxes": [
+        {
+          "w": 380,
+          "h": 515
+        },
+        {
+          "w": 380,
+          "h": 515
+        }
+      ]
+    },
+    {
+      "selector": ".voucher",
+      "boxes": [
+        {
+          "w": 313,
+          "h": 221
+        },
+        {
+          "w": 407,
+          "h": 269
+        },
+        {
+          "w": 313,
+          "h": 221
+        }
+      ]
+    },
+    {
+      "selector": ".reviews-mosaic>.review",
+      "boxes": [
+        {
+          "w": 274,
+          "h": 313
+        },
+        {
+          "w": 352,
+          "h": 235
+        },
+        {
+          "w": 508,
+          "h": 274
+        },
+        {
+          "w": 313,
+          "h": 235
+        }
+      ]
+    },
+    {
+      "selector": ".contact-figure",
+      "boxes": [
+        {
+          "w": 351,
+          "h": 262
+        },
+        {
+          "w": 392,
+          "h": 486
+        }
+      ]
+    },
+    {
+      "selector": ".contact-facts",
+      "boxes": [
+        {
+          "w": 263,
+          "h": 486
+        }
+      ]
+    },
+    {
+      "selector": ".hours",
+      "boxes": [
+        {
+          "w": 380,
+          "h": 481
+        }
+      ]
+    }
+  ],
+  "contactFrameSnapshotUpdated": {
+    "w": 1058,
+    "h": 760,
+    "items": [
+      {
+        "x": 316,
+        "y": 0,
+        "d": "M 117.9 0 L 317.09 0 A 33.91 33.91 0 0 1 351 33.91 L 351 228.09 A 33.91 33.91 0 0 1 317.09 262 L 33.91 262 A 33.91 33.91 0 0 1 0 228.09 L 0 117.9 A 117.9 117.9 0 0 1 117.9 0 Z"
+      },
+      {
+        "x": 0,
+        "y": 274,
+        "d": "M 33.91 0 L 358.09 0 A 33.91 33.91 0 0 1 392 33.91 L 392 452.09 A 33.91 33.91 0 0 1 358.09 486 L 269.44 486 A 58.97 58.97 0 0 1 225.46 466.31 L 18.73 234.82 A 73.71 73.71 0 0 1 0 185.72 L 0 33.91 A 33.91 33.91 0 0 1 33.91 0 Z"
+      },
+      {
+        "x": 405.5,
+        "y": 275.5,
+        "d": "M33.91 0L226.09 0A33.91 33.91 0 0 1 260 33.91L260 238.34A66.34 66.34 0 0 1 251.23 271.31L146.99 453.33A58.97 58.97 0 0 1 95.81 483L33.91 483A33.91 33.91 0 0 1 0 449.09L0 33.91A33.91 33.91 0 0 1 33.91 0Z"
+      },
+      {
+        "x": 680.5,
+        "y": 1.5,
+        "d": "M33.91 0L79.07 0A103.2 103.2 0 0 1 148.22 26.6L343.66 203.03A123.14 123.14 0 0 1 342.69 386.7L258.21 461.37A66.34 66.34 0 0 1 214.28 478L33.91 478A33.91 33.91 0 0 1 0 444.09L0 33.91A33.91 33.91 0 0 1 33.91 0Z"
+      }
+    ]
+  },
+  "subpages": [
+    {
+      "engine": "chromium",
+      "width": 375,
+      "file": "styleguide.html",
+      "overflow": false,
+      "font": "Italiana, \"Instrument Sans\", system-ui, sans-serif",
+      "errors": [],
+      "missing": []
+    },
+    {
+      "engine": "chromium",
+      "width": 375,
+      "file": "markenprofil.html",
+      "overflow": false,
+      "font": "Italiana, \"Instrument Sans\", system-ui, sans-serif",
+      "errors": [],
+      "missing": []
+    },
+    {
+      "engine": "chromium",
+      "width": 375,
+      "file": "impressum.html",
+      "overflow": false,
+      "font": "Italiana, \"Instrument Sans\", system-ui, sans-serif",
+      "errors": [],
+      "missing": []
+    },
+    {
+      "engine": "chromium",
+      "width": 375,
+      "file": "datenschutz.html",
+      "overflow": false,
+      "font": "Italiana, \"Instrument Sans\", system-ui, sans-serif",
+      "errors": [],
+      "missing": []
+    },
+    {
+      "engine": "chromium",
+      "width": 1440,
+      "file": "styleguide.html",
+      "overflow": false,
+      "font": "Italiana, \"Instrument Sans\", system-ui, sans-serif",
+      "errors": [],
+      "missing": []
+    },
+    {
+      "engine": "chromium",
+      "width": 1440,
+      "file": "markenprofil.html",
+      "overflow": false,
+      "font": "Italiana, \"Instrument Sans\", system-ui, sans-serif",
+      "errors": [],
+      "missing": []
+    },
+    {
+      "engine": "chromium",
+      "width": 1440,
+      "file": "impressum.html",
+      "overflow": false,
+      "font": "Italiana, \"Instrument Sans\", system-ui, sans-serif",
+      "errors": [],
+      "missing": []
+    },
+    {
+      "engine": "chromium",
+      "width": 1440,
+      "file": "datenschutz.html",
+      "overflow": false,
+      "font": "Italiana, \"Instrument Sans\", system-ui, sans-serif",
+      "errors": [],
+      "missing": []
+    },
+    {
+      "engine": "webkit",
+      "width": 375,
+      "file": "styleguide.html",
+      "overflow": false,
+      "font": "Italiana, Instrument Sans, system-ui, sans-serif",
+      "errors": [],
+      "missing": []
+    },
+    {
+      "engine": "webkit",
+      "width": 375,
+      "file": "markenprofil.html",
+      "overflow": false,
+      "font": "Italiana, Instrument Sans, system-ui, sans-serif",
+      "errors": [],
+      "missing": []
+    },
+    {
+      "engine": "webkit",
+      "width": 375,
+      "file": "impressum.html",
+      "overflow": false,
+      "font": "Italiana, Instrument Sans, system-ui, sans-serif",
+      "errors": [],
+      "missing": []
+    },
+    {
+      "engine": "webkit",
+      "width": 375,
+      "file": "datenschutz.html",
+      "overflow": false,
+      "font": "Italiana, Instrument Sans, system-ui, sans-serif",
+      "errors": [],
+      "missing": []
+    },
+    {
+      "engine": "webkit",
+      "width": 1440,
+      "file": "styleguide.html",
+      "overflow": false,
+      "font": "Italiana, Instrument Sans, system-ui, sans-serif",
+      "errors": [],
+      "missing": []
+    },
+    {
+      "engine": "webkit",
+      "width": 1440,
+      "file": "markenprofil.html",
+      "overflow": false,
+      "font": "Italiana, Instrument Sans, system-ui, sans-serif",
+      "errors": [],
+      "missing": []
+    },
+    {
+      "engine": "webkit",
+      "width": 1440,
+      "file": "impressum.html",
+      "overflow": false,
+      "font": "Italiana, Instrument Sans, system-ui, sans-serif",
+      "errors": [],
+      "missing": []
+    },
+    {
+      "engine": "webkit",
+      "width": 1440,
+      "file": "datenschutz.html",
+      "overflow": false,
+      "font": "Italiana, Instrument Sans, system-ui, sans-serif",
+      "errors": [],
+      "missing": []
+    }
+  ],
+  "deployment": {
+    "actualWorkflowBuildPassed": true,
+    "localReferencesChecked": 252,
+    "missing": [],
+    "v1SourceDeleted": true,
+    "v1DeploymentContainsRedirectHTMLOnly": true
+  }
+}

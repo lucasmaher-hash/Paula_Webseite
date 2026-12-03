@@ -8,7 +8,7 @@
   --pink-text:32; --pink-button:47; --pink-opacity:100; --pink-border:17.6;
   --hero-wall:#A39588;              /* Wandton des Hero-Fotos */
 
-  --font-display:"Gambarino","Lora",Georgia,serif;
+  --font-display:"Italiana","Instrument Sans",system-ui,sans-serif;
   --font-sans:"Instrument Sans",system-ui,-apple-system,sans-serif;
   --font-mono:"Space Mono",ui-monospace,monospace;
 
@@ -555,8 +555,8 @@ body.menu-open{overflow:hidden}
   .reveal{opacity:1;transform:none}
 }
 
-/* Gambarino shapes the display hierarchy; body text and controls stay sans. */
-h1,h2,h3,.hero h1,.legal h1,.award-text strong,.voucher .amount,.rating-badge .score{
+/* Italiana shapes the display hierarchy; body text and controls stay sans. */
+h1,h2,h3,h4,h5,h6,.hero h1,.legal h1,.award-text strong,.voucher .amount,.rating-badge .score{
   font-family:var(--font-display);font-weight:400;font-synthesis:none;letter-spacing:-.02em;
 }
 .hero h1{line-height:1.14}
@@ -606,3 +606,33 @@ h1,h2,h3,.hero h1,.legal h1,.award-text strong,.voucher .amount,.rating-badge .s
 .nav-dd.is-dismissed .chev{transform:none}
 
 .site-footer .brand-text{font-family:"Italiana",var(--font-sans);font-size:1.28rem;font-weight:400;letter-spacing:.14em;line-height:1.2}
+
+/* Paulas Inhalte in der bestehenden V2-Komposition, 03.12.2026. */
+.awards-grid{grid-template-columns:repeat(2,minmax(0,1fr));max-width:560px}
+.hero-supplied .hero-media{padding-top:0}
+.hero-supplied .hero-media img{width:100%;height:auto;aspect-ratio:1086/1448;object-fit:contain;object-position:center;mask-image:none;filter:none}
+.hero-supplied .hero-content{margin-top:0;padding-top:var(--space-6);padding-bottom:var(--space-6)}
+.hero-supplied .lead{margin-bottom:var(--space-4)}
+.hero-description{max-width:46ch;color:var(--color-on-surface-muted);margin-bottom:var(--space-6)}
+.hero-supplied .hero-actions .btn{min-width:0}
+.services-booking{display:flex;flex-direction:column;align-items:center;gap:14px;padding-top:32px;text-align:center}
+.services-booking .btn{width:100%;justify-content:space-between}
+.services-booking p{font-size:.85rem}
+@media(min-width:560px){
+ .services-booking .btn{width:auto;min-width:220px;gap:32px}
+ .hero-supplied .hero-actions{gap:10px}
+ .hero-supplied .hero-actions .btn{padding-inline:20px}
+}
+@media(min-width:900px){
+ .hero-supplied{min-height:clamp(680px,90vh,900px)}
+ .hero-supplied .hero-media{display:flex;align-items:stretch;padding-top:0}
+ .hero-supplied .hero-media::before{content:"";flex:1;min-width:0;
+   background-image:linear-gradient(90deg,color-mix(in srgb,var(--color-background) 96%,transparent),color-mix(in srgb,var(--color-background) 75%,transparent) 52%,transparent 100%),url('../images/paula-2026-12/hero-background-extension.webp');
+   background-size:100% 100%;background-position:center}
+ .hero-supplied .hero-media::after{display:none}
+ .hero-supplied .hero-media img{position:relative;display:block;flex:0 0 auto;width:auto;height:100%;max-width:62%;aspect-ratio:1086/1448;object-fit:contain;object-position:right bottom}
+ .hero-supplied .hero-content{padding-top:calc(var(--header-h) + var(--space-7));padding-bottom:var(--space-8);pointer-events:none}
+ .hero-supplied .hero-content>*{max-width:min(42vw,540px)}
+ .hero-supplied .hero-actions{pointer-events:auto}
+ .hero-supplied h1{font-size:clamp(2.4rem,5vw,4.4rem)}
+}

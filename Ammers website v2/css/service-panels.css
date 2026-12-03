@@ -445,5 +445,5 @@ body.menu-open .fab{visibility:hidden}
 /* On phones the hero copy sits below the photograph on the dark flowing background. */
 @media(max-width:899px){
  .hero{--hero-on-flow:color-mix(in srgb,var(--color-surface) var(--hv-mix,35%),#fff)}
- .hero .hero-content,.hero .hero-content :is(h1,em,.lead,.eyebrow){color:var(--hero-on-flow)}
+ .hero .hero-content,.hero .hero-content :is(h1,em,.lead,.eyebrow,.hero-description){color:var(--hero-on-flow)}
 }

@@ -2,7 +2,7 @@
 
 > **Stand 18.10.2026:** Teilweise veraltet. Preise werden auf der Website nicht mehr gezeigt, die Bilder sind echte Fotos, Schulungen sind dazugekommen. Aktueller Stand und Arbeitsweise: `docs/HANDOFF.md`. Die Fakten unten (Leistungen, Zitate, Links, Zeiten) gelten weiter.
 
-## Neue Angaben von Paula, 02.12.2026 (Hauptwebsite und v1)
+## Neue Angaben von Paula, 02.12.2026 (beide aktive Fassungen)
 
 Quelle: `paula-input-2026-12-02.txt` (vollständiger von Lucas bereitgestellter Text), zusätzlich seine Chat-Screenshots und zehn Dateien aus Downloads. Diese Angaben ersetzen die älteren Fakten unten, wo sie sich widersprechen:
 - Adresse: **Sternstr. 17, 80538 München**.
@@ -87,3 +87,5 @@ Eigenes Buchungssystem, CMS, Blog, Mehrsprachigkeit, Online-Zahlung außerhalb S
 - Impressum-/Datenschutz-Platzhalter ausfüllen.
 - Stockfotos gegen echte Fotos tauschen.
 - OK für Verwendung der Kundenzitate mit Vornamen.
+
+03.12.2026: Die Angaben gelten auch für Ammers V2. Wegen der ausdrücklich erhaltenen Kursstruktur bleibt es dort bei drei Ovalen mit kompakter, aktualisierter Behandlungsauswahl statt vier langen Akkordeontexten. Originalfotos, Italiana, Hero-Buttons und Kontaktdaten sind abgeglichen. Der V1-Quellordner ist vollständig gelöscht.
