@@ -4,14 +4,15 @@
 
   // Schulungen: mobil aufklappbar (gleiche Animation wie die Kategorien), am Desktop immer vollständig sichtbar.
   var courseDesktop = window.matchMedia('(min-width: 900px)');
+  var mobileComposition = document.body.classList.contains('v2-mobile-layout');
   document.querySelectorAll('.course').forEach(function (course) {
     var toggle = course.querySelector('.course-toggle');
     var content = course.querySelector('.course-content');
     var expanded = false, anim = null;
     function updateCourse() {
-      var open = courseDesktop.matches || expanded;
+      var open = courseDesktop.matches || mobileComposition || expanded;
       course.classList.toggle('is-collapsed', !open);
-      toggle.hidden = courseDesktop.matches;
+      toggle.hidden = courseDesktop.matches || mobileComposition;
       toggle.setAttribute('aria-expanded', String(open));
     }
     function stopAnim() {
@@ -38,7 +39,7 @@
     });
     // Mobil klappt auch ein Tipp auf den Kopf der Karte (Badges, Titel) auf, wie bei den Kategorien
     course.querySelector('.course-heading').addEventListener('click', function (e) {
-      if (courseDesktop.matches || toggle.contains(e.target)) return;
+      if (courseDesktop.matches || mobileComposition || toggle.contains(e.target)) return;
       toggle.click();
     });
     courseDesktop.addEventListener('change', updateCourse);

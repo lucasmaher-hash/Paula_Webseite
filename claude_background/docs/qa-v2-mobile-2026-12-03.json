@@ -1,0 +1,421 @@
+{
+  "date": "2026-12-03",
+  "mobileConfigurations": [
+    {
+      "engine": "chromium",
+      "width": 320,
+      "errors": [],
+      "missing": [],
+      "firstTapLinks": [
+        {
+          "href": "https://www.instagram.com/pm_beauty___/",
+          "prevented": false
+        },
+        {
+          "href": "https://buy.stripe.com/PLATZHALTER_100",
+          "prevented": false
+        },
+        {
+          "href": "tel:+4917656844767",
+          "prevented": false
+        },
+        {
+          "href": "https://beautinda.de/book/hebb68m5vleBjoPRrOEG3Bi5mP43/orders",
+          "prevented": false
+        }
+      ],
+      "overflow": false,
+      "serviceHeights": [
+        78,
+        101,
+        130
+      ],
+      "courseImages": [
+        {
+          "w": 84,
+          "h": 124
+        },
+        {
+          "w": 84,
+          "h": 124
+        }
+      ],
+      "reviewClip": [
+        "none",
+        "none",
+        "none",
+        "none"
+      ],
+      "frames": 17,
+      "hiddenGhosts": true
+    },
+    {
+      "engine": "chromium",
+      "width": 375,
+      "errors": [],
+      "missing": [],
+      "firstTapLinks": [
+        {
+          "href": "https://www.instagram.com/pm_beauty___/",
+          "prevented": false
+        },
+        {
+          "href": "https://buy.stripe.com/PLATZHALTER_100",
+          "prevented": false
+        },
+        {
+          "href": "tel:+4917656844767",
+          "prevented": false
+        },
+        {
+          "href": "https://beautinda.de/book/hebb68m5vleBjoPRrOEG3Bi5mP43/orders",
+          "prevented": false
+        }
+      ],
+      "overflow": false,
+      "serviceHeights": [
+        78,
+        78,
+        101
+      ],
+      "courseImages": [
+        {
+          "w": 84,
+          "h": 124
+        },
+        {
+          "w": 84,
+          "h": 124
+        }
+      ],
+      "reviewClip": [
+        "none",
+        "none",
+        "none",
+        "none"
+      ],
+      "frames": 17,
+      "hiddenGhosts": true
+    },
+    {
+      "engine": "chromium",
+      "width": 430,
+      "errors": [],
+      "missing": [],
+      "firstTapLinks": [
+        {
+          "href": "https://www.instagram.com/pm_beauty___/",
+          "prevented": false
+        },
+        {
+          "href": "https://buy.stripe.com/PLATZHALTER_100",
+          "prevented": false
+        },
+        {
+          "href": "tel:+4917656844767",
+          "prevented": false
+        },
+        {
+          "href": "https://beautinda.de/book/hebb68m5vleBjoPRrOEG3Bi5mP43/orders",
+          "prevented": false
+        }
+      ],
+      "overflow": false,
+      "serviceHeights": [
+        78,
+        78,
+        78
+      ],
+      "courseImages": [
+        {
+          "w": 84,
+          "h": 124
+        },
+        {
+          "w": 84,
+          "h": 124
+        }
+      ],
+      "reviewClip": [
+        "none",
+        "none",
+        "none",
+        "none"
+      ],
+      "frames": 17,
+      "hiddenGhosts": true
+    },
+    {
+      "engine": "chromium",
+      "width": 768,
+      "errors": [],
+      "missing": [],
+      "firstTapLinks": [
+        {
+          "href": "https://www.instagram.com/pm_beauty___/",
+          "prevented": false
+        },
+        {
+          "href": "https://buy.stripe.com/PLATZHALTER_100",
+          "prevented": false
+        },
+        {
+          "href": "tel:+4917656844767",
+          "prevented": false
+        },
+        {
+          "href": "https://beautinda.de/book/hebb68m5vleBjoPRrOEG3Bi5mP43/orders",
+          "prevented": false
+        }
+      ],
+      "overflow": false,
+      "serviceHeights": [
+        78,
+        78,
+        78
+      ],
+      "courseImages": [
+        {
+          "w": 84,
+          "h": 124
+        },
+        {
+          "w": 84,
+          "h": 124
+        }
+      ],
+      "reviewClip": [
+        "none",
+        "none",
+        "none",
+        "none"
+      ],
+      "frames": 17,
+      "hiddenGhosts": true
+    },
+    {
+      "engine": "webkit",
+      "width": 320,
+      "errors": [],
+      "missing": [],
+      "firstTapLinks": [
+        {
+          "href": "https://www.instagram.com/pm_beauty___/",
+          "prevented": false
+        },
+        {
+          "href": "https://buy.stripe.com/PLATZHALTER_100",
+          "prevented": false
+        },
+        {
+          "href": "tel:+4917656844767",
+          "prevented": false
+        },
+        {
+          "href": "https://beautinda.de/book/hebb68m5vleBjoPRrOEG3Bi5mP43/orders",
+          "prevented": false
+        }
+      ],
+      "overflow": false,
+      "serviceHeights": [
+        78,
+        101,
+        129
+      ],
+      "courseImages": [
+        {
+          "w": 84,
+          "h": 124
+        },
+        {
+          "w": 84,
+          "h": 124
+        }
+      ],
+      "reviewClip": [
+        "none",
+        "none",
+        "none",
+        "none"
+      ],
+      "frames": 17,
+      "hiddenGhosts": true
+    },
+    {
+      "engine": "webkit",
+      "width": 375,
+      "errors": [],
+      "missing": [],
+      "firstTapLinks": [
+        {
+          "href": "https://www.instagram.com/pm_beauty___/",
+          "prevented": false
+        },
+        {
+          "href": "https://buy.stripe.com/PLATZHALTER_100",
+          "prevented": false
+        },
+        {
+          "href": "tel:+4917656844767",
+          "prevented": false
+        },
+        {
+          "href": "https://beautinda.de/book/hebb68m5vleBjoPRrOEG3Bi5mP43/orders",
+          "prevented": false
+        }
+      ],
+      "overflow": false,
+      "serviceHeights": [
+        78,
+        78,
+        101
+      ],
+      "courseImages": [
+        {
+          "w": 84,
+          "h": 124
+        },
+        {
+          "w": 84,
+          "h": 124
+        }
+      ],
+      "reviewClip": [
+        "none",
+        "none",
+        "none",
+        "none"
+      ],
+      "frames": 17,
+      "hiddenGhosts": true
+    },
+    {
+      "engine": "webkit",
+      "width": 430,
+      "errors": [],
+      "missing": [],
+      "firstTapLinks": [
+        {
+          "href": "https://www.instagram.com/pm_beauty___/",
+          "prevented": false
+        },
+        {
+          "href": "https://buy.stripe.com/PLATZHALTER_100",
+          "prevented": false
+        },
+        {
+          "href": "tel:+4917656844767",
+          "prevented": false
+        },
+        {
+          "href": "https://beautinda.de/book/hebb68m5vleBjoPRrOEG3Bi5mP43/orders",
+          "prevented": false
+        }
+      ],
+      "overflow": false,
+      "serviceHeights": [
+        78,
+        78,
+        78
+      ],
+      "courseImages": [
+        {
+          "w": 84,
+          "h": 124
+        },
+        {
+          "w": 84,
+          "h": 124
+        }
+      ],
+      "reviewClip": [
+        "none",
+        "none",
+        "none",
+        "none"
+      ],
+      "frames": 17,
+      "hiddenGhosts": true
+    },
+    {
+      "engine": "webkit",
+      "width": 768,
+      "errors": [],
+      "missing": [],
+      "firstTapLinks": [
+        {
+          "href": "https://www.instagram.com/pm_beauty___/",
+          "prevented": false
+        },
+        {
+          "href": "https://buy.stripe.com/PLATZHALTER_100",
+          "prevented": false
+        },
+        {
+          "href": "tel:+4917656844767",
+          "prevented": false
+        },
+        {
+          "href": "https://beautinda.de/book/hebb68m5vleBjoPRrOEG3Bi5mP43/orders",
+          "prevented": false
+        }
+      ],
+      "overflow": false,
+      "serviceHeights": [
+        78,
+        78,
+        78
+      ],
+      "courseImages": [
+        {
+          "w": 84,
+          "h": 124
+        },
+        {
+          "w": 84,
+          "h": 124
+        }
+      ],
+      "reviewClip": [
+        "none",
+        "none",
+        "none",
+        "none"
+      ],
+      "frames": 17,
+      "hiddenGhosts": true
+    }
+  ],
+  "navigationMotionAndDesktopRegression": [
+    {
+      "engine": "chromium",
+      "touchMenuAndBrauenAnchor": true,
+      "normalMotionFlowCanvas": {
+        "width": 371,
+        "height": 891
+      },
+      "errors": [],
+      "desktopFrameDimensionsUnchanged": true
+    },
+    {
+      "engine": "webkit",
+      "touchMenuAndBrauenAnchor": true,
+      "normalMotionFlowCanvas": {
+        "width": 371,
+        "height": 891
+      },
+      "errors": [],
+      "desktopFrameDimensionsUnchanged": true
+    }
+  ],
+  "physicalPhoneTested": false,
+  "scope": "V2 start page below 900px; official Paula site unchanged",
+  "desktopFrameDimensionsUnchanged": true,
+  "deployment": {
+    "actualWorkflowBuildPassed": true,
+    "localReferencesChecked": 252,
+    "missing": [],
+    "v1SourceDeleted": true,
+    "v1DeploymentContainsRedirectHTMLOnly": true
+  }
+}

@@ -89,16 +89,17 @@ window.pmParticleFill = (function () {
 // turns them solid and shows the full info (.is-open, css/service-panels.css). No spin.
 window.pmFlip = function (list) {
   var touch = matchMedia('(hover: none)');
+  function mobile() { return document.body.classList.contains('v2-mobile-layout') && matchMedia('(max-width:899px)').matches; }
   function close(el) { el.classList.remove('is-open'); }
   function open(el) { list.forEach(function (x) { if (x !== el) close(x); }); if (el) el.classList.add('is-open'); }
   list.forEach(function (el) {
-    el.addEventListener('pointerenter', function (e) { if (e.pointerType !== 'touch') open(el); });
-    el.addEventListener('pointerleave', function (e) { if (e.pointerType !== 'touch') close(el); });
-    el.addEventListener('focusin', function () { if (el.matches(':focus-visible') || el.querySelector(':focus-visible')) open(el); });
-    el.addEventListener('focusout', function (e) { if (!el.contains(e.relatedTarget) && !el.matches(':hover')) close(el); });
-    el.addEventListener('click', function (e) { if (touch.matches && !el.classList.contains('is-open')) { e.preventDefault(); open(el); } });
+    el.addEventListener('pointerenter', function (e) { if (!mobile() && e.pointerType !== 'touch') open(el); });
+    el.addEventListener('pointerleave', function (e) { if (!mobile() && e.pointerType !== 'touch') close(el); });
+    el.addEventListener('focusin', function () { if (!mobile() && (el.matches(':focus-visible') || el.querySelector(':focus-visible'))) open(el); });
+    el.addEventListener('focusout', function (e) { if (!mobile() && !el.contains(e.relatedTarget) && !el.matches(':hover')) close(el); });
+    el.addEventListener('click', function (e) { if (!mobile() && touch.matches && !el.classList.contains('is-open')) { e.preventDefault(); open(el); } });
   });
-  document.addEventListener('click', function (e) { if (touch.matches && !list.some(function (x) { return x.contains(e.target); })) open(null); });
+  document.addEventListener('click', function (e) { if (!mobile() && touch.matches && !list.some(function (x) { return x.contains(e.target); })) open(null); });
   return {open:open, close:close};
 };
 
@@ -132,6 +133,27 @@ window.pmFlip = function (list) {
       '<h3 class="service-oval-title">' + g.title + '</h3>' +
       '<span class="service-oval-hint mono" aria-hidden="true">Leistungen ansehen</span>' +
       '<ul class="service-oval-list">' + items.map(function (n) { return '<li><a href="' + url + '" target="_blank" rel="noopener">' + short(n) + '<span class="arr" aria-hidden="true">↗</span></a></li>'; }).join('') + '</ul>';
+    var trigger = document.createElement('button');
+    trigger.type = 'button'; trigger.className = 'service-oval-toggle'; trigger.textContent = g.title;
+    var list = oval.querySelector('.service-oval-list'); list.id = g.id + '-treatments';
+    trigger.setAttribute('aria-controls', list.id); trigger.setAttribute('aria-expanded', 'false');
+    oval.insertBefore(trigger, oval.firstChild);
+    function updateMobile() {
+      var mobile = document.body.classList.contains('v2-mobile-layout') && matchMedia('(max-width:899px)').matches;
+      list.hidden = mobile && trigger.getAttribute('aria-expanded') !== 'true';
+      oval.tabIndex = mobile ? -1 : 0;
+      if (!mobile) trigger.setAttribute('aria-expanded', 'false');
+      if (!mobile || trigger.getAttribute('aria-expanded') !== 'true') oval.classList.remove('is-open');
+    }
+    trigger.addEventListener('click', function () {
+      var open = trigger.getAttribute('aria-expanded') !== 'true';
+      wrap.querySelectorAll('.service-oval-toggle').forEach(function (b) {
+        b.setAttribute('aria-expanded', 'false'); document.getElementById(b.getAttribute('aria-controls')).hidden = true; b.closest('.service-oval').classList.remove('is-open');
+      });
+      trigger.setAttribute('aria-expanded', String(open)); list.hidden = !open; oval.classList.toggle('is-open', open);
+    });
+    matchMedia('(max-width:899px)').addEventListener('change', updateMobile);
+    updateMobile();
     wrap.append(oval);
   });
   accordion.replaceWith(wrap);
@@ -139,7 +161,7 @@ window.pmFlip = function (list) {
   var ovals = Array.from(wrap.querySelectorAll('.service-oval'));
   // Frame and title at rest; hover, focus or a tap turns the oval solid with its services (window.pmFlip).
   var flip = window.pmFlip(ovals);
-  function fromHash(id) { var t = document.getElementById(id); var o = t && t.closest('.service-oval'); if (o) flip.open(o); }
+  function fromHash(id) { var t = document.getElementById(id); var o = t && t.closest('.service-oval'); if (!o) return; var b=o.querySelector('.service-oval-toggle'); if (b && matchMedia('(max-width:899px)').matches) { if (b.getAttribute('aria-expanded') !== 'true') b.click(); } else flip.open(o); }
   document.querySelectorAll('[data-open]').forEach(function (a) { a.addEventListener('click', function () { fromHash(a.dataset.open); }); });
   if (location.hash) fromHash(location.hash.slice(1));
 })();
@@ -815,4 +837,29 @@ window.pmLaurel = (function () {
     });
   }
   return {build: build, grow: grow};
+})();
+
+// Mobile: one smaller rounded diagonal cut, shared by every information tile.
+// This measures each real content box; mobile frames never inherit desktop proportions.
+(function () {
+  if (!document.body.classList.contains('v2-mobile-layout') || !window.pmShape) return;
+  var mq = matchMedia('(max-width:899px)'), S = window.pmShape, NS = 'http://www.w3.org/2000/svg';
+  var tiles = Array.from(document.querySelectorAll('.awards .award,.about-grid,.service-oval,.course,.voucher,.reviews-mosaic>.review,.contact-facts,.hours'));
+  var raf = 0;
+  function draw() {
+    document.querySelectorAll('.results .strip figure').forEach(function(el){el.tabIndex=mq.matches?-1:0;});
+    document.querySelectorAll('.hv:not(a):not(button)').forEach(function(el){if(mq.matches)el.removeAttribute('tabindex');else el.tabIndex=0;});
+    tiles.forEach(function (el) {
+      var svg = el.querySelector(':scope>.mobile-frame');
+      if (!mq.matches) { if (svg) svg.remove(); return; }
+      var w = el.clientWidth, h = el.clientHeight; if (!w || !h) return;
+      if (!svg) { svg = document.createElementNS(NS,'svg'); svg.classList.add('mobile-frame'); svg.setAttribute('aria-hidden','true'); svg.append(document.createElementNS(NS,'path')); el.prepend(svg); }
+      var cut = Math.min(24,w*.12,h*.2), points = [[0,0],[w-cut,0],[w,cut],[w,h],[cut,h],[0,h-cut]];
+      svg.setAttribute('viewBox','0 0 '+w+' '+h);
+      svg.firstChild.setAttribute('d',S.rounded(S.corners(S.inset(points,1)),10));
+    });
+  }
+  function later() { cancelAnimationFrame(raf); raf=requestAnimationFrame(draw); }
+  var ro=new ResizeObserver(later); tiles.forEach(function(el){ro.observe(el);});
+  mq.addEventListener('change',later); addEventListener('load',later); draw();
 })();

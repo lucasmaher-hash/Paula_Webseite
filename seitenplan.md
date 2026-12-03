@@ -84,3 +84,7 @@ Die übrige Abschnittsreihenfolge bleibt bestehen. Nach Lucas’ anschließender
 ## V2-Inhaltsabgleich, 03.12.2026
 
 Die bisherige V2-Abschnittsreihenfolge und Rahmen-Komposition bleiben. Übernommen werden Italiana, Hero mit unverändertem Originalfoto und separater Ergänzung, aktuelle Texte und drei Hero-Buttons, zwei Nachweise statt der Weiterbildungskachel, acht echte Galerie-Fotos, neues Über-mich-Foto, Sternstr. 17/Telefon/Schulungszeiten, aktuelle Behandlungsnamen in drei Ovalen und der gemeinsame Buchungsbutton darunter. Rechtsseiten und Styleguide führen dieselben Fakten. Die langen Behandlungserläuterungen bleiben auf der offiziellen Seite; in V2 bleibt die kompakte Auswahl.
+
+## V2: eigene mobile Komposition, 03.12.2026
+
+Unter 900 px eigene Kachellogik statt gestapelter Desktop-Silhouetten: zwei kleine Nachweiskacheln, zweireihige Wischgalerie, Porträt und Text in einer gemeinsamen Über-mich-Karte, drei kompakte Behandlungs-Disclosures mit echten Buttons. Schulungen kombinieren eine kleine Illustration neben dem Titel mit direkt sichtbarem Text und Aktion darunter. Gutscheinbeträge nebeneinander, individuelle Anfrage darunter. Bewertungen ohne komplexe Masken als lesbare Karten; Kontakt mit zweispaltigen Fakten und zwei kleinen Raumdetails. Buchungsaktion als schmale Leiste statt rundem Schwebeknopf. Inhalte und Buttons erfordern auf Touch keinen vorgeschalteten Öffnungstipp. Desktop ab 900 px unverändert, drei Ovale und schräge Frames bleiben dort.
